@@ -1,0 +1,7055 @@
+{
+  "dataset_overview": {
+    "raw": {
+      "shape": {
+        "rows": 8998,
+        "columns": 14
+      },
+      "column_names": [
+        "EmployeeID",
+        "Age",
+        "Department",
+        "JobLevel",
+        "YearsAtCompany",
+        "MonthlyIncome",
+        "JobSatisfaction",
+        "WorkLifeBalance",
+        "OverTime",
+        "DistanceFromHome",
+        "PromotionLast5Years",
+        "PerformanceRating",
+        "TrainingHoursLastYear",
+        "Attrition"
+      ],
+      "dtypes": {
+        "EmployeeID": "str",
+        "Age": "int64",
+        "Department": "str",
+        "JobLevel": "int64",
+        "YearsAtCompany": "int64",
+        "MonthlyIncome": "int64",
+        "JobSatisfaction": "int64",
+        "WorkLifeBalance": "int64",
+        "OverTime": "str",
+        "DistanceFromHome": "float64",
+        "PromotionLast5Years": "str",
+        "PerformanceRating": "int64",
+        "TrainingHoursLastYear": "int64",
+        "Attrition": "str"
+      },
+      "numeric_columns": [
+        "Age",
+        "YearsAtCompany",
+        "MonthlyIncome",
+        "DistanceFromHome",
+        "TrainingHoursLastYear",
+        "JobLevel",
+        "JobSatisfaction",
+        "WorkLifeBalance",
+        "PerformanceRating"
+      ],
+      "categorical_columns": [
+        "Department",
+        "OverTime",
+        "PromotionLast5Years",
+        "Attrition"
+      ],
+      "memory_usage_bytes": 3037694,
+      "first_records": [
+        {
+          "EmployeeID": "EMP0000",
+          "Age": 42,
+          "Department": "Sales",
+          "JobLevel": 3,
+          "YearsAtCompany": 9,
+          "MonthlyIncome": 9866,
+          "JobSatisfaction": 4,
+          "WorkLifeBalance": 1,
+          "OverTime": "No",
+          "DistanceFromHome": 24.5,
+          "PromotionLast5Years": "Yes",
+          "PerformanceRating": 4,
+          "TrainingHoursLastYear": 19,
+          "Attrition": "No"
+        },
+        {
+          "EmployeeID": "EMP0001",
+          "Age": 36,
+          "Department": "Sales",
+          "JobLevel": 3,
+          "YearsAtCompany": 7,
+          "MonthlyIncome": 8958,
+          "JobSatisfaction": 3,
+          "WorkLifeBalance": 3,
+          "OverTime": "No",
+          "DistanceFromHome": 10.0,
+          "PromotionLast5Years": "No",
+          "PerformanceRating": 2,
+          "TrainingHoursLastYear": 13,
+          "Attrition": "No"
+        },
+        {
+          "EmployeeID": "EMP0002",
+          "Age": 44,
+          "Department": "Sales",
+          "JobLevel": 4,
+          "YearsAtCompany": 16,
+          "MonthlyIncome": 11716,
+          "JobSatisfaction": 4,
+          "WorkLifeBalance": 3,
+          "OverTime": "No",
+          "DistanceFromHome": 4.0,
+          "PromotionLast5Years": "No",
+          "PerformanceRating": 4,
+          "TrainingHoursLastYear": 13,
+          "Attrition": "No"
+        },
+        {
+          "EmployeeID": "EMP0003",
+          "Age": 53,
+          "Department": "Finance",
+          "JobLevel": 4,
+          "YearsAtCompany": 30,
+          "MonthlyIncome": 17061,
+          "JobSatisfaction": 5,
+          "WorkLifeBalance": 3,
+          "OverTime": "No",
+          "DistanceFromHome": 7.1,
+          "PromotionLast5Years": "No",
+          "PerformanceRating": 3,
+          "TrainingHoursLastYear": 20,
+          "Attrition": "No"
+        },
+        {
+          "EmployeeID": "EMP0004",
+          "Age": 35,
+          "Department": "HR",
+          "JobLevel": 2,
+          "YearsAtCompany": 4,
+          "MonthlyIncome": 5738,
+          "JobSatisfaction": 2,
+          "WorkLifeBalance": 3,
+          "OverTime": "No",
+          "DistanceFromHome": 8.4,
+          "PromotionLast5Years": "No",
+          "PerformanceRating": 2,
+          "TrainingHoursLastYear": 15,
+          "Attrition": "No"
+        }
+      ],
+      "last_records": [
+        {
+          "EmployeeID": "EMP8993",
+          "Age": 22,
+          "Department": "Sales",
+          "JobLevel": 1,
+          "YearsAtCompany": 0,
+          "MonthlyIncome": 4060,
+          "JobSatisfaction": 1,
+          "WorkLifeBalance": 2,
+          "OverTime": "Yes",
+          "DistanceFromHome": 11.8,
+          "PromotionLast5Years": "No",
+          "PerformanceRating": 2,
+          "TrainingHoursLastYear": 14,
+          "Attrition": "No"
+        },
+        {
+          "EmployeeID": "EMP8994",
+          "Age": 37,
+          "Department": "Operations",
+          "JobLevel": 3,
+          "YearsAtCompany": 14,
+          "MonthlyIncome": 9522,
+          "JobSatisfaction": 4,
+          "WorkLifeBalance": 4,
+          "OverTime": "No",
+          "DistanceFromHome": 6.7,
+          "PromotionLast5Years": "No",
+          "PerformanceRating": 3,
+          "TrainingHoursLastYear": 16,
+          "Attrition": "No"
+        },
+        {
+          "EmployeeID": "EMP8995",
+          "Age": 39,
+          "Department": "HR",
+          "JobLevel": 3,
+          "YearsAtCompany": 16,
+          "MonthlyIncome": 8906,
+          "JobSatisfaction": 2,
+          "WorkLifeBalance": 1,
+          "OverTime": "No",
+          "DistanceFromHome": 3.0,
+          "PromotionLast5Years": "No",
+          "PerformanceRating": 2,
+          "TrainingHoursLastYear": 16,
+          "Attrition": "Yes"
+        },
+        {
+          "EmployeeID": "EMP8996",
+          "Age": 49,
+          "Department": "Sales",
+          "JobLevel": 2,
+          "YearsAtCompany": 8,
+          "MonthlyIncome": 7689,
+          "JobSatisfaction": 2,
+          "WorkLifeBalance": 3,
+          "OverTime": "No",
+          "DistanceFromHome": 7.1,
+          "PromotionLast5Years": "Yes",
+          "PerformanceRating": 4,
+          "TrainingHoursLastYear": 15,
+          "Attrition": "No"
+        },
+        {
+          "EmployeeID": "EMP8997",
+          "Age": 53,
+          "Department": "Sales",
+          "JobLevel": 4,
+          "YearsAtCompany": 20,
+          "MonthlyIncome": 12514,
+          "JobSatisfaction": 3,
+          "WorkLifeBalance": 3,
+          "OverTime": "Yes",
+          "DistanceFromHome": 2.9,
+          "PromotionLast5Years": "No",
+          "PerformanceRating": 4,
+          "TrainingHoursLastYear": 15,
+          "Attrition": "No"
+        }
+      ],
+      "column_details": [
+        {
+          "column": "EmployeeID",
+          "dtype": "str",
+          "non_null_count": 8998,
+          "null_count": 0,
+          "unique_count": 8998,
+          "sample_values": [
+            "EMP0000",
+            "EMP0001",
+            "EMP0002"
+          ]
+        },
+        {
+          "column": "Age",
+          "dtype": "int64",
+          "non_null_count": 8998,
+          "null_count": 0,
+          "unique_count": 39,
+          "sample_values": [
+            42,
+            36,
+            44
+          ]
+        },
+        {
+          "column": "Department",
+          "dtype": "str",
+          "non_null_count": 8998,
+          "null_count": 0,
+          "unique_count": 7,
+          "sample_values": [
+            "Sales",
+            "Sales",
+            "Sales"
+          ]
+        },
+        {
+          "column": "JobLevel",
+          "dtype": "int64",
+          "non_null_count": 8998,
+          "null_count": 0,
+          "unique_count": 5,
+          "sample_values": [
+            3,
+            3,
+            4
+          ]
+        },
+        {
+          "column": "YearsAtCompany",
+          "dtype": "int64",
+          "non_null_count": 8998,
+          "null_count": 0,
+          "unique_count": 36,
+          "sample_values": [
+            9,
+            7,
+            16
+          ]
+        },
+        {
+          "column": "MonthlyIncome",
+          "dtype": "int64",
+          "non_null_count": 8998,
+          "null_count": 0,
+          "unique_count": 6342,
+          "sample_values": [
+            9866,
+            8958,
+            11716
+          ]
+        },
+        {
+          "column": "JobSatisfaction",
+          "dtype": "int64",
+          "non_null_count": 8998,
+          "null_count": 0,
+          "unique_count": 5,
+          "sample_values": [
+            4,
+            3,
+            4
+          ]
+        },
+        {
+          "column": "WorkLifeBalance",
+          "dtype": "int64",
+          "non_null_count": 8998,
+          "null_count": 0,
+          "unique_count": 4,
+          "sample_values": [
+            1,
+            3,
+            3
+          ]
+        },
+        {
+          "column": "OverTime",
+          "dtype": "str",
+          "non_null_count": 8998,
+          "null_count": 0,
+          "unique_count": 2,
+          "sample_values": [
+            "No",
+            "No",
+            "No"
+          ]
+        },
+        {
+          "column": "DistanceFromHome",
+          "dtype": "float64",
+          "non_null_count": 8998,
+          "null_count": 0,
+          "unique_count": 374,
+          "sample_values": [
+            24.5,
+            10.0,
+            4.0
+          ]
+        },
+        {
+          "column": "PromotionLast5Years",
+          "dtype": "str",
+          "non_null_count": 8998,
+          "null_count": 0,
+          "unique_count": 2,
+          "sample_values": [
+            "Yes",
+            "No",
+            "No"
+          ]
+        },
+        {
+          "column": "PerformanceRating",
+          "dtype": "int64",
+          "non_null_count": 8998,
+          "null_count": 0,
+          "unique_count": 4,
+          "sample_values": [
+            4,
+            2,
+            4
+          ]
+        },
+        {
+          "column": "TrainingHoursLastYear",
+          "dtype": "int64",
+          "non_null_count": 8998,
+          "null_count": 0,
+          "unique_count": 30,
+          "sample_values": [
+            19,
+            13,
+            13
+          ]
+        },
+        {
+          "column": "Attrition",
+          "dtype": "str",
+          "non_null_count": 8998,
+          "null_count": 0,
+          "unique_count": 2,
+          "sample_values": [
+            "No",
+            "No",
+            "No"
+          ]
+        }
+      ]
+    },
+    "cleaned_and_enriched": {
+      "shape": {
+        "rows": 8998,
+        "columns": 23
+      },
+      "column_names": [
+        "EmployeeID",
+        "Age",
+        "Department",
+        "JobLevel",
+        "YearsAtCompany",
+        "MonthlyIncome",
+        "JobSatisfaction",
+        "WorkLifeBalance",
+        "OverTime",
+        "DistanceFromHome",
+        "PromotionLast5Years",
+        "PerformanceRating",
+        "TrainingHoursLastYear",
+        "Attrition",
+        "AttritionFlag",
+        "OverTimeFlag",
+        "PromotionFlag",
+        "HighPerformerFlag",
+        "AgeGroup",
+        "TenureGroup",
+        "IncomeBand",
+        "CommuteBand",
+        "TrainingTier"
+      ],
+      "dtypes": {
+        "EmployeeID": "str",
+        "Age": "int64",
+        "Department": "str",
+        "JobLevel": "int64",
+        "YearsAtCompany": "int64",
+        "MonthlyIncome": "int64",
+        "JobSatisfaction": "int64",
+        "WorkLifeBalance": "int64",
+        "OverTime": "str",
+        "DistanceFromHome": "float64",
+        "PromotionLast5Years": "str",
+        "PerformanceRating": "int64",
+        "TrainingHoursLastYear": "int64",
+        "Attrition": "str",
+        "AttritionFlag": "int64",
+        "OverTimeFlag": "int64",
+        "PromotionFlag": "int64",
+        "HighPerformerFlag": "int64",
+        "AgeGroup": "str",
+        "TenureGroup": "str",
+        "IncomeBand": "str",
+        "CommuteBand": "str",
+        "TrainingTier": "str"
+      },
+      "numeric_columns": [
+        "Age",
+        "YearsAtCompany",
+        "MonthlyIncome",
+        "DistanceFromHome",
+        "TrainingHoursLastYear",
+        "JobLevel",
+        "JobSatisfaction",
+        "WorkLifeBalance",
+        "PerformanceRating"
+      ],
+      "categorical_columns": [
+        "Department",
+        "OverTime",
+        "PromotionLast5Years",
+        "Attrition"
+      ],
+      "memory_usage_bytes": 5969308,
+      "first_records": [
+        {
+          "EmployeeID": "EMP0000",
+          "Age": 42,
+          "Department": "Sales",
+          "JobLevel": 3,
+          "YearsAtCompany": 9,
+          "MonthlyIncome": 9866,
+          "JobSatisfaction": 4,
+          "WorkLifeBalance": 1,
+          "OverTime": "No",
+          "DistanceFromHome": 24.5,
+          "PromotionLast5Years": "Yes",
+          "PerformanceRating": 4,
+          "TrainingHoursLastYear": 19,
+          "Attrition": "No",
+          "AttritionFlag": 0,
+          "OverTimeFlag": 0,
+          "PromotionFlag": 1,
+          "HighPerformerFlag": 1,
+          "AgeGroup": "40-49",
+          "TenureGroup": "6-10 yrs",
+          "IncomeBand": "Q3 (Upper-Mid)",
+          "CommuteBand": "Moderate (11-25)",
+          "TrainingTier": "Low (<20h)"
+        },
+        {
+          "EmployeeID": "EMP0001",
+          "Age": 36,
+          "Department": "Sales",
+          "JobLevel": 3,
+          "YearsAtCompany": 7,
+          "MonthlyIncome": 8958,
+          "JobSatisfaction": 3,
+          "WorkLifeBalance": 3,
+          "OverTime": "No",
+          "DistanceFromHome": 10.0,
+          "PromotionLast5Years": "No",
+          "PerformanceRating": 2,
+          "TrainingHoursLastYear": 13,
+          "Attrition": "No",
+          "AttritionFlag": 0,
+          "OverTimeFlag": 0,
+          "PromotionFlag": 0,
+          "HighPerformerFlag": 0,
+          "AgeGroup": "30-39",
+          "TenureGroup": "6-10 yrs",
+          "IncomeBand": "Q3 (Upper-Mid)",
+          "CommuteBand": "Near (<=10)",
+          "TrainingTier": "Low (<20h)"
+        },
+        {
+          "EmployeeID": "EMP0002",
+          "Age": 44,
+          "Department": "Sales",
+          "JobLevel": 4,
+          "YearsAtCompany": 16,
+          "MonthlyIncome": 11716,
+          "JobSatisfaction": 4,
+          "WorkLifeBalance": 3,
+          "OverTime": "No",
+          "DistanceFromHome": 4.0,
+          "PromotionLast5Years": "No",
+          "PerformanceRating": 4,
+          "TrainingHoursLastYear": 13,
+          "Attrition": "No",
+          "AttritionFlag": 0,
+          "OverTimeFlag": 0,
+          "PromotionFlag": 0,
+          "HighPerformerFlag": 1,
+          "AgeGroup": "40-49",
+          "TenureGroup": "11-20 yrs",
+          "IncomeBand": "Q4 (Highest)",
+          "CommuteBand": "Near (<=10)",
+          "TrainingTier": "Low (<20h)"
+        },
+        {
+          "EmployeeID": "EMP0003",
+          "Age": 53,
+          "Department": "Finance",
+          "JobLevel": 4,
+          "YearsAtCompany": 30,
+          "MonthlyIncome": 17061,
+          "JobSatisfaction": 5,
+          "WorkLifeBalance": 3,
+          "OverTime": "No",
+          "DistanceFromHome": 7.1,
+          "PromotionLast5Years": "No",
+          "PerformanceRating": 3,
+          "TrainingHoursLastYear": 20,
+          "Attrition": "No",
+          "AttritionFlag": 0,
+          "OverTimeFlag": 0,
+          "PromotionFlag": 0,
+          "HighPerformerFlag": 1,
+          "AgeGroup": "50+",
+          "TenureGroup": "21+ yrs",
+          "IncomeBand": "Q4 (Highest)",
+          "CommuteBand": "Near (<=10)",
+          "TrainingTier": "Moderate (20-40h)"
+        },
+        {
+          "EmployeeID": "EMP0004",
+          "Age": 35,
+          "Department": "HR",
+          "JobLevel": 2,
+          "YearsAtCompany": 4,
+          "MonthlyIncome": 5738,
+          "JobSatisfaction": 2,
+          "WorkLifeBalance": 3,
+          "OverTime": "No",
+          "DistanceFromHome": 8.4,
+          "PromotionLast5Years": "No",
+          "PerformanceRating": 2,
+          "TrainingHoursLastYear": 15,
+          "Attrition": "No",
+          "AttritionFlag": 0,
+          "OverTimeFlag": 0,
+          "PromotionFlag": 0,
+          "HighPerformerFlag": 0,
+          "AgeGroup": "30-39",
+          "TenureGroup": "2-5 yrs",
+          "IncomeBand": "Q1 (Lowest)",
+          "CommuteBand": "Near (<=10)",
+          "TrainingTier": "Low (<20h)"
+        }
+      ],
+      "last_records": [
+        {
+          "EmployeeID": "EMP8993",
+          "Age": 22,
+          "Department": "Sales",
+          "JobLevel": 1,
+          "YearsAtCompany": 0,
+          "MonthlyIncome": 4060,
+          "JobSatisfaction": 1,
+          "WorkLifeBalance": 2,
+          "OverTime": "Yes",
+          "DistanceFromHome": 11.8,
+          "PromotionLast5Years": "No",
+          "PerformanceRating": 2,
+          "TrainingHoursLastYear": 14,
+          "Attrition": "No",
+          "AttritionFlag": 0,
+          "OverTimeFlag": 1,
+          "PromotionFlag": 0,
+          "HighPerformerFlag": 0,
+          "AgeGroup": "18-29",
+          "TenureGroup": "0-1 yrs",
+          "IncomeBand": "Q1 (Lowest)",
+          "CommuteBand": "Moderate (11-25)",
+          "TrainingTier": "Low (<20h)"
+        },
+        {
+          "EmployeeID": "EMP8994",
+          "Age": 37,
+          "Department": "Operations",
+          "JobLevel": 3,
+          "YearsAtCompany": 14,
+          "MonthlyIncome": 9522,
+          "JobSatisfaction": 4,
+          "WorkLifeBalance": 4,
+          "OverTime": "No",
+          "DistanceFromHome": 6.7,
+          "PromotionLast5Years": "No",
+          "PerformanceRating": 3,
+          "TrainingHoursLastYear": 16,
+          "Attrition": "No",
+          "AttritionFlag": 0,
+          "OverTimeFlag": 0,
+          "PromotionFlag": 0,
+          "HighPerformerFlag": 1,
+          "AgeGroup": "30-39",
+          "TenureGroup": "11-20 yrs",
+          "IncomeBand": "Q3 (Upper-Mid)",
+          "CommuteBand": "Near (<=10)",
+          "TrainingTier": "Low (<20h)"
+        },
+        {
+          "EmployeeID": "EMP8995",
+          "Age": 39,
+          "Department": "HR",
+          "JobLevel": 3,
+          "YearsAtCompany": 16,
+          "MonthlyIncome": 8906,
+          "JobSatisfaction": 2,
+          "WorkLifeBalance": 1,
+          "OverTime": "No",
+          "DistanceFromHome": 3.0,
+          "PromotionLast5Years": "No",
+          "PerformanceRating": 2,
+          "TrainingHoursLastYear": 16,
+          "Attrition": "Yes",
+          "AttritionFlag": 1,
+          "OverTimeFlag": 0,
+          "PromotionFlag": 0,
+          "HighPerformerFlag": 0,
+          "AgeGroup": "30-39",
+          "TenureGroup": "11-20 yrs",
+          "IncomeBand": "Q3 (Upper-Mid)",
+          "CommuteBand": "Near (<=10)",
+          "TrainingTier": "Low (<20h)"
+        },
+        {
+          "EmployeeID": "EMP8996",
+          "Age": 49,
+          "Department": "Sales",
+          "JobLevel": 2,
+          "YearsAtCompany": 8,
+          "MonthlyIncome": 7689,
+          "JobSatisfaction": 2,
+          "WorkLifeBalance": 3,
+          "OverTime": "No",
+          "DistanceFromHome": 7.1,
+          "PromotionLast5Years": "Yes",
+          "PerformanceRating": 4,
+          "TrainingHoursLastYear": 15,
+          "Attrition": "No",
+          "AttritionFlag": 0,
+          "OverTimeFlag": 0,
+          "PromotionFlag": 1,
+          "HighPerformerFlag": 1,
+          "AgeGroup": "40-49",
+          "TenureGroup": "6-10 yrs",
+          "IncomeBand": "Q2 (Lower-Mid)",
+          "CommuteBand": "Near (<=10)",
+          "TrainingTier": "Low (<20h)"
+        },
+        {
+          "EmployeeID": "EMP8997",
+          "Age": 53,
+          "Department": "Sales",
+          "JobLevel": 4,
+          "YearsAtCompany": 20,
+          "MonthlyIncome": 12514,
+          "JobSatisfaction": 3,
+          "WorkLifeBalance": 3,
+          "OverTime": "Yes",
+          "DistanceFromHome": 2.9,
+          "PromotionLast5Years": "No",
+          "PerformanceRating": 4,
+          "TrainingHoursLastYear": 15,
+          "Attrition": "No",
+          "AttritionFlag": 0,
+          "OverTimeFlag": 1,
+          "PromotionFlag": 0,
+          "HighPerformerFlag": 1,
+          "AgeGroup": "50+",
+          "TenureGroup": "11-20 yrs",
+          "IncomeBand": "Q4 (Highest)",
+          "CommuteBand": "Near (<=10)",
+          "TrainingTier": "Low (<20h)"
+        }
+      ],
+      "column_details": [
+        {
+          "column": "EmployeeID",
+          "dtype": "str",
+          "non_null_count": 8998,
+          "null_count": 0,
+          "unique_count": 8998,
+          "sample_values": [
+            "EMP0000",
+            "EMP0001",
+            "EMP0002"
+          ]
+        },
+        {
+          "column": "Age",
+          "dtype": "int64",
+          "non_null_count": 8998,
+          "null_count": 0,
+          "unique_count": 39,
+          "sample_values": [
+            42,
+            36,
+            44
+          ]
+        },
+        {
+          "column": "Department",
+          "dtype": "str",
+          "non_null_count": 8998,
+          "null_count": 0,
+          "unique_count": 7,
+          "sample_values": [
+            "Sales",
+            "Sales",
+            "Sales"
+          ]
+        },
+        {
+          "column": "JobLevel",
+          "dtype": "int64",
+          "non_null_count": 8998,
+          "null_count": 0,
+          "unique_count": 5,
+          "sample_values": [
+            3,
+            3,
+            4
+          ]
+        },
+        {
+          "column": "YearsAtCompany",
+          "dtype": "int64",
+          "non_null_count": 8998,
+          "null_count": 0,
+          "unique_count": 36,
+          "sample_values": [
+            9,
+            7,
+            16
+          ]
+        },
+        {
+          "column": "MonthlyIncome",
+          "dtype": "int64",
+          "non_null_count": 8998,
+          "null_count": 0,
+          "unique_count": 6342,
+          "sample_values": [
+            9866,
+            8958,
+            11716
+          ]
+        },
+        {
+          "column": "JobSatisfaction",
+          "dtype": "int64",
+          "non_null_count": 8998,
+          "null_count": 0,
+          "unique_count": 5,
+          "sample_values": [
+            4,
+            3,
+            4
+          ]
+        },
+        {
+          "column": "WorkLifeBalance",
+          "dtype": "int64",
+          "non_null_count": 8998,
+          "null_count": 0,
+          "unique_count": 4,
+          "sample_values": [
+            1,
+            3,
+            3
+          ]
+        },
+        {
+          "column": "OverTime",
+          "dtype": "str",
+          "non_null_count": 8998,
+          "null_count": 0,
+          "unique_count": 2,
+          "sample_values": [
+            "No",
+            "No",
+            "No"
+          ]
+        },
+        {
+          "column": "DistanceFromHome",
+          "dtype": "float64",
+          "non_null_count": 8998,
+          "null_count": 0,
+          "unique_count": 374,
+          "sample_values": [
+            24.5,
+            10.0,
+            4.0
+          ]
+        },
+        {
+          "column": "PromotionLast5Years",
+          "dtype": "str",
+          "non_null_count": 8998,
+          "null_count": 0,
+          "unique_count": 2,
+          "sample_values": [
+            "Yes",
+            "No",
+            "No"
+          ]
+        },
+        {
+          "column": "PerformanceRating",
+          "dtype": "int64",
+          "non_null_count": 8998,
+          "null_count": 0,
+          "unique_count": 4,
+          "sample_values": [
+            4,
+            2,
+            4
+          ]
+        },
+        {
+          "column": "TrainingHoursLastYear",
+          "dtype": "int64",
+          "non_null_count": 8998,
+          "null_count": 0,
+          "unique_count": 30,
+          "sample_values": [
+            19,
+            13,
+            13
+          ]
+        },
+        {
+          "column": "Attrition",
+          "dtype": "str",
+          "non_null_count": 8998,
+          "null_count": 0,
+          "unique_count": 2,
+          "sample_values": [
+            "No",
+            "No",
+            "No"
+          ]
+        },
+        {
+          "column": "AttritionFlag",
+          "dtype": "int64",
+          "non_null_count": 8998,
+          "null_count": 0,
+          "unique_count": 2,
+          "sample_values": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "column": "OverTimeFlag",
+          "dtype": "int64",
+          "non_null_count": 8998,
+          "null_count": 0,
+          "unique_count": 2,
+          "sample_values": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "column": "PromotionFlag",
+          "dtype": "int64",
+          "non_null_count": 8998,
+          "null_count": 0,
+          "unique_count": 2,
+          "sample_values": [
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "column": "HighPerformerFlag",
+          "dtype": "int64",
+          "non_null_count": 8998,
+          "null_count": 0,
+          "unique_count": 2,
+          "sample_values": [
+            1,
+            0,
+            1
+          ]
+        },
+        {
+          "column": "AgeGroup",
+          "dtype": "str",
+          "non_null_count": 8998,
+          "null_count": 0,
+          "unique_count": 4,
+          "sample_values": [
+            "40-49",
+            "30-39",
+            "40-49"
+          ]
+        },
+        {
+          "column": "TenureGroup",
+          "dtype": "str",
+          "non_null_count": 8998,
+          "null_count": 0,
+          "unique_count": 5,
+          "sample_values": [
+            "6-10 yrs",
+            "6-10 yrs",
+            "11-20 yrs"
+          ]
+        },
+        {
+          "column": "IncomeBand",
+          "dtype": "str",
+          "non_null_count": 8998,
+          "null_count": 0,
+          "unique_count": 4,
+          "sample_values": [
+            "Q3 (Upper-Mid)",
+            "Q3 (Upper-Mid)",
+            "Q4 (Highest)"
+          ]
+        },
+        {
+          "column": "CommuteBand",
+          "dtype": "str",
+          "non_null_count": 8998,
+          "null_count": 0,
+          "unique_count": 3,
+          "sample_values": [
+            "Moderate (11-25)",
+            "Near (<=10)",
+            "Near (<=10)"
+          ]
+        },
+        {
+          "column": "TrainingTier",
+          "dtype": "str",
+          "non_null_count": 8998,
+          "null_count": 0,
+          "unique_count": 2,
+          "sample_values": [
+            "Low (<20h)",
+            "Low (<20h)",
+            "Low (<20h)"
+          ]
+        }
+      ]
+    }
+  },
+  "data_quality_audit": {
+    "raw_shape": [
+      8998,
+      14
+    ],
+    "cleaned_shape": [
+      8998,
+      14
+    ],
+    "raw_missing": {
+      "total_missing_cells": 0,
+      "rows_with_missing": 0,
+      "columns_with_missing": [],
+      "per_column": {
+        "EmployeeID": {
+          "missing_count": 0,
+          "missing_pct": 0.0
+        },
+        "Age": {
+          "missing_count": 0,
+          "missing_pct": 0.0
+        },
+        "Department": {
+          "missing_count": 0,
+          "missing_pct": 0.0
+        },
+        "JobLevel": {
+          "missing_count": 0,
+          "missing_pct": 0.0
+        },
+        "YearsAtCompany": {
+          "missing_count": 0,
+          "missing_pct": 0.0
+        },
+        "MonthlyIncome": {
+          "missing_count": 0,
+          "missing_pct": 0.0
+        },
+        "JobSatisfaction": {
+          "missing_count": 0,
+          "missing_pct": 0.0
+        },
+        "WorkLifeBalance": {
+          "missing_count": 0,
+          "missing_pct": 0.0
+        },
+        "OverTime": {
+          "missing_count": 0,
+          "missing_pct": 0.0
+        },
+        "DistanceFromHome": {
+          "missing_count": 0,
+          "missing_pct": 0.0
+        },
+        "PromotionLast5Years": {
+          "missing_count": 0,
+          "missing_pct": 0.0
+        },
+        "PerformanceRating": {
+          "missing_count": 0,
+          "missing_pct": 0.0
+        },
+        "TrainingHoursLastYear": {
+          "missing_count": 0,
+          "missing_pct": 0.0
+        },
+        "Attrition": {
+          "missing_count": 0,
+          "missing_pct": 0.0
+        }
+      }
+    },
+    "raw_duplicates": {
+      "exact_duplicate_rows": 0,
+      "duplicate_id_rows": 0,
+      "sample_duplicate_ids": []
+    },
+    "raw_inconsistencies": {
+      "categorical_issues": {},
+      "numeric_range_issues": {},
+      "id_format_issues": 0,
+      "total_issue_columns": 0
+    },
+    "standardization": {
+      "standardized_columns": {},
+      "invalid_numerics_set_to_na": {}
+    },
+    "deduplication": {
+      "exact_duplicates_removed": 0,
+      "id_duplicates_removed": 0,
+      "total_duplicates_removed": 0
+    },
+    "missing_handling": {
+      "actions": [],
+      "remaining_missing_cells": 0
+    },
+    "outliers": {
+      "Age": {
+        "iqr": {
+          "count": 0,
+          "pct": 0.0,
+          "q1": 31.0,
+          "q3": 44.0,
+          "iqr": 13.0,
+          "lower_bound": 11.5,
+          "upper_bound": 63.5,
+          "min_observed": 22.0,
+          "max_observed": 60.0
+        },
+        "zscore": {
+          "count": 0,
+          "pct": 0.0,
+          "threshold": 3.0
+        }
+      },
+      "YearsAtCompany": {
+        "iqr": {
+          "count": 131,
+          "pct": 1.4559,
+          "q1": 2.0,
+          "q3": 12.0,
+          "iqr": 10.0,
+          "lower_bound": -13.0,
+          "upper_bound": 27.0,
+          "min_observed": 0.0,
+          "max_observed": 35.0
+        },
+        "zscore": {
+          "count": 78,
+          "pct": 0.8669,
+          "threshold": 3.0
+        }
+      },
+      "MonthlyIncome": {
+        "iqr": {
+          "count": 12,
+          "pct": 0.1334,
+          "q1": 6033.25,
+          "q3": 11475.75,
+          "iqr": 5442.5,
+          "lower_bound": -2130.5,
+          "upper_bound": 19639.5,
+          "min_observed": 3000.0,
+          "max_observed": 21410.0
+        },
+        "zscore": {
+          "count": 16,
+          "pct": 0.1778,
+          "threshold": 3.0
+        }
+      },
+      "DistanceFromHome": {
+        "iqr": {
+          "count": 270,
+          "pct": 3.0007,
+          "q1": 4.7,
+          "q3": 13.4,
+          "iqr": 8.7,
+          "lower_bound": -8.35,
+          "upper_bound": 26.45,
+          "min_observed": 1.0,
+          "max_observed": 50.0
+        },
+        "zscore": {
+          "count": 124,
+          "pct": 1.3781,
+          "threshold": 3.0
+        }
+      },
+      "TrainingHoursLastYear": {
+        "iqr": {
+          "count": 110,
+          "pct": 1.2225,
+          "q1": 12.0,
+          "q3": 17.0,
+          "iqr": 5.0,
+          "lower_bound": 4.5,
+          "upper_bound": 24.5,
+          "min_observed": 2.0,
+          "max_observed": 31.0
+        },
+        "zscore": {
+          "count": 30,
+          "pct": 0.3334,
+          "threshold": 3.0
+        }
+      }
+    }
+  },
+  "data_quality_report_rows": [
+    {
+      "column": "EmployeeID",
+      "raw_dtype": "str",
+      "cleaned_dtype": "str",
+      "raw_row_count": 8998,
+      "cleaned_row_count": 8998,
+      "raw_missing_count": 0,
+      "cleaned_missing_count": 0,
+      "unique_values": 8998,
+      "iqr_outlier_count": 0,
+      "zscore_outlier_count": 0,
+      "raw_exact_duplicates": 0,
+      "cleaned_exact_duplicates": 0
+    },
+    {
+      "column": "Age",
+      "raw_dtype": "int64",
+      "cleaned_dtype": "int64",
+      "raw_row_count": 8998,
+      "cleaned_row_count": 8998,
+      "raw_missing_count": 0,
+      "cleaned_missing_count": 0,
+      "unique_values": 39,
+      "iqr_outlier_count": 0,
+      "zscore_outlier_count": 0,
+      "raw_exact_duplicates": 0,
+      "cleaned_exact_duplicates": 0
+    },
+    {
+      "column": "Department",
+      "raw_dtype": "str",
+      "cleaned_dtype": "str",
+      "raw_row_count": 8998,
+      "cleaned_row_count": 8998,
+      "raw_missing_count": 0,
+      "cleaned_missing_count": 0,
+      "unique_values": 7,
+      "iqr_outlier_count": 0,
+      "zscore_outlier_count": 0,
+      "raw_exact_duplicates": 0,
+      "cleaned_exact_duplicates": 0
+    },
+    {
+      "column": "JobLevel",
+      "raw_dtype": "int64",
+      "cleaned_dtype": "int64",
+      "raw_row_count": 8998,
+      "cleaned_row_count": 8998,
+      "raw_missing_count": 0,
+      "cleaned_missing_count": 0,
+      "unique_values": 5,
+      "iqr_outlier_count": 0,
+      "zscore_outlier_count": 0,
+      "raw_exact_duplicates": 0,
+      "cleaned_exact_duplicates": 0
+    },
+    {
+      "column": "YearsAtCompany",
+      "raw_dtype": "int64",
+      "cleaned_dtype": "int64",
+      "raw_row_count": 8998,
+      "cleaned_row_count": 8998,
+      "raw_missing_count": 0,
+      "cleaned_missing_count": 0,
+      "unique_values": 36,
+      "iqr_outlier_count": 131,
+      "zscore_outlier_count": 78,
+      "raw_exact_duplicates": 0,
+      "cleaned_exact_duplicates": 0
+    },
+    {
+      "column": "MonthlyIncome",
+      "raw_dtype": "int64",
+      "cleaned_dtype": "int64",
+      "raw_row_count": 8998,
+      "cleaned_row_count": 8998,
+      "raw_missing_count": 0,
+      "cleaned_missing_count": 0,
+      "unique_values": 6342,
+      "iqr_outlier_count": 12,
+      "zscore_outlier_count": 16,
+      "raw_exact_duplicates": 0,
+      "cleaned_exact_duplicates": 0
+    },
+    {
+      "column": "JobSatisfaction",
+      "raw_dtype": "int64",
+      "cleaned_dtype": "int64",
+      "raw_row_count": 8998,
+      "cleaned_row_count": 8998,
+      "raw_missing_count": 0,
+      "cleaned_missing_count": 0,
+      "unique_values": 5,
+      "iqr_outlier_count": 0,
+      "zscore_outlier_count": 0,
+      "raw_exact_duplicates": 0,
+      "cleaned_exact_duplicates": 0
+    },
+    {
+      "column": "WorkLifeBalance",
+      "raw_dtype": "int64",
+      "cleaned_dtype": "int64",
+      "raw_row_count": 8998,
+      "cleaned_row_count": 8998,
+      "raw_missing_count": 0,
+      "cleaned_missing_count": 0,
+      "unique_values": 4,
+      "iqr_outlier_count": 0,
+      "zscore_outlier_count": 0,
+      "raw_exact_duplicates": 0,
+      "cleaned_exact_duplicates": 0
+    },
+    {
+      "column": "OverTime",
+      "raw_dtype": "str",
+      "cleaned_dtype": "str",
+      "raw_row_count": 8998,
+      "cleaned_row_count": 8998,
+      "raw_missing_count": 0,
+      "cleaned_missing_count": 0,
+      "unique_values": 2,
+      "iqr_outlier_count": 0,
+      "zscore_outlier_count": 0,
+      "raw_exact_duplicates": 0,
+      "cleaned_exact_duplicates": 0
+    },
+    {
+      "column": "DistanceFromHome",
+      "raw_dtype": "float64",
+      "cleaned_dtype": "float64",
+      "raw_row_count": 8998,
+      "cleaned_row_count": 8998,
+      "raw_missing_count": 0,
+      "cleaned_missing_count": 0,
+      "unique_values": 374,
+      "iqr_outlier_count": 270,
+      "zscore_outlier_count": 124,
+      "raw_exact_duplicates": 0,
+      "cleaned_exact_duplicates": 0
+    },
+    {
+      "column": "PromotionLast5Years",
+      "raw_dtype": "str",
+      "cleaned_dtype": "str",
+      "raw_row_count": 8998,
+      "cleaned_row_count": 8998,
+      "raw_missing_count": 0,
+      "cleaned_missing_count": 0,
+      "unique_values": 2,
+      "iqr_outlier_count": 0,
+      "zscore_outlier_count": 0,
+      "raw_exact_duplicates": 0,
+      "cleaned_exact_duplicates": 0
+    },
+    {
+      "column": "PerformanceRating",
+      "raw_dtype": "int64",
+      "cleaned_dtype": "int64",
+      "raw_row_count": 8998,
+      "cleaned_row_count": 8998,
+      "raw_missing_count": 0,
+      "cleaned_missing_count": 0,
+      "unique_values": 4,
+      "iqr_outlier_count": 0,
+      "zscore_outlier_count": 0,
+      "raw_exact_duplicates": 0,
+      "cleaned_exact_duplicates": 0
+    },
+    {
+      "column": "TrainingHoursLastYear",
+      "raw_dtype": "int64",
+      "cleaned_dtype": "int64",
+      "raw_row_count": 8998,
+      "cleaned_row_count": 8998,
+      "raw_missing_count": 0,
+      "cleaned_missing_count": 0,
+      "unique_values": 30,
+      "iqr_outlier_count": 110,
+      "zscore_outlier_count": 30,
+      "raw_exact_duplicates": 0,
+      "cleaned_exact_duplicates": 0
+    },
+    {
+      "column": "Attrition",
+      "raw_dtype": "str",
+      "cleaned_dtype": "str",
+      "raw_row_count": 8998,
+      "cleaned_row_count": 8998,
+      "raw_missing_count": 0,
+      "cleaned_missing_count": 0,
+      "unique_values": 2,
+      "iqr_outlier_count": 0,
+      "zscore_outlier_count": 0,
+      "raw_exact_duplicates": 0,
+      "cleaned_exact_duplicates": 0
+    }
+  ],
+  "descriptive_statistics": {
+    "total_records": 8998,
+    "numeric_summary": {
+      "Age": {
+        "count": 8998,
+        "mean": 37.71,
+        "median": 37.0,
+        "mode": 22.0,
+        "std": 9.4,
+        "variance": 88.37,
+        "min": 22.0,
+        "q1": 31.0,
+        "q3": 44.0,
+        "iqr": 13.0,
+        "max": 60.0,
+        "skewness": 0.2053,
+        "kurtosis": -0.5901
+      },
+      "YearsAtCompany": {
+        "count": 8998,
+        "mean": 7.79,
+        "median": 6.0,
+        "mode": 0.0,
+        "std": 7.17,
+        "variance": 51.45,
+        "min": 0.0,
+        "q1": 2.0,
+        "q3": 12.0,
+        "iqr": 10.0,
+        "max": 35.0,
+        "skewness": 1.0383,
+        "kurtosis": 0.6152
+      },
+      "MonthlyIncome": {
+        "count": 8998,
+        "mean": 8961.02,
+        "median": 8665.5,
+        "mode": 5924.0,
+        "std": 3507.97,
+        "variance": 12305839.06,
+        "min": 3000.0,
+        "q1": 6033.25,
+        "q3": 11475.75,
+        "iqr": 5442.5,
+        "max": 21410.0,
+        "skewness": 0.5482,
+        "kurtosis": -0.3525
+      },
+      "DistanceFromHome": {
+        "count": 8998,
+        "mean": 9.89,
+        "median": 8.3,
+        "mode": 1.0,
+        "std": 6.96,
+        "variance": 48.46,
+        "min": 1.0,
+        "q1": 4.7,
+        "q3": 13.4,
+        "iqr": 8.7,
+        "max": 50.0,
+        "skewness": 1.3561,
+        "kurtosis": 2.49
+      },
+      "TrainingHoursLastYear": {
+        "count": 8998,
+        "mean": 14.98,
+        "median": 15.0,
+        "mode": 14.0,
+        "std": 3.88,
+        "variance": 15.05,
+        "min": 2.0,
+        "q1": 12.0,
+        "q3": 17.0,
+        "iqr": 5.0,
+        "max": 31.0,
+        "skewness": 0.2568,
+        "kurtosis": 0.0521
+      },
+      "JobLevel": {
+        "count": 8998,
+        "mean": 2.38,
+        "median": 2.0,
+        "mode": 1.0,
+        "std": 1.14,
+        "variance": 1.3,
+        "min": 1.0,
+        "q1": 1.0,
+        "q3": 3.0,
+        "iqr": 2.0,
+        "max": 5.0,
+        "skewness": 0.3702,
+        "kurtosis": -0.784
+      },
+      "JobSatisfaction": {
+        "count": 8998,
+        "mean": 3.36,
+        "median": 3.0,
+        "mode": 3.0,
+        "std": 1.06,
+        "variance": 1.13,
+        "min": 1.0,
+        "q1": 3.0,
+        "q3": 4.0,
+        "iqr": 1.0,
+        "max": 5.0,
+        "skewness": -0.261,
+        "kurtosis": -0.4639
+      },
+      "WorkLifeBalance": {
+        "count": 8998,
+        "mean": 2.76,
+        "median": 3.0,
+        "mode": 3.0,
+        "std": 0.89,
+        "variance": 0.8,
+        "min": 1.0,
+        "q1": 2.0,
+        "q3": 3.0,
+        "iqr": 1.0,
+        "max": 4.0,
+        "skewness": -0.3394,
+        "kurtosis": -0.6012
+      },
+      "PerformanceRating": {
+        "count": 8998,
+        "mean": 2.6,
+        "median": 3.0,
+        "mode": 3.0,
+        "std": 0.74,
+        "variance": 0.54,
+        "min": 1.0,
+        "q1": 2.0,
+        "q3": 3.0,
+        "iqr": 1.0,
+        "max": 4.0,
+        "skewness": 0.0292,
+        "kurtosis": -0.3478
+      }
+    },
+    "categorical_summary": {
+      "Department": {
+        "count": 8998,
+        "unique_count": 7,
+        "top_category": "Sales",
+        "top_frequency": 2209,
+        "top_pct": 24.55,
+        "frequencies": {
+          "Sales": 2209,
+          "Engineering": 1834,
+          "Operations": 1357,
+          "Marketing": 1059,
+          "IT": 937,
+          "Finance": 936,
+          "HR": 666
+        }
+      },
+      "OverTime": {
+        "count": 8998,
+        "unique_count": 2,
+        "top_category": "No",
+        "top_frequency": 6459,
+        "top_pct": 71.78,
+        "frequencies": {
+          "No": 6459,
+          "Yes": 2539
+        }
+      },
+      "PromotionLast5Years": {
+        "count": 8998,
+        "unique_count": 2,
+        "top_category": "No",
+        "top_frequency": 8187,
+        "top_pct": 90.99,
+        "frequencies": {
+          "No": 8187,
+          "Yes": 811
+        }
+      },
+      "Attrition": {
+        "count": 8998,
+        "unique_count": 2,
+        "top_category": "No",
+        "top_frequency": 8204,
+        "top_pct": 91.18,
+        "frequencies": {
+          "No": 8204,
+          "Yes": 794
+        }
+      }
+    }
+  },
+  "univariate_analysis": {
+    "continuous": {
+      "Age": {
+        "total": 8998,
+        "bins": [
+          {
+            "range_start": 22.0,
+            "range_end": 25.8,
+            "count": 1034,
+            "percentage": 11.49
+          },
+          {
+            "range_start": 25.8,
+            "range_end": 29.6,
+            "count": 895,
+            "percentage": 9.95
+          },
+          {
+            "range_start": 29.6,
+            "range_end": 33.4,
+            "count": 1176,
+            "percentage": 13.07
+          },
+          {
+            "range_start": 33.4,
+            "range_end": 37.2,
+            "count": 1404,
+            "percentage": 15.6
+          },
+          {
+            "range_start": 37.2,
+            "range_end": 41.0,
+            "count": 1059,
+            "percentage": 11.77
+          },
+          {
+            "range_start": 41.0,
+            "range_end": 44.8,
+            "count": 1271,
+            "percentage": 14.13
+          },
+          {
+            "range_start": 44.8,
+            "range_end": 48.6,
+            "count": 923,
+            "percentage": 10.26
+          },
+          {
+            "range_start": 48.6,
+            "range_end": 52.4,
+            "count": 616,
+            "percentage": 6.85
+          },
+          {
+            "range_start": 52.4,
+            "range_end": 56.2,
+            "count": 353,
+            "percentage": 3.92
+          },
+          {
+            "range_start": 56.2,
+            "range_end": 60.0,
+            "count": 267,
+            "percentage": 2.97
+          }
+        ],
+        "percentiles": {
+          "p5": 22.0,
+          "p10": 25.0,
+          "p25": 31.0,
+          "p50": 37.0,
+          "p75": 44.0,
+          "p90": 50.0,
+          "p95": 54.0
+        }
+      },
+      "YearsAtCompany": {
+        "total": 8998,
+        "bins": [
+          {
+            "range_start": 0.0,
+            "range_end": 3.5,
+            "count": 3232,
+            "percentage": 35.92
+          },
+          {
+            "range_start": 3.5,
+            "range_end": 7.0,
+            "count": 1499,
+            "percentage": 16.66
+          },
+          {
+            "range_start": 7.0,
+            "range_end": 10.5,
+            "count": 1569,
+            "percentage": 17.44
+          },
+          {
+            "range_start": 10.5,
+            "range_end": 14.0,
+            "count": 861,
+            "percentage": 9.57
+          },
+          {
+            "range_start": 14.0,
+            "range_end": 17.5,
+            "count": 830,
+            "percentage": 9.22
+          },
+          {
+            "range_start": 17.5,
+            "range_end": 21.0,
+            "count": 396,
+            "percentage": 4.4
+          },
+          {
+            "range_start": 21.0,
+            "range_end": 24.5,
+            "count": 328,
+            "percentage": 3.65
+          },
+          {
+            "range_start": 24.5,
+            "range_end": 28.0,
+            "count": 152,
+            "percentage": 1.69
+          },
+          {
+            "range_start": 28.0,
+            "range_end": 31.5,
+            "count": 86,
+            "percentage": 0.96
+          },
+          {
+            "range_start": 31.5,
+            "range_end": 35.0,
+            "count": 45,
+            "percentage": 0.5
+          }
+        ],
+        "percentiles": {
+          "p5": 0.0,
+          "p10": 0.0,
+          "p25": 2.0,
+          "p50": 6.0,
+          "p75": 12.0,
+          "p90": 18.0,
+          "p95": 22.0
+        }
+      },
+      "MonthlyIncome": {
+        "total": 8998,
+        "bins": [
+          {
+            "range_start": 3000.0,
+            "range_end": 4841.0,
+            "count": 1047,
+            "percentage": 11.64
+          },
+          {
+            "range_start": 4841.0,
+            "range_end": 6682.0,
+            "count": 1948,
+            "percentage": 21.65
+          },
+          {
+            "range_start": 6682.0,
+            "range_end": 8523.0,
+            "count": 1343,
+            "percentage": 14.93
+          },
+          {
+            "range_start": 8523.0,
+            "range_end": 10364.0,
+            "count": 1727,
+            "percentage": 19.19
+          },
+          {
+            "range_start": 10364.0,
+            "range_end": 12205.0,
+            "count": 1227,
+            "percentage": 13.64
+          },
+          {
+            "range_start": 12205.0,
+            "range_end": 14046.0,
+            "count": 846,
+            "percentage": 9.4
+          },
+          {
+            "range_start": 14046.0,
+            "range_end": 15887.0,
+            "count": 514,
+            "percentage": 5.71
+          },
+          {
+            "range_start": 15887.0,
+            "range_end": 17728.0,
+            "count": 233,
+            "percentage": 2.59
+          },
+          {
+            "range_start": 17728.0,
+            "range_end": 19569.0,
+            "count": 99,
+            "percentage": 1.1
+          },
+          {
+            "range_start": 19569.0,
+            "range_end": 21410.0,
+            "count": 14,
+            "percentage": 0.16
+          }
+        ],
+        "percentiles": {
+          "p5": 4209.0,
+          "p10": 4700.0,
+          "p25": 6033.25,
+          "p50": 8665.5,
+          "p75": 11475.75,
+          "p90": 13874.3,
+          "p95": 15413.75
+        }
+      },
+      "DistanceFromHome": {
+        "total": 8998,
+        "bins": [
+          {
+            "range_start": 1.0,
+            "range_end": 5.9,
+            "count": 2999,
+            "percentage": 33.33
+          },
+          {
+            "range_start": 5.9,
+            "range_end": 10.8,
+            "count": 2787,
+            "percentage": 30.97
+          },
+          {
+            "range_start": 10.8,
+            "range_end": 15.7,
+            "count": 1645,
+            "percentage": 18.28
+          },
+          {
+            "range_start": 15.7,
+            "range_end": 20.6,
+            "count": 823,
+            "percentage": 9.15
+          },
+          {
+            "range_start": 20.6,
+            "range_end": 25.5,
+            "count": 419,
+            "percentage": 4.66
+          },
+          {
+            "range_start": 25.5,
+            "range_end": 30.4,
+            "count": 193,
+            "percentage": 2.14
+          },
+          {
+            "range_start": 30.4,
+            "range_end": 35.3,
+            "count": 71,
+            "percentage": 0.79
+          },
+          {
+            "range_start": 35.3,
+            "range_end": 40.2,
+            "count": 42,
+            "percentage": 0.47
+          },
+          {
+            "range_start": 40.2,
+            "range_end": 45.1,
+            "count": 10,
+            "percentage": 0.11
+          },
+          {
+            "range_start": 45.1,
+            "range_end": 50.0,
+            "count": 9,
+            "percentage": 0.1
+          }
+        ],
+        "percentiles": {
+          "p5": 1.8,
+          "p10": 2.7,
+          "p25": 4.7,
+          "p50": 8.3,
+          "p75": 13.4,
+          "p90": 19.4,
+          "p95": 23.3
+        }
+      },
+      "TrainingHoursLastYear": {
+        "total": 8998,
+        "bins": [
+          {
+            "range_start": 2.0,
+            "range_end": 4.9,
+            "count": 7,
+            "percentage": 0.08
+          },
+          {
+            "range_start": 4.9,
+            "range_end": 7.8,
+            "count": 171,
+            "percentage": 1.9
+          },
+          {
+            "range_start": 7.8,
+            "range_end": 10.7,
+            "count": 901,
+            "percentage": 10.01
+          },
+          {
+            "range_start": 10.7,
+            "range_end": 13.6,
+            "count": 2199,
+            "percentage": 24.44
+          },
+          {
+            "range_start": 13.6,
+            "range_end": 16.5,
+            "count": 2757,
+            "percentage": 30.64
+          },
+          {
+            "range_start": 16.5,
+            "range_end": 19.4,
+            "count": 1828,
+            "percentage": 20.32
+          },
+          {
+            "range_start": 19.4,
+            "range_end": 22.3,
+            "count": 835,
+            "percentage": 9.28
+          },
+          {
+            "range_start": 22.3,
+            "range_end": 25.2,
+            "count": 242,
+            "percentage": 2.69
+          },
+          {
+            "range_start": 25.2,
+            "range_end": 28.1,
+            "count": 52,
+            "percentage": 0.58
+          },
+          {
+            "range_start": 28.1,
+            "range_end": 31.0,
+            "count": 6,
+            "percentage": 0.07
+          }
+        ],
+        "percentiles": {
+          "p5": 9.0,
+          "p10": 10.0,
+          "p25": 12.0,
+          "p50": 15.0,
+          "p75": 17.0,
+          "p90": 20.0,
+          "p95": 22.0
+        }
+      }
+    },
+    "ordinal": {
+      "JobLevel": {
+        "total": 8998,
+        "distribution": [
+          {
+            "category": "1",
+            "count": 2580,
+            "percentage": 28.67
+          },
+          {
+            "category": "2",
+            "count": 2336,
+            "percentage": 25.96
+          },
+          {
+            "category": "3",
+            "count": 2515,
+            "percentage": 27.95
+          },
+          {
+            "category": "4",
+            "count": 1238,
+            "percentage": 13.76
+          },
+          {
+            "category": "5",
+            "count": 329,
+            "percentage": 3.66
+          }
+        ]
+      },
+      "JobSatisfaction": {
+        "total": 8998,
+        "distribution": [
+          {
+            "category": "1",
+            "count": 461,
+            "percentage": 5.12
+          },
+          {
+            "category": "2",
+            "count": 1295,
+            "percentage": 14.39
+          },
+          {
+            "category": "3",
+            "count": 3118,
+            "percentage": 34.65
+          },
+          {
+            "category": "4",
+            "count": 2754,
+            "percentage": 30.61
+          },
+          {
+            "category": "5",
+            "count": 1370,
+            "percentage": 15.23
+          }
+        ]
+      },
+      "WorkLifeBalance": {
+        "total": 8998,
+        "distribution": [
+          {
+            "category": "1",
+            "count": 881,
+            "percentage": 9.79
+          },
+          {
+            "category": "2",
+            "count": 2275,
+            "percentage": 25.28
+          },
+          {
+            "category": "3",
+            "count": 3962,
+            "percentage": 44.03
+          },
+          {
+            "category": "4",
+            "count": 1880,
+            "percentage": 20.89
+          }
+        ]
+      },
+      "PerformanceRating": {
+        "total": 8998,
+        "distribution": [
+          {
+            "category": "1",
+            "count": 452,
+            "percentage": 5.02
+          },
+          {
+            "category": "2",
+            "count": 3586,
+            "percentage": 39.85
+          },
+          {
+            "category": "3",
+            "count": 4044,
+            "percentage": 44.94
+          },
+          {
+            "category": "4",
+            "count": 916,
+            "percentage": 10.18
+          }
+        ]
+      }
+    },
+    "categorical": {
+      "Department": {
+        "total": 8998,
+        "distribution": [
+          {
+            "category": "Engineering",
+            "count": 1834,
+            "percentage": 20.38
+          },
+          {
+            "category": "Finance",
+            "count": 936,
+            "percentage": 10.4
+          },
+          {
+            "category": "HR",
+            "count": 666,
+            "percentage": 7.4
+          },
+          {
+            "category": "IT",
+            "count": 937,
+            "percentage": 10.41
+          },
+          {
+            "category": "Marketing",
+            "count": 1059,
+            "percentage": 11.77
+          },
+          {
+            "category": "Operations",
+            "count": 1357,
+            "percentage": 15.08
+          },
+          {
+            "category": "Sales",
+            "count": 2209,
+            "percentage": 24.55
+          }
+        ]
+      },
+      "OverTime": {
+        "total": 8998,
+        "distribution": [
+          {
+            "category": "No",
+            "count": 6459,
+            "percentage": 71.78
+          },
+          {
+            "category": "Yes",
+            "count": 2539,
+            "percentage": 28.22
+          }
+        ]
+      },
+      "PromotionLast5Years": {
+        "total": 8998,
+        "distribution": [
+          {
+            "category": "No",
+            "count": 8187,
+            "percentage": 90.99
+          },
+          {
+            "category": "Yes",
+            "count": 811,
+            "percentage": 9.01
+          }
+        ]
+      },
+      "Attrition": {
+        "total": 8998,
+        "distribution": [
+          {
+            "category": "No",
+            "count": 8204,
+            "percentage": 91.18
+          },
+          {
+            "category": "Yes",
+            "count": 794,
+            "percentage": 8.82
+          }
+        ]
+      }
+    }
+  },
+  "bivariate_analysis": {
+    "categorical_and_cohort_vs_attrition": {
+      "Department": {
+        "feature": "Department",
+        "breakdown": [
+          {
+            "Department": "Sales",
+            "total_employees": 2209,
+            "attrition_count": 210,
+            "retained_count": 1999,
+            "attrition_rate_pct": 9.51
+          },
+          {
+            "Department": "Engineering",
+            "total_employees": 1834,
+            "attrition_count": 171,
+            "retained_count": 1663,
+            "attrition_rate_pct": 9.32
+          },
+          {
+            "Department": "IT",
+            "total_employees": 937,
+            "attrition_count": 82,
+            "retained_count": 855,
+            "attrition_rate_pct": 8.75
+          },
+          {
+            "Department": "Operations",
+            "total_employees": 1357,
+            "attrition_count": 118,
+            "retained_count": 1239,
+            "attrition_rate_pct": 8.7
+          },
+          {
+            "Department": "Marketing",
+            "total_employees": 1059,
+            "attrition_count": 91,
+            "retained_count": 968,
+            "attrition_rate_pct": 8.59
+          },
+          {
+            "Department": "Finance",
+            "total_employees": 936,
+            "attrition_count": 77,
+            "retained_count": 859,
+            "attrition_rate_pct": 8.23
+          },
+          {
+            "Department": "HR",
+            "total_employees": 666,
+            "attrition_count": 45,
+            "retained_count": 621,
+            "attrition_rate_pct": 6.76
+          }
+        ],
+        "chi2_statistic": 5.9058,
+        "p_value": 0.43382,
+        "degrees_of_freedom": 6,
+        "cramers_v": 0.0256,
+        "statistically_significant_0_05": false
+      },
+      "OverTime": {
+        "feature": "OverTime",
+        "breakdown": [
+          {
+            "OverTime": "Yes",
+            "total_employees": 2539,
+            "attrition_count": 304,
+            "retained_count": 2235,
+            "attrition_rate_pct": 11.97
+          },
+          {
+            "OverTime": "No",
+            "total_employees": 6459,
+            "attrition_count": 490,
+            "retained_count": 5969,
+            "attrition_rate_pct": 7.59
+          }
+        ],
+        "chi2_statistic": 43.0522,
+        "p_value": 0.0,
+        "degrees_of_freedom": 1,
+        "cramers_v": 0.0692,
+        "statistically_significant_0_05": true
+      },
+      "PromotionLast5Years": {
+        "feature": "PromotionLast5Years",
+        "breakdown": [
+          {
+            "PromotionLast5Years": "No",
+            "total_employees": 8187,
+            "attrition_count": 737,
+            "retained_count": 7450,
+            "attrition_rate_pct": 9.0
+          },
+          {
+            "PromotionLast5Years": "Yes",
+            "total_employees": 811,
+            "attrition_count": 57,
+            "retained_count": 754,
+            "attrition_rate_pct": 7.03
+          }
+        ],
+        "chi2_statistic": 3.3317,
+        "p_value": 0.067955,
+        "degrees_of_freedom": 1,
+        "cramers_v": 0.0192,
+        "statistically_significant_0_05": false
+      },
+      "JobLevel": {
+        "feature": "JobLevel",
+        "breakdown": [
+          {
+            "JobLevel": 1,
+            "total_employees": 2580,
+            "attrition_count": 282,
+            "retained_count": 2298,
+            "attrition_rate_pct": 10.93
+          },
+          {
+            "JobLevel": 2,
+            "total_employees": 2336,
+            "attrition_count": 214,
+            "retained_count": 2122,
+            "attrition_rate_pct": 9.16
+          },
+          {
+            "JobLevel": 3,
+            "total_employees": 2515,
+            "attrition_count": 223,
+            "retained_count": 2292,
+            "attrition_rate_pct": 8.87
+          },
+          {
+            "JobLevel": 5,
+            "total_employees": 329,
+            "attrition_count": 16,
+            "retained_count": 313,
+            "attrition_rate_pct": 4.86
+          },
+          {
+            "JobLevel": 4,
+            "total_employees": 1238,
+            "attrition_count": 59,
+            "retained_count": 1179,
+            "attrition_rate_pct": 4.77
+          }
+        ],
+        "chi2_statistic": 46.3185,
+        "p_value": 0.0,
+        "degrees_of_freedom": 4,
+        "cramers_v": 0.0717,
+        "statistically_significant_0_05": true
+      },
+      "JobSatisfaction": {
+        "feature": "JobSatisfaction",
+        "breakdown": [
+          {
+            "JobSatisfaction": 2,
+            "total_employees": 1295,
+            "attrition_count": 217,
+            "retained_count": 1078,
+            "attrition_rate_pct": 16.76
+          },
+          {
+            "JobSatisfaction": 1,
+            "total_employees": 461,
+            "attrition_count": 57,
+            "retained_count": 404,
+            "attrition_rate_pct": 12.36
+          },
+          {
+            "JobSatisfaction": 3,
+            "total_employees": 3118,
+            "attrition_count": 226,
+            "retained_count": 2892,
+            "attrition_rate_pct": 7.25
+          },
+          {
+            "JobSatisfaction": 4,
+            "total_employees": 2754,
+            "attrition_count": 198,
+            "retained_count": 2556,
+            "attrition_rate_pct": 7.19
+          },
+          {
+            "JobSatisfaction": 5,
+            "total_employees": 1370,
+            "attrition_count": 96,
+            "retained_count": 1274,
+            "attrition_rate_pct": 7.01
+          }
+        ],
+        "chi2_statistic": 132.8588,
+        "p_value": 0.0,
+        "degrees_of_freedom": 4,
+        "cramers_v": 0.1215,
+        "statistically_significant_0_05": true
+      },
+      "WorkLifeBalance": {
+        "feature": "WorkLifeBalance",
+        "breakdown": [
+          {
+            "WorkLifeBalance": 2,
+            "total_employees": 2275,
+            "attrition_count": 271,
+            "retained_count": 2004,
+            "attrition_rate_pct": 11.91
+          },
+          {
+            "WorkLifeBalance": 1,
+            "total_employees": 881,
+            "attrition_count": 103,
+            "retained_count": 778,
+            "attrition_rate_pct": 11.69
+          },
+          {
+            "WorkLifeBalance": 3,
+            "total_employees": 3962,
+            "attrition_count": 291,
+            "retained_count": 3671,
+            "attrition_rate_pct": 7.34
+          },
+          {
+            "WorkLifeBalance": 4,
+            "total_employees": 1880,
+            "attrition_count": 129,
+            "retained_count": 1751,
+            "attrition_rate_pct": 6.86
+          }
+        ],
+        "chi2_statistic": 55.7408,
+        "p_value": 0.0,
+        "degrees_of_freedom": 3,
+        "cramers_v": 0.0787,
+        "statistically_significant_0_05": true
+      },
+      "PerformanceRating": {
+        "feature": "PerformanceRating",
+        "breakdown": [
+          {
+            "PerformanceRating": 2,
+            "total_employees": 3586,
+            "attrition_count": 367,
+            "retained_count": 3219,
+            "attrition_rate_pct": 10.23
+          },
+          {
+            "PerformanceRating": 1,
+            "total_employees": 452,
+            "attrition_count": 46,
+            "retained_count": 406,
+            "attrition_rate_pct": 10.18
+          },
+          {
+            "PerformanceRating": 4,
+            "total_employees": 916,
+            "attrition_count": 82,
+            "retained_count": 834,
+            "attrition_rate_pct": 8.95
+          },
+          {
+            "PerformanceRating": 3,
+            "total_employees": 4044,
+            "attrition_count": 299,
+            "retained_count": 3745,
+            "attrition_rate_pct": 7.39
+          }
+        ],
+        "chi2_statistic": 20.1946,
+        "p_value": 0.000155,
+        "degrees_of_freedom": 3,
+        "cramers_v": 0.0474,
+        "statistically_significant_0_05": true
+      },
+      "AgeGroup": {
+        "feature": "AgeGroup",
+        "breakdown": [
+          {
+            "AgeGroup": "18-29",
+            "total_employees": 1929,
+            "attrition_count": 198,
+            "retained_count": 1731,
+            "attrition_rate_pct": 10.26
+          },
+          {
+            "AgeGroup": "30-39",
+            "total_employees": 3297,
+            "attrition_count": 316,
+            "retained_count": 2981,
+            "attrition_rate_pct": 9.58
+          },
+          {
+            "AgeGroup": "50+",
+            "total_employees": 1035,
+            "attrition_count": 77,
+            "retained_count": 958,
+            "attrition_rate_pct": 7.44
+          },
+          {
+            "AgeGroup": "40-49",
+            "total_employees": 2737,
+            "attrition_count": 203,
+            "retained_count": 2534,
+            "attrition_rate_pct": 7.42
+          }
+        ],
+        "chi2_statistic": 16.5454,
+        "p_value": 0.000876,
+        "degrees_of_freedom": 3,
+        "cramers_v": 0.0429,
+        "statistically_significant_0_05": true
+      },
+      "TenureGroup": {
+        "feature": "TenureGroup",
+        "breakdown": [
+          {
+            "TenureGroup": "0-1 yrs",
+            "total_employees": 2051,
+            "attrition_count": 230,
+            "retained_count": 1821,
+            "attrition_rate_pct": 11.21
+          },
+          {
+            "TenureGroup": "6-10 yrs",
+            "total_employees": 2039,
+            "attrition_count": 208,
+            "retained_count": 1831,
+            "attrition_rate_pct": 10.2
+          },
+          {
+            "TenureGroup": "2-5 yrs",
+            "total_employees": 2210,
+            "attrition_count": 202,
+            "retained_count": 2008,
+            "attrition_rate_pct": 9.14
+          },
+          {
+            "TenureGroup": "21+ yrs",
+            "total_employees": 611,
+            "attrition_count": 45,
+            "retained_count": 566,
+            "attrition_rate_pct": 7.36
+          },
+          {
+            "TenureGroup": "11-20 yrs",
+            "total_employees": 2087,
+            "attrition_count": 109,
+            "retained_count": 1978,
+            "attrition_rate_pct": 5.22
+          }
+        ],
+        "chi2_statistic": 54.8998,
+        "p_value": 0.0,
+        "degrees_of_freedom": 4,
+        "cramers_v": 0.0781,
+        "statistically_significant_0_05": true
+      },
+      "IncomeBand": {
+        "feature": "IncomeBand",
+        "breakdown": [
+          {
+            "IncomeBand": "Q1 (Lowest)",
+            "total_employees": 2250,
+            "attrition_count": 243,
+            "retained_count": 2007,
+            "attrition_rate_pct": 10.8
+          },
+          {
+            "IncomeBand": "Q2 (Lower-Mid)",
+            "total_employees": 2249,
+            "attrition_count": 224,
+            "retained_count": 2025,
+            "attrition_rate_pct": 9.96
+          },
+          {
+            "IncomeBand": "Q3 (Upper-Mid)",
+            "total_employees": 2249,
+            "attrition_count": 185,
+            "retained_count": 2064,
+            "attrition_rate_pct": 8.23
+          },
+          {
+            "IncomeBand": "Q4 (Highest)",
+            "total_employees": 2250,
+            "attrition_count": 142,
+            "retained_count": 2108,
+            "attrition_rate_pct": 6.31
+          }
+        ],
+        "chi2_statistic": 33.1861,
+        "p_value": 0.0,
+        "degrees_of_freedom": 3,
+        "cramers_v": 0.0607,
+        "statistically_significant_0_05": true
+      },
+      "CommuteBand": {
+        "feature": "CommuteBand",
+        "breakdown": [
+          {
+            "CommuteBand": "Far (26+)",
+            "total_employees": 338,
+            "attrition_count": 36,
+            "retained_count": 302,
+            "attrition_rate_pct": 10.65
+          },
+          {
+            "CommuteBand": "Near (<=10)",
+            "total_employees": 5440,
+            "attrition_count": 490,
+            "retained_count": 4950,
+            "attrition_rate_pct": 9.01
+          },
+          {
+            "CommuteBand": "Moderate (11-25)",
+            "total_employees": 3220,
+            "attrition_count": 268,
+            "retained_count": 2952,
+            "attrition_rate_pct": 8.32
+          }
+        ],
+        "chi2_statistic": 2.6341,
+        "p_value": 0.267928,
+        "degrees_of_freedom": 2,
+        "cramers_v": 0.0171,
+        "statistically_significant_0_05": false
+      },
+      "TrainingTier": {
+        "feature": "TrainingTier",
+        "breakdown": [
+          {
+            "TrainingTier": "Moderate (20-40h)",
+            "total_employees": 1135,
+            "attrition_count": 104,
+            "retained_count": 1031,
+            "attrition_rate_pct": 9.16
+          },
+          {
+            "TrainingTier": "Low (<20h)",
+            "total_employees": 7863,
+            "attrition_count": 690,
+            "retained_count": 7173,
+            "attrition_rate_pct": 8.78
+          }
+        ],
+        "chi2_statistic": 0.1403,
+        "p_value": 0.708022,
+        "degrees_of_freedom": 1,
+        "cramers_v": 0.0039,
+        "statistically_significant_0_05": false
+      }
+    },
+    "numeric_vs_attrition": {
+      "Age": {
+        "feature": "Age",
+        "group_comparison": {
+          "attrition_yes_mean": 36.45,
+          "attrition_yes_median": 36.0,
+          "attrition_yes_std": 9.31,
+          "attrition_no_mean": 37.83,
+          "attrition_no_median": 38.0,
+          "attrition_no_std": 9.4,
+          "mean_difference_yes_minus_no": -1.38
+        },
+        "welch_t_statistic": -3.983,
+        "welch_p_value": 7.3e-05,
+        "mann_whitney_u": 2969823.0,
+        "mann_whitney_p_value": 3.9e-05,
+        "statistically_significant_0_05": true
+      },
+      "YearsAtCompany": {
+        "feature": "YearsAtCompany",
+        "group_comparison": {
+          "attrition_yes_mean": 6.48,
+          "attrition_yes_median": 5.0,
+          "attrition_yes_std": 6.66,
+          "attrition_no_mean": 7.91,
+          "attrition_no_median": 6.0,
+          "attrition_no_std": 7.21,
+          "mean_difference_yes_minus_no": -1.43
+        },
+        "welch_t_statistic": -5.7598,
+        "welch_p_value": 0.0,
+        "mann_whitney_u": 2863536.5,
+        "mann_whitney_p_value": 0.0,
+        "statistically_significant_0_05": true
+      },
+      "MonthlyIncome": {
+        "feature": "MonthlyIncome",
+        "group_comparison": {
+          "attrition_yes_mean": 8280.68,
+          "attrition_yes_median": 7924.0,
+          "attrition_yes_std": 3218.84,
+          "attrition_no_mean": 9026.86,
+          "attrition_no_median": 8746.5,
+          "attrition_no_std": 3527.92,
+          "mean_difference_yes_minus_no": -746.18
+        },
+        "welch_t_statistic": -6.1826,
+        "welch_p_value": 0.0,
+        "mann_whitney_u": 2863618.0,
+        "mann_whitney_p_value": 0.0,
+        "statistically_significant_0_05": true
+      },
+      "DistanceFromHome": {
+        "feature": "DistanceFromHome",
+        "group_comparison": {
+          "attrition_yes_mean": 9.79,
+          "attrition_yes_median": 8.2,
+          "attrition_yes_std": 7.03,
+          "attrition_no_mean": 9.89,
+          "attrition_no_median": 8.3,
+          "attrition_no_std": 6.96,
+          "mean_difference_yes_minus_no": -0.1
+        },
+        "welch_t_statistic": -0.3895,
+        "welch_p_value": 0.697022,
+        "mann_whitney_u": 3221927.5,
+        "mann_whitney_p_value": 0.615922,
+        "statistically_significant_0_05": false
+      },
+      "TrainingHoursLastYear": {
+        "feature": "TrainingHoursLastYear",
+        "group_comparison": {
+          "attrition_yes_mean": 14.88,
+          "attrition_yes_median": 15.0,
+          "attrition_yes_std": 4.01,
+          "attrition_no_mean": 14.99,
+          "attrition_no_median": 15.0,
+          "attrition_no_std": 3.87,
+          "mean_difference_yes_minus_no": -0.11
+        },
+        "welch_t_statistic": -0.6998,
+        "welch_p_value": 0.484245,
+        "mann_whitney_u": 3200993.0,
+        "mann_whitney_p_value": 0.421592,
+        "statistically_significant_0_05": false
+      },
+      "JobLevel": {
+        "feature": "JobLevel",
+        "group_comparison": {
+          "attrition_yes_mean": 2.13,
+          "attrition_yes_median": 2.0,
+          "attrition_yes_std": 1.05,
+          "attrition_no_mean": 2.4,
+          "attrition_no_median": 2.0,
+          "attrition_no_std": 1.15,
+          "mean_difference_yes_minus_no": -0.27
+        },
+        "welch_t_statistic": -6.7811,
+        "welch_p_value": 0.0,
+        "mann_whitney_u": 2843610.5,
+        "mann_whitney_p_value": 0.0,
+        "statistically_significant_0_05": true
+      },
+      "JobSatisfaction": {
+        "feature": "JobSatisfaction",
+        "group_comparison": {
+          "attrition_yes_mean": 3.07,
+          "attrition_yes_median": 3.0,
+          "attrition_yes_std": 1.14,
+          "attrition_no_mean": 3.39,
+          "attrition_no_median": 3.0,
+          "attrition_no_std": 1.05,
+          "mean_difference_yes_minus_no": -0.32
+        },
+        "welch_t_statistic": -7.5805,
+        "welch_p_value": 0.0,
+        "mann_whitney_u": 2723401.0,
+        "mann_whitney_p_value": 0.0,
+        "statistically_significant_0_05": true
+      },
+      "WorkLifeBalance": {
+        "feature": "WorkLifeBalance",
+        "group_comparison": {
+          "attrition_yes_mean": 2.56,
+          "attrition_yes_median": 3.0,
+          "attrition_yes_std": 0.91,
+          "attrition_no_mean": 2.78,
+          "attrition_no_median": 3.0,
+          "attrition_no_std": 0.89,
+          "mean_difference_yes_minus_no": -0.22
+        },
+        "welch_t_statistic": -6.4404,
+        "welch_p_value": 0.0,
+        "mann_whitney_u": 2811516.0,
+        "mann_whitney_p_value": 0.0,
+        "statistically_significant_0_05": true
+      },
+      "PerformanceRating": {
+        "feature": "PerformanceRating",
+        "group_comparison": {
+          "attrition_yes_mean": 2.53,
+          "attrition_yes_median": 2.0,
+          "attrition_yes_std": 0.76,
+          "attrition_no_mean": 2.61,
+          "attrition_no_median": 3.0,
+          "attrition_no_std": 0.73,
+          "mean_difference_yes_minus_no": -0.08
+        },
+        "welch_t_statistic": -3.0345,
+        "welch_p_value": 0.002475,
+        "mann_whitney_u": 3031313.0,
+        "mann_whitney_p_value": 0.000443,
+        "statistically_significant_0_05": true
+      }
+    },
+    "ranked_categorical_associations": [
+      {
+        "feature": "JobSatisfaction",
+        "cramers_v": 0.1215,
+        "p_value": 0.0,
+        "significant": true
+      },
+      {
+        "feature": "WorkLifeBalance",
+        "cramers_v": 0.0787,
+        "p_value": 0.0,
+        "significant": true
+      },
+      {
+        "feature": "TenureGroup",
+        "cramers_v": 0.0781,
+        "p_value": 0.0,
+        "significant": true
+      },
+      {
+        "feature": "JobLevel",
+        "cramers_v": 0.0717,
+        "p_value": 0.0,
+        "significant": true
+      },
+      {
+        "feature": "OverTime",
+        "cramers_v": 0.0692,
+        "p_value": 0.0,
+        "significant": true
+      },
+      {
+        "feature": "IncomeBand",
+        "cramers_v": 0.0607,
+        "p_value": 0.0,
+        "significant": true
+      },
+      {
+        "feature": "PerformanceRating",
+        "cramers_v": 0.0474,
+        "p_value": 0.000155,
+        "significant": true
+      },
+      {
+        "feature": "AgeGroup",
+        "cramers_v": 0.0429,
+        "p_value": 0.000876,
+        "significant": true
+      },
+      {
+        "feature": "Department",
+        "cramers_v": 0.0256,
+        "p_value": 0.43382,
+        "significant": false
+      },
+      {
+        "feature": "PromotionLast5Years",
+        "cramers_v": 0.0192,
+        "p_value": 0.067955,
+        "significant": false
+      },
+      {
+        "feature": "CommuteBand",
+        "cramers_v": 0.0171,
+        "p_value": 0.267928,
+        "significant": false
+      },
+      {
+        "feature": "TrainingTier",
+        "cramers_v": 0.0039,
+        "p_value": 0.708022,
+        "significant": false
+      }
+    ]
+  },
+  "multivariate_analysis": {
+    "department_by_job_level": [
+      {
+        "Department": "Engineering",
+        "JobLevel": 1,
+        "total_employees": 520,
+        "attrition_count": 69,
+        "retained_count": 451,
+        "attrition_rate_pct": 13.27
+      },
+      {
+        "Department": "Sales",
+        "JobLevel": 1,
+        "total_employees": 612,
+        "attrition_count": 75,
+        "retained_count": 537,
+        "attrition_rate_pct": 12.25
+      },
+      {
+        "Department": "Marketing",
+        "JobLevel": 1,
+        "total_employees": 304,
+        "attrition_count": 36,
+        "retained_count": 268,
+        "attrition_rate_pct": 11.84
+      },
+      {
+        "Department": "IT",
+        "JobLevel": 1,
+        "total_employees": 276,
+        "attrition_count": 31,
+        "retained_count": 245,
+        "attrition_rate_pct": 11.23
+      },
+      {
+        "Department": "Operations",
+        "JobLevel": 2,
+        "total_employees": 369,
+        "attrition_count": 39,
+        "retained_count": 330,
+        "attrition_rate_pct": 10.57
+      },
+      {
+        "Department": "Finance",
+        "JobLevel": 2,
+        "total_employees": 227,
+        "attrition_count": 24,
+        "retained_count": 203,
+        "attrition_rate_pct": 10.57
+      },
+      {
+        "Department": "HR",
+        "JobLevel": 5,
+        "total_employees": 20,
+        "attrition_count": 2,
+        "retained_count": 18,
+        "attrition_rate_pct": 10.0
+      },
+      {
+        "Department": "Sales",
+        "JobLevel": 2,
+        "total_employees": 562,
+        "attrition_count": 55,
+        "retained_count": 507,
+        "attrition_rate_pct": 9.79
+      },
+      {
+        "Department": "IT",
+        "JobLevel": 2,
+        "total_employees": 236,
+        "attrition_count": 23,
+        "retained_count": 213,
+        "attrition_rate_pct": 9.75
+      },
+      {
+        "Department": "Sales",
+        "JobLevel": 3,
+        "total_employees": 630,
+        "attrition_count": 59,
+        "retained_count": 571,
+        "attrition_rate_pct": 9.37
+      },
+      {
+        "Department": "Engineering",
+        "JobLevel": 3,
+        "total_employees": 503,
+        "attrition_count": 47,
+        "retained_count": 456,
+        "attrition_rate_pct": 9.34
+      },
+      {
+        "Department": "HR",
+        "JobLevel": 1,
+        "total_employees": 220,
+        "attrition_count": 20,
+        "retained_count": 200,
+        "attrition_rate_pct": 9.09
+      },
+      {
+        "Department": "Finance",
+        "JobLevel": 3,
+        "total_employees": 277,
+        "attrition_count": 25,
+        "retained_count": 252,
+        "attrition_rate_pct": 9.03
+      },
+      {
+        "Department": "Operations",
+        "JobLevel": 3,
+        "total_employees": 390,
+        "attrition_count": 35,
+        "retained_count": 355,
+        "attrition_rate_pct": 8.97
+      },
+      {
+        "Department": "Marketing",
+        "JobLevel": 3,
+        "total_employees": 296,
+        "attrition_count": 25,
+        "retained_count": 271,
+        "attrition_rate_pct": 8.45
+      },
+      {
+        "Department": "Engineering",
+        "JobLevel": 2,
+        "total_employees": 478,
+        "attrition_count": 40,
+        "retained_count": 438,
+        "attrition_rate_pct": 8.37
+      },
+      {
+        "Department": "Operations",
+        "JobLevel": 1,
+        "total_employees": 376,
+        "attrition_count": 31,
+        "retained_count": 345,
+        "attrition_rate_pct": 8.24
+      },
+      {
+        "Department": "Marketing",
+        "JobLevel": 2,
+        "total_employees": 286,
+        "attrition_count": 23,
+        "retained_count": 263,
+        "attrition_rate_pct": 8.04
+      },
+      {
+        "Department": "IT",
+        "JobLevel": 3,
+        "total_employees": 254,
+        "attrition_count": 20,
+        "retained_count": 234,
+        "attrition_rate_pct": 7.87
+      },
+      {
+        "Department": "Finance",
+        "JobLevel": 1,
+        "total_employees": 272,
+        "attrition_count": 20,
+        "retained_count": 252,
+        "attrition_rate_pct": 7.35
+      },
+      {
+        "Department": "HR",
+        "JobLevel": 3,
+        "total_employees": 165,
+        "attrition_count": 12,
+        "retained_count": 153,
+        "attrition_rate_pct": 7.27
+      },
+      {
+        "Department": "Engineering",
+        "JobLevel": 5,
+        "total_employees": 77,
+        "attrition_count": 5,
+        "retained_count": 72,
+        "attrition_rate_pct": 6.49
+      },
+      {
+        "Department": "Marketing",
+        "JobLevel": 5,
+        "total_employees": 32,
+        "attrition_count": 2,
+        "retained_count": 30,
+        "attrition_rate_pct": 6.25
+      },
+      {
+        "Department": "Operations",
+        "JobLevel": 4,
+        "total_employees": 181,
+        "attrition_count": 11,
+        "retained_count": 170,
+        "attrition_rate_pct": 6.08
+      },
+      {
+        "Department": "Sales",
+        "JobLevel": 4,
+        "total_employees": 314,
+        "attrition_count": 18,
+        "retained_count": 296,
+        "attrition_rate_pct": 5.73
+      },
+      {
+        "Department": "HR",
+        "JobLevel": 2,
+        "total_employees": 178,
+        "attrition_count": 10,
+        "retained_count": 168,
+        "attrition_rate_pct": 5.62
+      },
+      {
+        "Department": "Finance",
+        "JobLevel": 4,
+        "total_employees": 130,
+        "attrition_count": 7,
+        "retained_count": 123,
+        "attrition_rate_pct": 5.38
+      },
+      {
+        "Department": "IT",
+        "JobLevel": 4,
+        "total_employees": 133,
+        "attrition_count": 7,
+        "retained_count": 126,
+        "attrition_rate_pct": 5.26
+      },
+      {
+        "Department": "Operations",
+        "JobLevel": 5,
+        "total_employees": 41,
+        "attrition_count": 2,
+        "retained_count": 39,
+        "attrition_rate_pct": 4.88
+      },
+      {
+        "Department": "Engineering",
+        "JobLevel": 4,
+        "total_employees": 256,
+        "attrition_count": 10,
+        "retained_count": 246,
+        "attrition_rate_pct": 3.91
+      },
+      {
+        "Department": "Marketing",
+        "JobLevel": 4,
+        "total_employees": 141,
+        "attrition_count": 5,
+        "retained_count": 136,
+        "attrition_rate_pct": 3.55
+      },
+      {
+        "Department": "Finance",
+        "JobLevel": 5,
+        "total_employees": 30,
+        "attrition_count": 1,
+        "retained_count": 29,
+        "attrition_rate_pct": 3.33
+      },
+      {
+        "Department": "Sales",
+        "JobLevel": 5,
+        "total_employees": 91,
+        "attrition_count": 3,
+        "retained_count": 88,
+        "attrition_rate_pct": 3.3
+      },
+      {
+        "Department": "IT",
+        "JobLevel": 5,
+        "total_employees": 38,
+        "attrition_count": 1,
+        "retained_count": 37,
+        "attrition_rate_pct": 2.63
+      },
+      {
+        "Department": "HR",
+        "JobLevel": 4,
+        "total_employees": 83,
+        "attrition_count": 1,
+        "retained_count": 82,
+        "attrition_rate_pct": 1.2
+      }
+    ],
+    "overtime_by_work_life_balance": [
+      {
+        "OverTime": "Yes",
+        "WorkLifeBalance": 1,
+        "total_employees": 242,
+        "attrition_count": 37,
+        "retained_count": 205,
+        "attrition_rate_pct": 15.29
+      },
+      {
+        "OverTime": "Yes",
+        "WorkLifeBalance": 2,
+        "total_employees": 657,
+        "attrition_count": 99,
+        "retained_count": 558,
+        "attrition_rate_pct": 15.07
+      },
+      {
+        "OverTime": "Yes",
+        "WorkLifeBalance": 3,
+        "total_employees": 1099,
+        "attrition_count": 120,
+        "retained_count": 979,
+        "attrition_rate_pct": 10.92
+      },
+      {
+        "OverTime": "No",
+        "WorkLifeBalance": 2,
+        "total_employees": 1618,
+        "attrition_count": 172,
+        "retained_count": 1446,
+        "attrition_rate_pct": 10.63
+      },
+      {
+        "OverTime": "No",
+        "WorkLifeBalance": 1,
+        "total_employees": 639,
+        "attrition_count": 66,
+        "retained_count": 573,
+        "attrition_rate_pct": 10.33
+      },
+      {
+        "OverTime": "Yes",
+        "WorkLifeBalance": 4,
+        "total_employees": 541,
+        "attrition_count": 48,
+        "retained_count": 493,
+        "attrition_rate_pct": 8.87
+      },
+      {
+        "OverTime": "No",
+        "WorkLifeBalance": 4,
+        "total_employees": 1339,
+        "attrition_count": 81,
+        "retained_count": 1258,
+        "attrition_rate_pct": 6.05
+      },
+      {
+        "OverTime": "No",
+        "WorkLifeBalance": 3,
+        "total_employees": 2863,
+        "attrition_count": 171,
+        "retained_count": 2692,
+        "attrition_rate_pct": 5.97
+      }
+    ],
+    "overtime_by_department": [
+      {
+        "Department": "Operations",
+        "OverTime": "Yes",
+        "total_employees": 272,
+        "attrition_count": 43,
+        "retained_count": 229,
+        "attrition_rate_pct": 15.81
+      },
+      {
+        "Department": "Sales",
+        "OverTime": "Yes",
+        "total_employees": 764,
+        "attrition_count": 100,
+        "retained_count": 664,
+        "attrition_rate_pct": 13.09
+      },
+      {
+        "Department": "Engineering",
+        "OverTime": "Yes",
+        "total_employees": 680,
+        "attrition_count": 78,
+        "retained_count": 602,
+        "attrition_rate_pct": 11.47
+      },
+      {
+        "Department": "Marketing",
+        "OverTime": "Yes",
+        "total_employees": 204,
+        "attrition_count": 22,
+        "retained_count": 182,
+        "attrition_rate_pct": 10.78
+      },
+      {
+        "Department": "Finance",
+        "OverTime": "Yes",
+        "total_employees": 170,
+        "attrition_count": 18,
+        "retained_count": 152,
+        "attrition_rate_pct": 10.59
+      },
+      {
+        "Department": "IT",
+        "OverTime": "Yes",
+        "total_employees": 303,
+        "attrition_count": 31,
+        "retained_count": 272,
+        "attrition_rate_pct": 10.23
+      },
+      {
+        "Department": "HR",
+        "OverTime": "Yes",
+        "total_employees": 146,
+        "attrition_count": 12,
+        "retained_count": 134,
+        "attrition_rate_pct": 8.22
+      },
+      {
+        "Department": "Marketing",
+        "OverTime": "No",
+        "total_employees": 855,
+        "attrition_count": 69,
+        "retained_count": 786,
+        "attrition_rate_pct": 8.07
+      },
+      {
+        "Department": "Engineering",
+        "OverTime": "No",
+        "total_employees": 1154,
+        "attrition_count": 93,
+        "retained_count": 1061,
+        "attrition_rate_pct": 8.06
+      },
+      {
+        "Department": "IT",
+        "OverTime": "No",
+        "total_employees": 634,
+        "attrition_count": 51,
+        "retained_count": 583,
+        "attrition_rate_pct": 8.04
+      },
+      {
+        "Department": "Finance",
+        "OverTime": "No",
+        "total_employees": 766,
+        "attrition_count": 59,
+        "retained_count": 707,
+        "attrition_rate_pct": 7.7
+      },
+      {
+        "Department": "Sales",
+        "OverTime": "No",
+        "total_employees": 1445,
+        "attrition_count": 110,
+        "retained_count": 1335,
+        "attrition_rate_pct": 7.61
+      },
+      {
+        "Department": "Operations",
+        "OverTime": "No",
+        "total_employees": 1085,
+        "attrition_count": 75,
+        "retained_count": 1010,
+        "attrition_rate_pct": 6.91
+      },
+      {
+        "Department": "HR",
+        "OverTime": "No",
+        "total_employees": 520,
+        "attrition_count": 33,
+        "retained_count": 487,
+        "attrition_rate_pct": 6.35
+      }
+    ],
+    "overtime_by_commute_band": [
+      {
+        "OverTime": "Yes",
+        "CommuteBand": "Far (26+)",
+        "total_employees": 92,
+        "attrition_count": 14,
+        "retained_count": 78,
+        "attrition_rate_pct": 15.22
+      },
+      {
+        "OverTime": "Yes",
+        "CommuteBand": "Near (<=10)",
+        "total_employees": 1551,
+        "attrition_count": 196,
+        "retained_count": 1355,
+        "attrition_rate_pct": 12.64
+      },
+      {
+        "OverTime": "Yes",
+        "CommuteBand": "Moderate (11-25)",
+        "total_employees": 896,
+        "attrition_count": 94,
+        "retained_count": 802,
+        "attrition_rate_pct": 10.49
+      },
+      {
+        "OverTime": "No",
+        "CommuteBand": "Far (26+)",
+        "total_employees": 246,
+        "attrition_count": 22,
+        "retained_count": 224,
+        "attrition_rate_pct": 8.94
+      },
+      {
+        "OverTime": "No",
+        "CommuteBand": "Near (<=10)",
+        "total_employees": 3889,
+        "attrition_count": 294,
+        "retained_count": 3595,
+        "attrition_rate_pct": 7.56
+      },
+      {
+        "OverTime": "No",
+        "CommuteBand": "Moderate (11-25)",
+        "total_employees": 2324,
+        "attrition_count": 174,
+        "retained_count": 2150,
+        "attrition_rate_pct": 7.49
+      }
+    ],
+    "performance_by_promotion": [
+      {
+        "PerformanceRating": 2,
+        "PromotionLast5Years": "No",
+        "total_employees": 3279,
+        "attrition_count": 343,
+        "retained_count": 2936,
+        "attrition_rate_pct": 10.46
+      },
+      {
+        "PerformanceRating": 1,
+        "PromotionLast5Years": "No",
+        "total_employees": 417,
+        "attrition_count": 43,
+        "retained_count": 374,
+        "attrition_rate_pct": 10.31
+      },
+      {
+        "PerformanceRating": 4,
+        "PromotionLast5Years": "No",
+        "total_employees": 830,
+        "attrition_count": 78,
+        "retained_count": 752,
+        "attrition_rate_pct": 9.4
+      },
+      {
+        "PerformanceRating": 1,
+        "PromotionLast5Years": "Yes",
+        "total_employees": 35,
+        "attrition_count": 3,
+        "retained_count": 32,
+        "attrition_rate_pct": 8.57
+      },
+      {
+        "PerformanceRating": 2,
+        "PromotionLast5Years": "Yes",
+        "total_employees": 307,
+        "attrition_count": 24,
+        "retained_count": 283,
+        "attrition_rate_pct": 7.82
+      },
+      {
+        "PerformanceRating": 3,
+        "PromotionLast5Years": "No",
+        "total_employees": 3661,
+        "attrition_count": 273,
+        "retained_count": 3388,
+        "attrition_rate_pct": 7.46
+      },
+      {
+        "PerformanceRating": 3,
+        "PromotionLast5Years": "Yes",
+        "total_employees": 383,
+        "attrition_count": 26,
+        "retained_count": 357,
+        "attrition_rate_pct": 6.79
+      },
+      {
+        "PerformanceRating": 4,
+        "PromotionLast5Years": "Yes",
+        "total_employees": 86,
+        "attrition_count": 4,
+        "retained_count": 82,
+        "attrition_rate_pct": 4.65
+      }
+    ],
+    "department_job_level_income_vs_attrition": [
+      {
+        "Department": "Engineering",
+        "JobLevel": 1,
+        "Attrition": "No",
+        "employee_count": 451,
+        "mean_monthly_income": 6072.0,
+        "median_monthly_income": 6055.0
+      },
+      {
+        "Department": "Engineering",
+        "JobLevel": 1,
+        "Attrition": "Yes",
+        "employee_count": 69,
+        "mean_monthly_income": 6132.87,
+        "median_monthly_income": 6103.0
+      },
+      {
+        "Department": "Engineering",
+        "JobLevel": 2,
+        "Attrition": "No",
+        "employee_count": 438,
+        "mean_monthly_income": 9239.81,
+        "median_monthly_income": 9221.0
+      },
+      {
+        "Department": "Engineering",
+        "JobLevel": 2,
+        "Attrition": "Yes",
+        "employee_count": 40,
+        "mean_monthly_income": 9161.6,
+        "median_monthly_income": 9047.5
+      },
+      {
+        "Department": "Engineering",
+        "JobLevel": 3,
+        "Attrition": "No",
+        "employee_count": 456,
+        "mean_monthly_income": 12402.47,
+        "median_monthly_income": 12276.0
+      },
+      {
+        "Department": "Engineering",
+        "JobLevel": 3,
+        "Attrition": "Yes",
+        "employee_count": 47,
+        "mean_monthly_income": 12306.89,
+        "median_monthly_income": 12209.0
+      },
+      {
+        "Department": "Engineering",
+        "JobLevel": 4,
+        "Attrition": "No",
+        "employee_count": 246,
+        "mean_monthly_income": 15845.92,
+        "median_monthly_income": 15726.0
+      },
+      {
+        "Department": "Engineering",
+        "JobLevel": 4,
+        "Attrition": "Yes",
+        "employee_count": 10,
+        "mean_monthly_income": 15929.5,
+        "median_monthly_income": 15913.0
+      },
+      {
+        "Department": "Engineering",
+        "JobLevel": 5,
+        "Attrition": "No",
+        "employee_count": 72,
+        "mean_monthly_income": 18622.75,
+        "median_monthly_income": 18508.0
+      },
+      {
+        "Department": "Engineering",
+        "JobLevel": 5,
+        "Attrition": "Yes",
+        "employee_count": 5,
+        "mean_monthly_income": 18755.6,
+        "median_monthly_income": 18884.0
+      },
+      {
+        "Department": "Finance",
+        "JobLevel": 1,
+        "Attrition": "No",
+        "employee_count": 252,
+        "mean_monthly_income": 5612.56,
+        "median_monthly_income": 5612.0
+      },
+      {
+        "Department": "Finance",
+        "JobLevel": 1,
+        "Attrition": "Yes",
+        "employee_count": 20,
+        "mean_monthly_income": 5362.05,
+        "median_monthly_income": 5409.5
+      },
+      {
+        "Department": "Finance",
+        "JobLevel": 2,
+        "Attrition": "No",
+        "employee_count": 203,
+        "mean_monthly_income": 8648.42,
+        "median_monthly_income": 8613.0
+      },
+      {
+        "Department": "Finance",
+        "JobLevel": 2,
+        "Attrition": "Yes",
+        "employee_count": 24,
+        "mean_monthly_income": 8385.54,
+        "median_monthly_income": 8423.5
+      },
+      {
+        "Department": "Finance",
+        "JobLevel": 3,
+        "Attrition": "No",
+        "employee_count": 252,
+        "mean_monthly_income": 11573.48,
+        "median_monthly_income": 11376.0
+      },
+      {
+        "Department": "Finance",
+        "JobLevel": 3,
+        "Attrition": "Yes",
+        "employee_count": 25,
+        "mean_monthly_income": 11494.0,
+        "median_monthly_income": 11363.0
+      },
+      {
+        "Department": "Finance",
+        "JobLevel": 4,
+        "Attrition": "No",
+        "employee_count": 123,
+        "mean_monthly_income": 14727.49,
+        "median_monthly_income": 14666.0
+      },
+      {
+        "Department": "Finance",
+        "JobLevel": 4,
+        "Attrition": "Yes",
+        "employee_count": 7,
+        "mean_monthly_income": 14415.14,
+        "median_monthly_income": 14481.0
+      },
+      {
+        "Department": "Finance",
+        "JobLevel": 5,
+        "Attrition": "No",
+        "employee_count": 29,
+        "mean_monthly_income": 17100.45,
+        "median_monthly_income": 17139.0
+      },
+      {
+        "Department": "Finance",
+        "JobLevel": 5,
+        "Attrition": "Yes",
+        "employee_count": 1,
+        "mean_monthly_income": 18441.0,
+        "median_monthly_income": 18441.0
+      },
+      {
+        "Department": "HR",
+        "JobLevel": 1,
+        "Attrition": "No",
+        "employee_count": 200,
+        "mean_monthly_income": 4095.2,
+        "median_monthly_income": 4111.0
+      },
+      {
+        "Department": "HR",
+        "JobLevel": 1,
+        "Attrition": "Yes",
+        "employee_count": 20,
+        "mean_monthly_income": 4166.65,
+        "median_monthly_income": 4266.5
+      },
+      {
+        "Department": "HR",
+        "JobLevel": 2,
+        "Attrition": "No",
+        "employee_count": 168,
+        "mean_monthly_income": 6383.24,
+        "median_monthly_income": 6298.0
+      },
+      {
+        "Department": "HR",
+        "JobLevel": 2,
+        "Attrition": "Yes",
+        "employee_count": 10,
+        "mean_monthly_income": 6540.0,
+        "median_monthly_income": 6398.0
+      },
+      {
+        "Department": "HR",
+        "JobLevel": 3,
+        "Attrition": "No",
+        "employee_count": 153,
+        "mean_monthly_income": 8823.97,
+        "median_monthly_income": 8714.0
+      },
+      {
+        "Department": "HR",
+        "JobLevel": 3,
+        "Attrition": "Yes",
+        "employee_count": 12,
+        "mean_monthly_income": 8584.5,
+        "median_monthly_income": 8339.5
+      },
+      {
+        "Department": "HR",
+        "JobLevel": 4,
+        "Attrition": "No",
+        "employee_count": 82,
+        "mean_monthly_income": 11296.11,
+        "median_monthly_income": 11227.0
+      },
+      {
+        "Department": "HR",
+        "JobLevel": 4,
+        "Attrition": "Yes",
+        "employee_count": 1,
+        "mean_monthly_income": 11352.0,
+        "median_monthly_income": 11352.0
+      },
+      {
+        "Department": "HR",
+        "JobLevel": 5,
+        "Attrition": "No",
+        "employee_count": 18,
+        "mean_monthly_income": 13250.83,
+        "median_monthly_income": 13114.5
+      },
+      {
+        "Department": "HR",
+        "JobLevel": 5,
+        "Attrition": "Yes",
+        "employee_count": 2,
+        "mean_monthly_income": 12561.5,
+        "median_monthly_income": 12561.5
+      },
+      {
+        "Department": "IT",
+        "JobLevel": 1,
+        "Attrition": "No",
+        "employee_count": 245,
+        "mean_monthly_income": 5975.83,
+        "median_monthly_income": 5993.0
+      },
+      {
+        "Department": "IT",
+        "JobLevel": 1,
+        "Attrition": "Yes",
+        "employee_count": 31,
+        "mean_monthly_income": 5988.61,
+        "median_monthly_income": 6032.0
+      },
+      {
+        "Department": "IT",
+        "JobLevel": 2,
+        "Attrition": "No",
+        "employee_count": 213,
+        "mean_monthly_income": 8890.58,
+        "median_monthly_income": 8881.0
+      },
+      {
+        "Department": "IT",
+        "JobLevel": 2,
+        "Attrition": "Yes",
+        "employee_count": 23,
+        "mean_monthly_income": 8762.48,
+        "median_monthly_income": 8771.0
+      },
+      {
+        "Department": "IT",
+        "JobLevel": 3,
+        "Attrition": "No",
+        "employee_count": 234,
+        "mean_monthly_income": 11952.8,
+        "median_monthly_income": 11858.0
+      },
+      {
+        "Department": "IT",
+        "JobLevel": 3,
+        "Attrition": "Yes",
+        "employee_count": 20,
+        "mean_monthly_income": 12123.05,
+        "median_monthly_income": 11884.0
+      },
+      {
+        "Department": "IT",
+        "JobLevel": 4,
+        "Attrition": "No",
+        "employee_count": 126,
+        "mean_monthly_income": 15273.03,
+        "median_monthly_income": 15117.0
+      },
+      {
+        "Department": "IT",
+        "JobLevel": 4,
+        "Attrition": "Yes",
+        "employee_count": 7,
+        "mean_monthly_income": 15190.0,
+        "median_monthly_income": 15228.0
+      },
+      {
+        "Department": "IT",
+        "JobLevel": 5,
+        "Attrition": "No",
+        "employee_count": 37,
+        "mean_monthly_income": 18151.54,
+        "median_monthly_income": 18022.0
+      },
+      {
+        "Department": "IT",
+        "JobLevel": 5,
+        "Attrition": "Yes",
+        "employee_count": 1,
+        "mean_monthly_income": 18614.0,
+        "median_monthly_income": 18614.0
+      },
+      {
+        "Department": "Marketing",
+        "JobLevel": 1,
+        "Attrition": "No",
+        "employee_count": 268,
+        "mean_monthly_income": 5190.11,
+        "median_monthly_income": 5155.5
+      },
+      {
+        "Department": "Marketing",
+        "JobLevel": 1,
+        "Attrition": "Yes",
+        "employee_count": 36,
+        "mean_monthly_income": 5055.72,
+        "median_monthly_income": 5059.5
+      },
+      {
+        "Department": "Marketing",
+        "JobLevel": 2,
+        "Attrition": "No",
+        "employee_count": 263,
+        "mean_monthly_income": 7862.6,
+        "median_monthly_income": 7767.0
+      },
+      {
+        "Department": "Marketing",
+        "JobLevel": 2,
+        "Attrition": "Yes",
+        "employee_count": 23,
+        "mean_monthly_income": 7978.96,
+        "median_monthly_income": 7987.0
+      },
+      {
+        "Department": "Marketing",
+        "JobLevel": 3,
+        "Attrition": "No",
+        "employee_count": 271,
+        "mean_monthly_income": 10625.18,
+        "median_monthly_income": 10516.0
+      },
+      {
+        "Department": "Marketing",
+        "JobLevel": 3,
+        "Attrition": "Yes",
+        "employee_count": 25,
+        "mean_monthly_income": 10778.52,
+        "median_monthly_income": 10541.0
+      },
+      {
+        "Department": "Marketing",
+        "JobLevel": 4,
+        "Attrition": "No",
+        "employee_count": 136,
+        "mean_monthly_income": 13473.06,
+        "median_monthly_income": 13290.5
+      },
+      {
+        "Department": "Marketing",
+        "JobLevel": 4,
+        "Attrition": "Yes",
+        "employee_count": 5,
+        "mean_monthly_income": 13427.8,
+        "median_monthly_income": 12667.0
+      },
+      {
+        "Department": "Marketing",
+        "JobLevel": 5,
+        "Attrition": "No",
+        "employee_count": 30,
+        "mean_monthly_income": 16192.93,
+        "median_monthly_income": 15921.5
+      },
+      {
+        "Department": "Marketing",
+        "JobLevel": 5,
+        "Attrition": "Yes",
+        "employee_count": 2,
+        "mean_monthly_income": 16282.0,
+        "median_monthly_income": 16282.0
+      },
+      {
+        "Department": "Operations",
+        "JobLevel": 1,
+        "Attrition": "No",
+        "employee_count": 345,
+        "mean_monthly_income": 4310.86,
+        "median_monthly_income": 4265.0
+      },
+      {
+        "Department": "Operations",
+        "JobLevel": 1,
+        "Attrition": "Yes",
+        "employee_count": 31,
+        "mean_monthly_income": 4203.68,
+        "median_monthly_income": 4310.0
+      },
+      {
+        "Department": "Operations",
+        "JobLevel": 2,
+        "Attrition": "No",
+        "employee_count": 330,
+        "mean_monthly_income": 6664.4,
+        "median_monthly_income": 6574.0
+      },
+      {
+        "Department": "Operations",
+        "JobLevel": 2,
+        "Attrition": "Yes",
+        "employee_count": 39,
+        "mean_monthly_income": 6660.15,
+        "median_monthly_income": 6699.0
+      },
+      {
+        "Department": "Operations",
+        "JobLevel": 3,
+        "Attrition": "No",
+        "employee_count": 355,
+        "mean_monthly_income": 9169.81,
+        "median_monthly_income": 9064.0
+      },
+      {
+        "Department": "Operations",
+        "JobLevel": 3,
+        "Attrition": "Yes",
+        "employee_count": 35,
+        "mean_monthly_income": 9125.11,
+        "median_monthly_income": 8892.0
+      },
+      {
+        "Department": "Operations",
+        "JobLevel": 4,
+        "Attrition": "No",
+        "employee_count": 170,
+        "mean_monthly_income": 11881.69,
+        "median_monthly_income": 11749.0
+      },
+      {
+        "Department": "Operations",
+        "JobLevel": 4,
+        "Attrition": "Yes",
+        "employee_count": 11,
+        "mean_monthly_income": 12403.91,
+        "median_monthly_income": 11770.0
+      },
+      {
+        "Department": "Operations",
+        "JobLevel": 5,
+        "Attrition": "No",
+        "employee_count": 39,
+        "mean_monthly_income": 13911.1,
+        "median_monthly_income": 13735.0
+      },
+      {
+        "Department": "Operations",
+        "JobLevel": 5,
+        "Attrition": "Yes",
+        "employee_count": 2,
+        "mean_monthly_income": 13157.5,
+        "median_monthly_income": 13157.5
+      },
+      {
+        "Department": "Sales",
+        "JobLevel": 1,
+        "Attrition": "No",
+        "employee_count": 537,
+        "mean_monthly_income": 4606.42,
+        "median_monthly_income": 4605.0
+      },
+      {
+        "Department": "Sales",
+        "JobLevel": 1,
+        "Attrition": "Yes",
+        "employee_count": 75,
+        "mean_monthly_income": 4647.03,
+        "median_monthly_income": 4576.0
+      },
+      {
+        "Department": "Sales",
+        "JobLevel": 2,
+        "Attrition": "No",
+        "employee_count": 507,
+        "mean_monthly_income": 7114.03,
+        "median_monthly_income": 7025.0
+      },
+      {
+        "Department": "Sales",
+        "JobLevel": 2,
+        "Attrition": "Yes",
+        "employee_count": 55,
+        "mean_monthly_income": 7136.69,
+        "median_monthly_income": 7094.0
+      },
+      {
+        "Department": "Sales",
+        "JobLevel": 3,
+        "Attrition": "No",
+        "employee_count": 571,
+        "mean_monthly_income": 9783.68,
+        "median_monthly_income": 9645.0
+      },
+      {
+        "Department": "Sales",
+        "JobLevel": 3,
+        "Attrition": "Yes",
+        "employee_count": 59,
+        "mean_monthly_income": 9726.58,
+        "median_monthly_income": 9645.0
+      },
+      {
+        "Department": "Sales",
+        "JobLevel": 4,
+        "Attrition": "No",
+        "employee_count": 296,
+        "mean_monthly_income": 12465.62,
+        "median_monthly_income": 12385.0
+      },
+      {
+        "Department": "Sales",
+        "JobLevel": 4,
+        "Attrition": "Yes",
+        "employee_count": 18,
+        "mean_monthly_income": 12544.11,
+        "median_monthly_income": 12188.5
+      },
+      {
+        "Department": "Sales",
+        "JobLevel": 5,
+        "Attrition": "No",
+        "employee_count": 88,
+        "mean_monthly_income": 14865.11,
+        "median_monthly_income": 14742.0
+      },
+      {
+        "Department": "Sales",
+        "JobLevel": 5,
+        "Attrition": "Yes",
+        "employee_count": 3,
+        "mean_monthly_income": 16044.67,
+        "median_monthly_income": 15626.0
+      }
+    ],
+    "top_high_risk_profiles": [
+      {
+        "JobLevelBand": "Junior (1-2)",
+        "OverTime": "Yes",
+        "SatisfactionBand": "Low (1-2)",
+        "PromotionLast5Years": "No",
+        "total_employees": 230,
+        "attrition_count": 56,
+        "retained_count": 174,
+        "attrition_rate_pct": 24.35
+      },
+      {
+        "JobLevelBand": "Mid (3)",
+        "OverTime": "Yes",
+        "SatisfactionBand": "Low (1-2)",
+        "PromotionLast5Years": "No",
+        "total_employees": 110,
+        "attrition_count": 24,
+        "retained_count": 86,
+        "attrition_rate_pct": 21.82
+      },
+      {
+        "JobLevelBand": "Mid (3)",
+        "OverTime": "Yes",
+        "SatisfactionBand": "Low (1-2)",
+        "PromotionLast5Years": "Yes",
+        "total_employees": 23,
+        "attrition_count": 5,
+        "retained_count": 18,
+        "attrition_rate_pct": 21.74
+      },
+      {
+        "JobLevelBand": "Mid (3)",
+        "OverTime": "No",
+        "SatisfactionBand": "Low (1-2)",
+        "PromotionLast5Years": "Yes",
+        "total_employees": 36,
+        "attrition_count": 6,
+        "retained_count": 30,
+        "attrition_rate_pct": 16.67
+      },
+      {
+        "JobLevelBand": "Junior (1-2)",
+        "OverTime": "No",
+        "SatisfactionBand": "Low (1-2)",
+        "PromotionLast5Years": "No",
+        "total_employees": 661,
+        "attrition_count": 99,
+        "retained_count": 562,
+        "attrition_rate_pct": 14.98
+      },
+      {
+        "JobLevelBand": "Mid (3)",
+        "OverTime": "No",
+        "SatisfactionBand": "Low (1-2)",
+        "PromotionLast5Years": "No",
+        "total_employees": 330,
+        "attrition_count": 49,
+        "retained_count": 281,
+        "attrition_rate_pct": 14.85
+      },
+      {
+        "JobLevelBand": "Junior (1-2)",
+        "OverTime": "No",
+        "SatisfactionBand": "Low (1-2)",
+        "PromotionLast5Years": "Yes",
+        "total_employees": 64,
+        "attrition_count": 9,
+        "retained_count": 55,
+        "attrition_rate_pct": 14.06
+      },
+      {
+        "JobLevelBand": "Junior (1-2)",
+        "OverTime": "Yes",
+        "SatisfactionBand": "Moderate (3)",
+        "PromotionLast5Years": "No",
+        "total_employees": 428,
+        "attrition_count": 55,
+        "retained_count": 373,
+        "attrition_rate_pct": 12.85
+      },
+      {
+        "JobLevelBand": "Mid (3)",
+        "OverTime": "Yes",
+        "SatisfactionBand": "High (4-5)",
+        "PromotionLast5Years": "No",
+        "total_employees": 289,
+        "attrition_count": 34,
+        "retained_count": 255,
+        "attrition_rate_pct": 11.76
+      },
+      {
+        "JobLevelBand": "Mid (3)",
+        "OverTime": "Yes",
+        "SatisfactionBand": "Moderate (3)",
+        "PromotionLast5Years": "No",
+        "total_employees": 219,
+        "attrition_count": 25,
+        "retained_count": 194,
+        "attrition_rate_pct": 11.42
+      },
+      {
+        "JobLevelBand": "Senior (4-5)",
+        "OverTime": "Yes",
+        "SatisfactionBand": "Low (1-2)",
+        "PromotionLast5Years": "No",
+        "total_employees": 80,
+        "attrition_count": 9,
+        "retained_count": 71,
+        "attrition_rate_pct": 11.25
+      },
+      {
+        "JobLevelBand": "Junior (1-2)",
+        "OverTime": "Yes",
+        "SatisfactionBand": "High (4-5)",
+        "PromotionLast5Years": "No",
+        "total_employees": 616,
+        "attrition_count": 69,
+        "retained_count": 547,
+        "attrition_rate_pct": 11.2
+      },
+      {
+        "JobLevelBand": "Junior (1-2)",
+        "OverTime": "Yes",
+        "SatisfactionBand": "Moderate (3)",
+        "PromotionLast5Years": "Yes",
+        "total_employees": 32,
+        "attrition_count": 3,
+        "retained_count": 29,
+        "attrition_rate_pct": 9.38
+      },
+      {
+        "JobLevelBand": "Junior (1-2)",
+        "OverTime": "No",
+        "SatisfactionBand": "High (4-5)",
+        "PromotionLast5Years": "Yes",
+        "total_employees": 103,
+        "attrition_count": 9,
+        "retained_count": 94,
+        "attrition_rate_pct": 8.74
+      },
+      {
+        "JobLevelBand": "Senior (4-5)",
+        "OverTime": "No",
+        "SatisfactionBand": "Low (1-2)",
+        "PromotionLast5Years": "No",
+        "total_employees": 177,
+        "attrition_count": 15,
+        "retained_count": 162,
+        "attrition_rate_pct": 8.47
+      }
+    ],
+    "tenured_performance_by_promotion": [
+      {
+        "PerformanceRating": 2,
+        "PromotionLast5Years": "No",
+        "total_employees": 1859,
+        "attrition_count": 170,
+        "retained_count": 1689,
+        "attrition_rate_pct": 9.14
+      },
+      {
+        "PerformanceRating": 4,
+        "PromotionLast5Years": "No",
+        "total_employees": 453,
+        "attrition_count": 38,
+        "retained_count": 415,
+        "attrition_rate_pct": 8.39
+      },
+      {
+        "PerformanceRating": 1,
+        "PromotionLast5Years": "No",
+        "total_employees": 215,
+        "attrition_count": 18,
+        "retained_count": 197,
+        "attrition_rate_pct": 8.37
+      },
+      {
+        "PerformanceRating": 1,
+        "PromotionLast5Years": "Yes",
+        "total_employees": 26,
+        "attrition_count": 2,
+        "retained_count": 24,
+        "attrition_rate_pct": 7.69
+      },
+      {
+        "PerformanceRating": 2,
+        "PromotionLast5Years": "Yes",
+        "total_employees": 230,
+        "attrition_count": 17,
+        "retained_count": 213,
+        "attrition_rate_pct": 7.39
+      },
+      {
+        "PerformanceRating": 3,
+        "PromotionLast5Years": "No",
+        "total_employees": 2113,
+        "attrition_count": 140,
+        "retained_count": 1973,
+        "attrition_rate_pct": 6.63
+      },
+      {
+        "PerformanceRating": 3,
+        "PromotionLast5Years": "Yes",
+        "total_employees": 295,
+        "attrition_count": 16,
+        "retained_count": 279,
+        "attrition_rate_pct": 5.42
+      },
+      {
+        "PerformanceRating": 4,
+        "PromotionLast5Years": "Yes",
+        "total_employees": 70,
+        "attrition_count": 2,
+        "retained_count": 68,
+        "attrition_rate_pct": 2.86
+      }
+    ],
+    "department_joblevel_age_tenure": [
+      {
+        "Department": "Engineering",
+        "JobLevel": 1,
+        "headcount": 520,
+        "avg_age": 31.01,
+        "avg_tenure": 0.89
+      },
+      {
+        "Department": "Engineering",
+        "JobLevel": 2,
+        "headcount": 478,
+        "avg_age": 36.68,
+        "avg_tenure": 5.66
+      },
+      {
+        "Department": "Engineering",
+        "JobLevel": 3,
+        "headcount": 503,
+        "avg_age": 40.05,
+        "avg_tenure": 10.52
+      },
+      {
+        "Department": "Engineering",
+        "JobLevel": 4,
+        "headcount": 256,
+        "avg_age": 45.98,
+        "avg_tenure": 17.57
+      },
+      {
+        "Department": "Engineering",
+        "JobLevel": 5,
+        "headcount": 77,
+        "avg_age": 47.68,
+        "avg_tenure": 19.87
+      },
+      {
+        "Department": "Finance",
+        "JobLevel": 1,
+        "headcount": 272,
+        "avg_age": 30.02,
+        "avg_tenure": 0.8
+      },
+      {
+        "Department": "Finance",
+        "JobLevel": 2,
+        "headcount": 227,
+        "avg_age": 37.48,
+        "avg_tenure": 6.01
+      },
+      {
+        "Department": "Finance",
+        "JobLevel": 3,
+        "headcount": 277,
+        "avg_age": 40.77,
+        "avg_tenure": 11.24
+      },
+      {
+        "Department": "Finance",
+        "JobLevel": 4,
+        "headcount": 130,
+        "avg_age": 44.66,
+        "avg_tenure": 17.02
+      },
+      {
+        "Department": "Finance",
+        "JobLevel": 5,
+        "headcount": 30,
+        "avg_age": 46.0,
+        "avg_tenure": 19.0
+      },
+      {
+        "Department": "HR",
+        "JobLevel": 1,
+        "headcount": 220,
+        "avg_age": 30.37,
+        "avg_tenure": 1.02
+      },
+      {
+        "Department": "HR",
+        "JobLevel": 2,
+        "headcount": 178,
+        "avg_age": 36.38,
+        "avg_tenure": 5.41
+      },
+      {
+        "Department": "HR",
+        "JobLevel": 3,
+        "headcount": 165,
+        "avg_age": 40.23,
+        "avg_tenure": 10.81
+      },
+      {
+        "Department": "HR",
+        "JobLevel": 4,
+        "headcount": 83,
+        "avg_age": 44.67,
+        "avg_tenure": 16.71
+      },
+      {
+        "Department": "HR",
+        "JobLevel": 5,
+        "headcount": 20,
+        "avg_age": 45.45,
+        "avg_tenure": 18.25
+      },
+      {
+        "Department": "IT",
+        "JobLevel": 1,
+        "headcount": 276,
+        "avg_age": 31.61,
+        "avg_tenure": 1.0
+      },
+      {
+        "Department": "IT",
+        "JobLevel": 2,
+        "headcount": 236,
+        "avg_age": 36.76,
+        "avg_tenure": 5.28
+      },
+      {
+        "Department": "IT",
+        "JobLevel": 3,
+        "headcount": 254,
+        "avg_age": 40.18,
+        "avg_tenure": 10.01
+      },
+      {
+        "Department": "IT",
+        "JobLevel": 4,
+        "headcount": 133,
+        "avg_age": 45.46,
+        "avg_tenure": 16.75
+      },
+      {
+        "Department": "IT",
+        "JobLevel": 5,
+        "headcount": 38,
+        "avg_age": 46.95,
+        "avg_tenure": 19.71
+      },
+      {
+        "Department": "Marketing",
+        "JobLevel": 1,
+        "headcount": 304,
+        "avg_age": 30.79,
+        "avg_tenure": 0.79
+      },
+      {
+        "Department": "Marketing",
+        "JobLevel": 2,
+        "headcount": 286,
+        "avg_age": 37.02,
+        "avg_tenure": 5.58
+      },
+      {
+        "Department": "Marketing",
+        "JobLevel": 3,
+        "headcount": 296,
+        "avg_age": 40.9,
+        "avg_tenure": 10.76
+      },
+      {
+        "Department": "Marketing",
+        "JobLevel": 4,
+        "headcount": 141,
+        "avg_age": 44.73,
+        "avg_tenure": 16.36
+      },
+      {
+        "Department": "Marketing",
+        "JobLevel": 5,
+        "headcount": 32,
+        "avg_age": 48.88,
+        "avg_tenure": 21.59
+      },
+      {
+        "Department": "Operations",
+        "JobLevel": 1,
+        "headcount": 376,
+        "avg_age": 31.6,
+        "avg_tenure": 0.9
+      },
+      {
+        "Department": "Operations",
+        "JobLevel": 2,
+        "headcount": 369,
+        "avg_age": 37.27,
+        "avg_tenure": 5.29
+      },
+      {
+        "Department": "Operations",
+        "JobLevel": 3,
+        "headcount": 390,
+        "avg_age": 40.7,
+        "avg_tenure": 10.72
+      },
+      {
+        "Department": "Operations",
+        "JobLevel": 4,
+        "headcount": 181,
+        "avg_age": 45.62,
+        "avg_tenure": 17.52
+      },
+      {
+        "Department": "Operations",
+        "JobLevel": 5,
+        "headcount": 41,
+        "avg_age": 46.49,
+        "avg_tenure": 19.39
+      },
+      {
+        "Department": "Sales",
+        "JobLevel": 1,
+        "headcount": 612,
+        "avg_age": 30.8,
+        "avg_tenure": 0.88
+      },
+      {
+        "Department": "Sales",
+        "JobLevel": 2,
+        "headcount": 562,
+        "avg_age": 36.4,
+        "avg_tenure": 5.56
+      },
+      {
+        "Department": "Sales",
+        "JobLevel": 3,
+        "headcount": 630,
+        "avg_age": 40.65,
+        "avg_tenure": 10.93
+      },
+      {
+        "Department": "Sales",
+        "JobLevel": 4,
+        "headcount": 314,
+        "avg_age": 45.19,
+        "avg_tenure": 17.31
+      },
+      {
+        "Department": "Sales",
+        "JobLevel": 5,
+        "headcount": 91,
+        "avg_age": 47.63,
+        "avg_tenure": 20.82
+      }
+    ]
+  },
+  "correlation_analysis": {
+    "columns": [
+      "Age",
+      "YearsAtCompany",
+      "MonthlyIncome",
+      "DistanceFromHome",
+      "TrainingHoursLastYear",
+      "JobLevel",
+      "JobSatisfaction",
+      "WorkLifeBalance",
+      "PerformanceRating",
+      "OverTime",
+      "PromotionLast5Years",
+      "Attrition"
+    ],
+    "pearson_matrix": {
+      "Age": {
+        "Age": 1.0,
+        "YearsAtCompany": 0.6414,
+        "MonthlyIncome": 0.5594,
+        "DistanceFromHome": -0.0124,
+        "TrainingHoursLastYear": 0.0025,
+        "JobLevel": 0.5467,
+        "JobSatisfaction": -0.0126,
+        "WorkLifeBalance": 0.0118,
+        "PerformanceRating": 0.0113,
+        "OverTime": -0.0005,
+        "PromotionLast5Years": 0.0583,
+        "Attrition": -0.0416
+      },
+      "YearsAtCompany": {
+        "Age": 0.6414,
+        "YearsAtCompany": 1.0,
+        "MonthlyIncome": 0.8508,
+        "DistanceFromHome": -0.0086,
+        "TrainingHoursLastYear": 0.0062,
+        "JobLevel": 0.821,
+        "JobSatisfaction": -0.0158,
+        "WorkLifeBalance": -0.0055,
+        "PerformanceRating": 0.0064,
+        "OverTime": 0.0105,
+        "PromotionLast5Years": 0.086,
+        "Attrition": -0.0568
+      },
+      "MonthlyIncome": {
+        "Age": 0.5594,
+        "YearsAtCompany": 0.8508,
+        "MonthlyIncome": 1.0,
+        "DistanceFromHome": -0.0087,
+        "TrainingHoursLastYear": 0.0047,
+        "JobLevel": 0.9152,
+        "JobSatisfaction": -0.0107,
+        "WorkLifeBalance": -0.0103,
+        "PerformanceRating": 0.0186,
+        "OverTime": 0.0372,
+        "PromotionLast5Years": 0.0744,
+        "Attrition": -0.0603
+      },
+      "DistanceFromHome": {
+        "Age": -0.0124,
+        "YearsAtCompany": -0.0086,
+        "MonthlyIncome": -0.0087,
+        "DistanceFromHome": 1.0,
+        "TrainingHoursLastYear": -0.0019,
+        "JobLevel": -0.0065,
+        "JobSatisfaction": 0.0278,
+        "WorkLifeBalance": 0.0041,
+        "PerformanceRating": 0.0056,
+        "OverTime": -0.0086,
+        "PromotionLast5Years": 0.0026,
+        "Attrition": -0.0041
+      },
+      "TrainingHoursLastYear": {
+        "Age": 0.0025,
+        "YearsAtCompany": 0.0062,
+        "MonthlyIncome": 0.0047,
+        "DistanceFromHome": -0.0019,
+        "TrainingHoursLastYear": 1.0,
+        "JobLevel": 0.0063,
+        "JobSatisfaction": 0.0012,
+        "WorkLifeBalance": -0.0098,
+        "PerformanceRating": 0.0089,
+        "OverTime": -0.0299,
+        "PromotionLast5Years": -0.0123,
+        "Attrition": -0.0076
+      },
+      "JobLevel": {
+        "Age": 0.5467,
+        "YearsAtCompany": 0.821,
+        "MonthlyIncome": 0.9152,
+        "DistanceFromHome": -0.0065,
+        "TrainingHoursLastYear": 0.0063,
+        "JobLevel": 1.0,
+        "JobSatisfaction": -0.0065,
+        "WorkLifeBalance": -0.0043,
+        "PerformanceRating": 0.0235,
+        "OverTime": 0.0137,
+        "PromotionLast5Years": 0.0795,
+        "Attrition": -0.0662
+      },
+      "JobSatisfaction": {
+        "Age": -0.0126,
+        "YearsAtCompany": -0.0158,
+        "MonthlyIncome": -0.0107,
+        "DistanceFromHome": 0.0278,
+        "TrainingHoursLastYear": 0.0012,
+        "JobLevel": -0.0065,
+        "JobSatisfaction": 1.0,
+        "WorkLifeBalance": -0.0135,
+        "PerformanceRating": -0.0002,
+        "OverTime": 0.018,
+        "PromotionLast5Years": -0.0016,
+        "Attrition": -0.0848
+      },
+      "WorkLifeBalance": {
+        "Age": 0.0118,
+        "YearsAtCompany": -0.0055,
+        "MonthlyIncome": -0.0103,
+        "DistanceFromHome": 0.0041,
+        "TrainingHoursLastYear": -0.0098,
+        "JobLevel": -0.0043,
+        "JobSatisfaction": -0.0135,
+        "WorkLifeBalance": 1.0,
+        "PerformanceRating": -0.0055,
+        "OverTime": 0.0024,
+        "PromotionLast5Years": -0.0033,
+        "Attrition": -0.0692
+      },
+      "PerformanceRating": {
+        "Age": 0.0113,
+        "YearsAtCompany": 0.0064,
+        "MonthlyIncome": 0.0186,
+        "DistanceFromHome": 0.0056,
+        "TrainingHoursLastYear": 0.0089,
+        "JobLevel": 0.0235,
+        "JobSatisfaction": -0.0002,
+        "WorkLifeBalance": -0.0055,
+        "PerformanceRating": 1.0,
+        "OverTime": 0.0042,
+        "PromotionLast5Years": 0.0164,
+        "Attrition": -0.0328
+      },
+      "OverTime": {
+        "Age": -0.0005,
+        "YearsAtCompany": 0.0105,
+        "MonthlyIncome": 0.0372,
+        "DistanceFromHome": -0.0086,
+        "TrainingHoursLastYear": -0.0299,
+        "JobLevel": 0.0137,
+        "JobSatisfaction": 0.018,
+        "WorkLifeBalance": 0.0024,
+        "PerformanceRating": 0.0042,
+        "OverTime": 1.0,
+        "PromotionLast5Years": 0.0131,
+        "Attrition": 0.0696
+      },
+      "PromotionLast5Years": {
+        "Age": 0.0583,
+        "YearsAtCompany": 0.086,
+        "MonthlyIncome": 0.0744,
+        "DistanceFromHome": 0.0026,
+        "TrainingHoursLastYear": -0.0123,
+        "JobLevel": 0.0795,
+        "JobSatisfaction": -0.0016,
+        "WorkLifeBalance": -0.0033,
+        "PerformanceRating": 0.0164,
+        "OverTime": 0.0131,
+        "PromotionLast5Years": 1.0,
+        "Attrition": -0.0199
+      },
+      "Attrition": {
+        "Age": -0.0416,
+        "YearsAtCompany": -0.0568,
+        "MonthlyIncome": -0.0603,
+        "DistanceFromHome": -0.0041,
+        "TrainingHoursLastYear": -0.0076,
+        "JobLevel": -0.0662,
+        "JobSatisfaction": -0.0848,
+        "WorkLifeBalance": -0.0692,
+        "PerformanceRating": -0.0328,
+        "OverTime": 0.0696,
+        "PromotionLast5Years": -0.0199,
+        "Attrition": 1.0
+      }
+    },
+    "spearman_matrix": {
+      "Age": {
+        "Age": 1.0,
+        "YearsAtCompany": 0.6401,
+        "MonthlyIncome": 0.5618,
+        "DistanceFromHome": -0.0102,
+        "TrainingHoursLastYear": 0.0028,
+        "JobLevel": 0.554,
+        "JobSatisfaction": -0.0149,
+        "WorkLifeBalance": 0.0132,
+        "PerformanceRating": 0.0106,
+        "OverTime": -0.0029,
+        "PromotionLast5Years": 0.0611,
+        "Attrition": -0.0433
+      },
+      "YearsAtCompany": {
+        "Age": 0.6401,
+        "YearsAtCompany": 1.0,
+        "MonthlyIncome": 0.887,
+        "DistanceFromHome": -0.01,
+        "TrainingHoursLastYear": -0.0048,
+        "JobLevel": 0.8836,
+        "JobSatisfaction": -0.0139,
+        "WorkLifeBalance": -0.0039,
+        "PerformanceRating": 0.009,
+        "OverTime": 0.012,
+        "PromotionLast5Years": 0.1024,
+        "Attrition": -0.0595
+      },
+      "MonthlyIncome": {
+        "Age": 0.5618,
+        "YearsAtCompany": 0.887,
+        "MonthlyIncome": 1.0,
+        "DistanceFromHome": -0.0093,
+        "TrainingHoursLastYear": -0.0033,
+        "JobLevel": 0.9234,
+        "JobSatisfaction": -0.0129,
+        "WorkLifeBalance": -0.0067,
+        "PerformanceRating": 0.0191,
+        "OverTime": 0.0339,
+        "PromotionLast5Years": 0.0831,
+        "Attrition": -0.0593
+      },
+      "DistanceFromHome": {
+        "Age": -0.0102,
+        "YearsAtCompany": -0.01,
+        "MonthlyIncome": -0.0093,
+        "DistanceFromHome": 1.0,
+        "TrainingHoursLastYear": -0.0054,
+        "JobLevel": -0.0077,
+        "JobSatisfaction": 0.0244,
+        "WorkLifeBalance": 0.0055,
+        "PerformanceRating": 0.0092,
+        "OverTime": -0.0095,
+        "PromotionLast5Years": 0.0029,
+        "Attrition": -0.0053
+      },
+      "TrainingHoursLastYear": {
+        "Age": 0.0028,
+        "YearsAtCompany": -0.0048,
+        "MonthlyIncome": -0.0033,
+        "DistanceFromHome": -0.0054,
+        "TrainingHoursLastYear": 1.0,
+        "JobLevel": 0.0014,
+        "JobSatisfaction": 0.0012,
+        "WorkLifeBalance": -0.01,
+        "PerformanceRating": 0.0116,
+        "OverTime": -0.0316,
+        "PromotionLast5Years": -0.0101,
+        "Attrition": -0.0085
+      },
+      "JobLevel": {
+        "Age": 0.554,
+        "YearsAtCompany": 0.8836,
+        "MonthlyIncome": 0.9234,
+        "DistanceFromHome": -0.0077,
+        "TrainingHoursLastYear": 0.0014,
+        "JobLevel": 1.0,
+        "JobSatisfaction": -0.0074,
+        "WorkLifeBalance": -0.001,
+        "PerformanceRating": 0.0232,
+        "OverTime": 0.0123,
+        "PromotionLast5Years": 0.0862,
+        "Attrition": -0.0645
+      },
+      "JobSatisfaction": {
+        "Age": -0.0149,
+        "YearsAtCompany": -0.0139,
+        "MonthlyIncome": -0.0129,
+        "DistanceFromHome": 0.0244,
+        "TrainingHoursLastYear": 0.0012,
+        "JobLevel": -0.0074,
+        "JobSatisfaction": 1.0,
+        "WorkLifeBalance": -0.0157,
+        "PerformanceRating": -0.0,
+        "OverTime": 0.0179,
+        "PromotionLast5Years": -0.0009,
+        "Attrition": -0.0838
+      },
+      "WorkLifeBalance": {
+        "Age": 0.0132,
+        "YearsAtCompany": -0.0039,
+        "MonthlyIncome": -0.0067,
+        "DistanceFromHome": 0.0055,
+        "TrainingHoursLastYear": -0.01,
+        "JobLevel": -0.001,
+        "JobSatisfaction": -0.0157,
+        "WorkLifeBalance": 1.0,
+        "PerformanceRating": -0.0046,
+        "OverTime": 0.0015,
+        "PromotionLast5Years": -0.0023,
+        "Attrition": -0.0713
+      },
+      "PerformanceRating": {
+        "Age": 0.0106,
+        "YearsAtCompany": 0.009,
+        "MonthlyIncome": 0.0191,
+        "DistanceFromHome": 0.0092,
+        "TrainingHoursLastYear": 0.0116,
+        "JobLevel": 0.0232,
+        "JobSatisfaction": -0.0,
+        "WorkLifeBalance": -0.0046,
+        "PerformanceRating": 1.0,
+        "OverTime": 0.003,
+        "PromotionLast5Years": 0.0169,
+        "Attrition": -0.037
+      },
+      "OverTime": {
+        "Age": -0.0029,
+        "YearsAtCompany": 0.012,
+        "MonthlyIncome": 0.0339,
+        "DistanceFromHome": -0.0095,
+        "TrainingHoursLastYear": -0.0316,
+        "JobLevel": 0.0123,
+        "JobSatisfaction": 0.0179,
+        "WorkLifeBalance": 0.0015,
+        "PerformanceRating": 0.003,
+        "OverTime": 1.0,
+        "PromotionLast5Years": 0.0131,
+        "Attrition": 0.0696
+      },
+      "PromotionLast5Years": {
+        "Age": 0.0611,
+        "YearsAtCompany": 0.1024,
+        "MonthlyIncome": 0.0831,
+        "DistanceFromHome": 0.0029,
+        "TrainingHoursLastYear": -0.0101,
+        "JobLevel": 0.0862,
+        "JobSatisfaction": -0.0009,
+        "WorkLifeBalance": -0.0023,
+        "PerformanceRating": 0.0169,
+        "OverTime": 0.0131,
+        "PromotionLast5Years": 1.0,
+        "Attrition": -0.0199
+      },
+      "Attrition": {
+        "Age": -0.0433,
+        "YearsAtCompany": -0.0595,
+        "MonthlyIncome": -0.0593,
+        "DistanceFromHome": -0.0053,
+        "TrainingHoursLastYear": -0.0085,
+        "JobLevel": -0.0645,
+        "JobSatisfaction": -0.0838,
+        "WorkLifeBalance": -0.0713,
+        "PerformanceRating": -0.037,
+        "OverTime": 0.0696,
+        "PromotionLast5Years": -0.0199,
+        "Attrition": 1.0
+      }
+    },
+    "ranked_attrition_drivers": [
+      {
+        "feature": "JobSatisfaction",
+        "pearson_r": -0.0848,
+        "pearson_p_value": 0.0,
+        "spearman_rho": -0.0838,
+        "spearman_p_value": 0.0,
+        "abs_pearson_r": 0.0848,
+        "direction": "Negative (Reduces Attrition)"
+      },
+      {
+        "feature": "OverTime",
+        "pearson_r": 0.0696,
+        "pearson_p_value": 0.0,
+        "spearman_rho": 0.0696,
+        "spearman_p_value": 0.0,
+        "abs_pearson_r": 0.0696,
+        "direction": "Positive (Increases Attrition)"
+      },
+      {
+        "feature": "WorkLifeBalance",
+        "pearson_r": -0.0692,
+        "pearson_p_value": 0.0,
+        "spearman_rho": -0.0713,
+        "spearman_p_value": 0.0,
+        "abs_pearson_r": 0.0692,
+        "direction": "Negative (Reduces Attrition)"
+      },
+      {
+        "feature": "JobLevel",
+        "pearson_r": -0.0662,
+        "pearson_p_value": 0.0,
+        "spearman_rho": -0.0645,
+        "spearman_p_value": 0.0,
+        "abs_pearson_r": 0.0662,
+        "direction": "Negative (Reduces Attrition)"
+      },
+      {
+        "feature": "MonthlyIncome",
+        "pearson_r": -0.0603,
+        "pearson_p_value": 0.0,
+        "spearman_rho": -0.0593,
+        "spearman_p_value": 0.0,
+        "abs_pearson_r": 0.0603,
+        "direction": "Negative (Reduces Attrition)"
+      },
+      {
+        "feature": "YearsAtCompany",
+        "pearson_r": -0.0568,
+        "pearson_p_value": 0.0,
+        "spearman_rho": -0.0595,
+        "spearman_p_value": 0.0,
+        "abs_pearson_r": 0.0568,
+        "direction": "Negative (Reduces Attrition)"
+      },
+      {
+        "feature": "Age",
+        "pearson_r": -0.0416,
+        "pearson_p_value": 7.8e-05,
+        "spearman_rho": -0.0433,
+        "spearman_p_value": 3.9e-05,
+        "abs_pearson_r": 0.0416,
+        "direction": "Negative (Reduces Attrition)"
+      },
+      {
+        "feature": "PerformanceRating",
+        "pearson_r": -0.0328,
+        "pearson_p_value": 0.001889,
+        "spearman_rho": -0.037,
+        "spearman_p_value": 0.000441,
+        "abs_pearson_r": 0.0328,
+        "direction": "Negative (Reduces Attrition)"
+      },
+      {
+        "feature": "PromotionLast5Years",
+        "pearson_r": -0.0199,
+        "pearson_p_value": 0.058741,
+        "spearman_rho": -0.0199,
+        "spearman_p_value": 0.058741,
+        "abs_pearson_r": 0.0199,
+        "direction": "Negative (Reduces Attrition)"
+      },
+      {
+        "feature": "TrainingHoursLastYear",
+        "pearson_r": -0.0076,
+        "pearson_p_value": 0.471203,
+        "spearman_rho": -0.0085,
+        "spearman_p_value": 0.421619,
+        "abs_pearson_r": 0.0076,
+        "direction": "Negative (Reduces Attrition)"
+      },
+      {
+        "feature": "DistanceFromHome",
+        "pearson_r": -0.0041,
+        "pearson_p_value": 0.694491,
+        "spearman_rho": -0.0053,
+        "spearman_p_value": 0.615944,
+        "abs_pearson_r": 0.0041,
+        "direction": "Negative (Reduces Attrition)"
+      }
+    ]
+  },
+  "domain_analyses": {
+    "attrition": {
+      "overall": {
+        "total_employees": 8998,
+        "attrition_count": 794,
+        "retained_count": 8204,
+        "attrition_rate_pct": 8.82,
+        "retention_rate_pct": 91.18
+      },
+      "by_department": [
+        {
+          "Department": "Sales",
+          "total_employees": 2209,
+          "attrition_count": 210,
+          "retained_count": 1999,
+          "attrition_rate_pct": 9.51
+        },
+        {
+          "Department": "Engineering",
+          "total_employees": 1834,
+          "attrition_count": 171,
+          "retained_count": 1663,
+          "attrition_rate_pct": 9.32
+        },
+        {
+          "Department": "IT",
+          "total_employees": 937,
+          "attrition_count": 82,
+          "retained_count": 855,
+          "attrition_rate_pct": 8.75
+        },
+        {
+          "Department": "Operations",
+          "total_employees": 1357,
+          "attrition_count": 118,
+          "retained_count": 1239,
+          "attrition_rate_pct": 8.7
+        },
+        {
+          "Department": "Marketing",
+          "total_employees": 1059,
+          "attrition_count": 91,
+          "retained_count": 968,
+          "attrition_rate_pct": 8.59
+        },
+        {
+          "Department": "Finance",
+          "total_employees": 936,
+          "attrition_count": 77,
+          "retained_count": 859,
+          "attrition_rate_pct": 8.23
+        },
+        {
+          "Department": "HR",
+          "total_employees": 666,
+          "attrition_count": 45,
+          "retained_count": 621,
+          "attrition_rate_pct": 6.76
+        }
+      ],
+      "by_job_level": [
+        {
+          "JobLevel": 1,
+          "total_employees": 2580,
+          "attrition_count": 282,
+          "retained_count": 2298,
+          "attrition_rate_pct": 10.93
+        },
+        {
+          "JobLevel": 2,
+          "total_employees": 2336,
+          "attrition_count": 214,
+          "retained_count": 2122,
+          "attrition_rate_pct": 9.16
+        },
+        {
+          "JobLevel": 3,
+          "total_employees": 2515,
+          "attrition_count": 223,
+          "retained_count": 2292,
+          "attrition_rate_pct": 8.87
+        },
+        {
+          "JobLevel": 5,
+          "total_employees": 329,
+          "attrition_count": 16,
+          "retained_count": 313,
+          "attrition_rate_pct": 4.86
+        },
+        {
+          "JobLevel": 4,
+          "total_employees": 1238,
+          "attrition_count": 59,
+          "retained_count": 1179,
+          "attrition_rate_pct": 4.77
+        }
+      ],
+      "by_overtime": [
+        {
+          "OverTime": "Yes",
+          "total_employees": 2539,
+          "attrition_count": 304,
+          "retained_count": 2235,
+          "attrition_rate_pct": 11.97
+        },
+        {
+          "OverTime": "No",
+          "total_employees": 6459,
+          "attrition_count": 490,
+          "retained_count": 5969,
+          "attrition_rate_pct": 7.59
+        }
+      ],
+      "by_promotion_last_5_years": [
+        {
+          "PromotionLast5Years": "No",
+          "total_employees": 8187,
+          "attrition_count": 737,
+          "retained_count": 7450,
+          "attrition_rate_pct": 9.0
+        },
+        {
+          "PromotionLast5Years": "Yes",
+          "total_employees": 811,
+          "attrition_count": 57,
+          "retained_count": 754,
+          "attrition_rate_pct": 7.03
+        }
+      ],
+      "by_performance_rating": [
+        {
+          "PerformanceRating": 2,
+          "total_employees": 3586,
+          "attrition_count": 367,
+          "retained_count": 3219,
+          "attrition_rate_pct": 10.23
+        },
+        {
+          "PerformanceRating": 1,
+          "total_employees": 452,
+          "attrition_count": 46,
+          "retained_count": 406,
+          "attrition_rate_pct": 10.18
+        },
+        {
+          "PerformanceRating": 4,
+          "total_employees": 916,
+          "attrition_count": 82,
+          "retained_count": 834,
+          "attrition_rate_pct": 8.95
+        },
+        {
+          "PerformanceRating": 3,
+          "total_employees": 4044,
+          "attrition_count": 299,
+          "retained_count": 3745,
+          "attrition_rate_pct": 7.39
+        }
+      ],
+      "by_job_satisfaction": [
+        {
+          "JobSatisfaction": 2,
+          "total_employees": 1295,
+          "attrition_count": 217,
+          "retained_count": 1078,
+          "attrition_rate_pct": 16.76
+        },
+        {
+          "JobSatisfaction": 1,
+          "total_employees": 461,
+          "attrition_count": 57,
+          "retained_count": 404,
+          "attrition_rate_pct": 12.36
+        },
+        {
+          "JobSatisfaction": 3,
+          "total_employees": 3118,
+          "attrition_count": 226,
+          "retained_count": 2892,
+          "attrition_rate_pct": 7.25
+        },
+        {
+          "JobSatisfaction": 4,
+          "total_employees": 2754,
+          "attrition_count": 198,
+          "retained_count": 2556,
+          "attrition_rate_pct": 7.19
+        },
+        {
+          "JobSatisfaction": 5,
+          "total_employees": 1370,
+          "attrition_count": 96,
+          "retained_count": 1274,
+          "attrition_rate_pct": 7.01
+        }
+      ],
+      "by_work_life_balance": [
+        {
+          "WorkLifeBalance": 2,
+          "total_employees": 2275,
+          "attrition_count": 271,
+          "retained_count": 2004,
+          "attrition_rate_pct": 11.91
+        },
+        {
+          "WorkLifeBalance": 1,
+          "total_employees": 881,
+          "attrition_count": 103,
+          "retained_count": 778,
+          "attrition_rate_pct": 11.69
+        },
+        {
+          "WorkLifeBalance": 3,
+          "total_employees": 3962,
+          "attrition_count": 291,
+          "retained_count": 3671,
+          "attrition_rate_pct": 7.34
+        },
+        {
+          "WorkLifeBalance": 4,
+          "total_employees": 1880,
+          "attrition_count": 129,
+          "retained_count": 1751,
+          "attrition_rate_pct": 6.86
+        }
+      ],
+      "by_agegroup": [
+        {
+          "AgeGroup": "18-29",
+          "total_employees": 1929,
+          "attrition_count": 198,
+          "retained_count": 1731,
+          "attrition_rate_pct": 10.26
+        },
+        {
+          "AgeGroup": "30-39",
+          "total_employees": 3297,
+          "attrition_count": 316,
+          "retained_count": 2981,
+          "attrition_rate_pct": 9.58
+        },
+        {
+          "AgeGroup": "50+",
+          "total_employees": 1035,
+          "attrition_count": 77,
+          "retained_count": 958,
+          "attrition_rate_pct": 7.44
+        },
+        {
+          "AgeGroup": "40-49",
+          "total_employees": 2737,
+          "attrition_count": 203,
+          "retained_count": 2534,
+          "attrition_rate_pct": 7.42
+        }
+      ],
+      "by_tenuregroup": [
+        {
+          "TenureGroup": "0-1 yrs",
+          "total_employees": 2051,
+          "attrition_count": 230,
+          "retained_count": 1821,
+          "attrition_rate_pct": 11.21
+        },
+        {
+          "TenureGroup": "6-10 yrs",
+          "total_employees": 2039,
+          "attrition_count": 208,
+          "retained_count": 1831,
+          "attrition_rate_pct": 10.2
+        },
+        {
+          "TenureGroup": "2-5 yrs",
+          "total_employees": 2210,
+          "attrition_count": 202,
+          "retained_count": 2008,
+          "attrition_rate_pct": 9.14
+        },
+        {
+          "TenureGroup": "21+ yrs",
+          "total_employees": 611,
+          "attrition_count": 45,
+          "retained_count": 566,
+          "attrition_rate_pct": 7.36
+        },
+        {
+          "TenureGroup": "11-20 yrs",
+          "total_employees": 2087,
+          "attrition_count": 109,
+          "retained_count": 1978,
+          "attrition_rate_pct": 5.22
+        }
+      ],
+      "by_incomeband": [
+        {
+          "IncomeBand": "Q1 (Lowest)",
+          "total_employees": 2250,
+          "attrition_count": 243,
+          "retained_count": 2007,
+          "attrition_rate_pct": 10.8
+        },
+        {
+          "IncomeBand": "Q2 (Lower-Mid)",
+          "total_employees": 2249,
+          "attrition_count": 224,
+          "retained_count": 2025,
+          "attrition_rate_pct": 9.96
+        },
+        {
+          "IncomeBand": "Q3 (Upper-Mid)",
+          "total_employees": 2249,
+          "attrition_count": 185,
+          "retained_count": 2064,
+          "attrition_rate_pct": 8.23
+        },
+        {
+          "IncomeBand": "Q4 (Highest)",
+          "total_employees": 2250,
+          "attrition_count": 142,
+          "retained_count": 2108,
+          "attrition_rate_pct": 6.31
+        }
+      ],
+      "by_commuteband": [
+        {
+          "CommuteBand": "Far (26+)",
+          "total_employees": 338,
+          "attrition_count": 36,
+          "retained_count": 302,
+          "attrition_rate_pct": 10.65
+        },
+        {
+          "CommuteBand": "Near (<=10)",
+          "total_employees": 5440,
+          "attrition_count": 490,
+          "retained_count": 4950,
+          "attrition_rate_pct": 9.01
+        },
+        {
+          "CommuteBand": "Moderate (11-25)",
+          "total_employees": 3220,
+          "attrition_count": 268,
+          "retained_count": 2952,
+          "attrition_rate_pct": 8.32
+        }
+      ],
+      "by_trainingtier": [
+        {
+          "TrainingTier": "Moderate (20-40h)",
+          "total_employees": 1135,
+          "attrition_count": 104,
+          "retained_count": 1031,
+          "attrition_rate_pct": 9.16
+        },
+        {
+          "TrainingTier": "Low (<20h)",
+          "total_employees": 7863,
+          "attrition_count": 690,
+          "retained_count": 7173,
+          "attrition_rate_pct": 8.78
+        }
+      ],
+      "regrettable_attrition_summary": {
+        "high_performer_count": 4960,
+        "high_performer_attrition_count": 381,
+        "high_performer_attrition_rate_pct": 7.68,
+        "standard_performer_count": 4038,
+        "standard_performer_attrition_count": 413,
+        "standard_performer_attrition_rate_pct": 10.23
+      }
+    },
+    "department": {
+      "department_summary": [
+        {
+          "Department": "Sales",
+          "headcount": 2209,
+          "attrition_count": 210,
+          "avg_monthly_income": 8263.35,
+          "median_monthly_income": 8007.0,
+          "avg_job_satisfaction": 3.38,
+          "avg_work_life_balance": 2.8,
+          "overtime_rate_pct": 34.59,
+          "promotion_rate_pct": 9.6,
+          "avg_years_at_company": 8.09,
+          "avg_training_hours": 15.03,
+          "attrition_rate_pct": 9.51,
+          "headcount_share_pct": 24.55
+        },
+        {
+          "Department": "Engineering",
+          "headcount": 1834,
+          "attrition_count": 171,
+          "avg_monthly_income": 10524.05,
+          "median_monthly_income": 9909.5,
+          "avg_job_satisfaction": 3.31,
+          "avg_work_life_balance": 2.77,
+          "overtime_rate_pct": 37.08,
+          "promotion_rate_pct": 8.89,
+          "avg_years_at_company": 7.9,
+          "avg_training_hours": 14.93,
+          "attrition_rate_pct": 9.32,
+          "headcount_share_pct": 20.38
+        },
+        {
+          "Department": "IT",
+          "headcount": 937,
+          "attrition_count": 82,
+          "avg_monthly_income": 10144.42,
+          "median_monthly_income": 9458.0,
+          "avg_job_satisfaction": 3.38,
+          "avg_work_life_balance": 2.73,
+          "overtime_rate_pct": 32.34,
+          "promotion_rate_pct": 6.83,
+          "avg_years_at_company": 7.51,
+          "avg_training_hours": 15.0,
+          "attrition_rate_pct": 8.75,
+          "headcount_share_pct": 10.41
+        },
+        {
+          "Department": "Operations",
+          "headcount": 1357,
+          "attrition_count": 118,
+          "avg_monthly_income": 7646.57,
+          "median_monthly_income": 7347.0,
+          "avg_job_satisfaction": 3.33,
+          "avg_work_life_balance": 2.78,
+          "overtime_rate_pct": 20.04,
+          "promotion_rate_pct": 9.43,
+          "avg_years_at_company": 7.69,
+          "avg_training_hours": 15.05,
+          "attrition_rate_pct": 8.7,
+          "headcount_share_pct": 15.08
+        },
+        {
+          "Department": "Marketing",
+          "headcount": 1059,
+          "attrition_count": 91,
+          "avg_monthly_income": 8867.85,
+          "median_monthly_income": 8586.0,
+          "avg_job_satisfaction": 3.4,
+          "avg_work_life_balance": 2.76,
+          "overtime_rate_pct": 19.26,
+          "promotion_rate_pct": 9.07,
+          "avg_years_at_company": 7.57,
+          "avg_training_hours": 14.88,
+          "attrition_rate_pct": 8.59,
+          "headcount_share_pct": 11.77
+        },
+        {
+          "Department": "Finance",
+          "headcount": 936,
+          "attrition_count": 77,
+          "avg_monthly_income": 9731.94,
+          "median_monthly_income": 9450.5,
+          "avg_job_satisfaction": 3.36,
+          "avg_work_life_balance": 2.7,
+          "overtime_rate_pct": 18.16,
+          "promotion_rate_pct": 9.62,
+          "avg_years_at_company": 7.99,
+          "avg_training_hours": 14.87,
+          "attrition_rate_pct": 8.23,
+          "headcount_share_pct": 10.4
+        },
+        {
+          "Department": "HR",
+          "headcount": 666,
+          "attrition_count": 45,
+          "avg_monthly_income": 7048.82,
+          "median_monthly_income": 6523.0,
+          "avg_job_satisfaction": 3.44,
+          "avg_work_life_balance": 2.73,
+          "overtime_rate_pct": 21.92,
+          "promotion_rate_pct": 8.71,
+          "avg_years_at_company": 7.09,
+          "avg_training_hours": 15.02,
+          "attrition_rate_pct": 6.76,
+          "headcount_share_pct": 7.4
+        }
+      ],
+      "department_by_job_level": [
+        {
+          "Department": "Engineering",
+          "JobLevel": 1,
+          "total_employees": 520,
+          "attrition_count": 69,
+          "retained_count": 451,
+          "attrition_rate_pct": 13.27
+        },
+        {
+          "Department": "Sales",
+          "JobLevel": 1,
+          "total_employees": 612,
+          "attrition_count": 75,
+          "retained_count": 537,
+          "attrition_rate_pct": 12.25
+        },
+        {
+          "Department": "Marketing",
+          "JobLevel": 1,
+          "total_employees": 304,
+          "attrition_count": 36,
+          "retained_count": 268,
+          "attrition_rate_pct": 11.84
+        },
+        {
+          "Department": "IT",
+          "JobLevel": 1,
+          "total_employees": 276,
+          "attrition_count": 31,
+          "retained_count": 245,
+          "attrition_rate_pct": 11.23
+        },
+        {
+          "Department": "Operations",
+          "JobLevel": 2,
+          "total_employees": 369,
+          "attrition_count": 39,
+          "retained_count": 330,
+          "attrition_rate_pct": 10.57
+        },
+        {
+          "Department": "Finance",
+          "JobLevel": 2,
+          "total_employees": 227,
+          "attrition_count": 24,
+          "retained_count": 203,
+          "attrition_rate_pct": 10.57
+        },
+        {
+          "Department": "HR",
+          "JobLevel": 5,
+          "total_employees": 20,
+          "attrition_count": 2,
+          "retained_count": 18,
+          "attrition_rate_pct": 10.0
+        },
+        {
+          "Department": "Sales",
+          "JobLevel": 2,
+          "total_employees": 562,
+          "attrition_count": 55,
+          "retained_count": 507,
+          "attrition_rate_pct": 9.79
+        },
+        {
+          "Department": "IT",
+          "JobLevel": 2,
+          "total_employees": 236,
+          "attrition_count": 23,
+          "retained_count": 213,
+          "attrition_rate_pct": 9.75
+        },
+        {
+          "Department": "Sales",
+          "JobLevel": 3,
+          "total_employees": 630,
+          "attrition_count": 59,
+          "retained_count": 571,
+          "attrition_rate_pct": 9.37
+        },
+        {
+          "Department": "Engineering",
+          "JobLevel": 3,
+          "total_employees": 503,
+          "attrition_count": 47,
+          "retained_count": 456,
+          "attrition_rate_pct": 9.34
+        },
+        {
+          "Department": "HR",
+          "JobLevel": 1,
+          "total_employees": 220,
+          "attrition_count": 20,
+          "retained_count": 200,
+          "attrition_rate_pct": 9.09
+        },
+        {
+          "Department": "Finance",
+          "JobLevel": 3,
+          "total_employees": 277,
+          "attrition_count": 25,
+          "retained_count": 252,
+          "attrition_rate_pct": 9.03
+        },
+        {
+          "Department": "Operations",
+          "JobLevel": 3,
+          "total_employees": 390,
+          "attrition_count": 35,
+          "retained_count": 355,
+          "attrition_rate_pct": 8.97
+        },
+        {
+          "Department": "Marketing",
+          "JobLevel": 3,
+          "total_employees": 296,
+          "attrition_count": 25,
+          "retained_count": 271,
+          "attrition_rate_pct": 8.45
+        },
+        {
+          "Department": "Engineering",
+          "JobLevel": 2,
+          "total_employees": 478,
+          "attrition_count": 40,
+          "retained_count": 438,
+          "attrition_rate_pct": 8.37
+        },
+        {
+          "Department": "Operations",
+          "JobLevel": 1,
+          "total_employees": 376,
+          "attrition_count": 31,
+          "retained_count": 345,
+          "attrition_rate_pct": 8.24
+        },
+        {
+          "Department": "Marketing",
+          "JobLevel": 2,
+          "total_employees": 286,
+          "attrition_count": 23,
+          "retained_count": 263,
+          "attrition_rate_pct": 8.04
+        },
+        {
+          "Department": "IT",
+          "JobLevel": 3,
+          "total_employees": 254,
+          "attrition_count": 20,
+          "retained_count": 234,
+          "attrition_rate_pct": 7.87
+        },
+        {
+          "Department": "Finance",
+          "JobLevel": 1,
+          "total_employees": 272,
+          "attrition_count": 20,
+          "retained_count": 252,
+          "attrition_rate_pct": 7.35
+        },
+        {
+          "Department": "HR",
+          "JobLevel": 3,
+          "total_employees": 165,
+          "attrition_count": 12,
+          "retained_count": 153,
+          "attrition_rate_pct": 7.27
+        },
+        {
+          "Department": "Engineering",
+          "JobLevel": 5,
+          "total_employees": 77,
+          "attrition_count": 5,
+          "retained_count": 72,
+          "attrition_rate_pct": 6.49
+        },
+        {
+          "Department": "Marketing",
+          "JobLevel": 5,
+          "total_employees": 32,
+          "attrition_count": 2,
+          "retained_count": 30,
+          "attrition_rate_pct": 6.25
+        },
+        {
+          "Department": "Operations",
+          "JobLevel": 4,
+          "total_employees": 181,
+          "attrition_count": 11,
+          "retained_count": 170,
+          "attrition_rate_pct": 6.08
+        },
+        {
+          "Department": "Sales",
+          "JobLevel": 4,
+          "total_employees": 314,
+          "attrition_count": 18,
+          "retained_count": 296,
+          "attrition_rate_pct": 5.73
+        },
+        {
+          "Department": "HR",
+          "JobLevel": 2,
+          "total_employees": 178,
+          "attrition_count": 10,
+          "retained_count": 168,
+          "attrition_rate_pct": 5.62
+        },
+        {
+          "Department": "Finance",
+          "JobLevel": 4,
+          "total_employees": 130,
+          "attrition_count": 7,
+          "retained_count": 123,
+          "attrition_rate_pct": 5.38
+        },
+        {
+          "Department": "IT",
+          "JobLevel": 4,
+          "total_employees": 133,
+          "attrition_count": 7,
+          "retained_count": 126,
+          "attrition_rate_pct": 5.26
+        },
+        {
+          "Department": "Operations",
+          "JobLevel": 5,
+          "total_employees": 41,
+          "attrition_count": 2,
+          "retained_count": 39,
+          "attrition_rate_pct": 4.88
+        },
+        {
+          "Department": "Engineering",
+          "JobLevel": 4,
+          "total_employees": 256,
+          "attrition_count": 10,
+          "retained_count": 246,
+          "attrition_rate_pct": 3.91
+        },
+        {
+          "Department": "Marketing",
+          "JobLevel": 4,
+          "total_employees": 141,
+          "attrition_count": 5,
+          "retained_count": 136,
+          "attrition_rate_pct": 3.55
+        },
+        {
+          "Department": "Finance",
+          "JobLevel": 5,
+          "total_employees": 30,
+          "attrition_count": 1,
+          "retained_count": 29,
+          "attrition_rate_pct": 3.33
+        },
+        {
+          "Department": "Sales",
+          "JobLevel": 5,
+          "total_employees": 91,
+          "attrition_count": 3,
+          "retained_count": 88,
+          "attrition_rate_pct": 3.3
+        },
+        {
+          "Department": "IT",
+          "JobLevel": 5,
+          "total_employees": 38,
+          "attrition_count": 1,
+          "retained_count": 37,
+          "attrition_rate_pct": 2.63
+        },
+        {
+          "Department": "HR",
+          "JobLevel": 4,
+          "total_employees": 83,
+          "attrition_count": 1,
+          "retained_count": 82,
+          "attrition_rate_pct": 1.2
+        }
+      ]
+    },
+    "salary": {
+      "income_by_attrition": [
+        {
+          "Attrition": "No",
+          "count": 8204,
+          "mean": 9026.86,
+          "median": 8746.5,
+          "std": 3527.92,
+          "min": 3000.0,
+          "max": 21410.0
+        },
+        {
+          "Attrition": "Yes",
+          "count": 794,
+          "mean": 8280.68,
+          "median": 7924.0,
+          "std": 3218.84,
+          "min": 3052.0,
+          "max": 18958.0
+        }
+      ],
+      "income_by_job_level_and_attrition": [
+        {
+          "JobLevel": 1,
+          "Attrition": "No",
+          "count": 2298,
+          "mean": 5129.59,
+          "median": 5116.5
+        },
+        {
+          "JobLevel": 1,
+          "Attrition": "Yes",
+          "count": 282,
+          "mean": 5178.14,
+          "median": 5078.0
+        },
+        {
+          "JobLevel": 2,
+          "Attrition": "No",
+          "count": 2122,
+          "mean": 7842.92,
+          "median": 7790.5
+        },
+        {
+          "JobLevel": 2,
+          "Attrition": "Yes",
+          "count": 214,
+          "mean": 7805.77,
+          "median": 7879.5
+        },
+        {
+          "JobLevel": 3,
+          "Attrition": "No",
+          "count": 2292,
+          "mean": 10663.29,
+          "median": 10609.0
+        },
+        {
+          "JobLevel": 3,
+          "Attrition": "Yes",
+          "count": 223,
+          "mean": 10645.56,
+          "median": 10668.0
+        },
+        {
+          "JobLevel": 4,
+          "Attrition": "No",
+          "count": 1179,
+          "mean": 13657.6,
+          "median": 13484.0
+        },
+        {
+          "JobLevel": 4,
+          "Attrition": "Yes",
+          "count": 59,
+          "mean": 13682.36,
+          "median": 13686.0
+        },
+        {
+          "JobLevel": 5,
+          "Attrition": "No",
+          "count": 313,
+          "mean": 16240.65,
+          "median": 16129.0
+        },
+        {
+          "JobLevel": 5,
+          "Attrition": "Yes",
+          "count": 16,
+          "mean": 16435.56,
+          "median": 16894.0
+        }
+      ],
+      "attrition_by_income_band": [
+        {
+          "IncomeBand": "Q1 (Lowest)",
+          "total_employees": 2250,
+          "attrition_count": 243,
+          "retained_count": 2007,
+          "attrition_rate_pct": 10.8
+        },
+        {
+          "IncomeBand": "Q2 (Lower-Mid)",
+          "total_employees": 2249,
+          "attrition_count": 224,
+          "retained_count": 2025,
+          "attrition_rate_pct": 9.96
+        },
+        {
+          "IncomeBand": "Q3 (Upper-Mid)",
+          "total_employees": 2249,
+          "attrition_count": 185,
+          "retained_count": 2064,
+          "attrition_rate_pct": 8.23
+        },
+        {
+          "IncomeBand": "Q4 (Highest)",
+          "total_employees": 2250,
+          "attrition_count": 142,
+          "retained_count": 2108,
+          "attrition_rate_pct": 6.31
+        }
+      ],
+      "attrition_by_job_level_and_income_band": [
+        {
+          "JobLevel": 1,
+          "IncomeBand": "Q2 (Lower-Mid)",
+          "total_employees": 477,
+          "attrition_count": 55,
+          "retained_count": 422,
+          "attrition_rate_pct": 11.53
+        },
+        {
+          "JobLevel": 2,
+          "IncomeBand": "Q1 (Lowest)",
+          "total_employees": 147,
+          "attrition_count": 16,
+          "retained_count": 131,
+          "attrition_rate_pct": 10.88
+        },
+        {
+          "JobLevel": 1,
+          "IncomeBand": "Q1 (Lowest)",
+          "total_employees": 2103,
+          "attrition_count": 227,
+          "retained_count": 1876,
+          "attrition_rate_pct": 10.79
+        },
+        {
+          "JobLevel": 3,
+          "IncomeBand": "Q2 (Lower-Mid)",
+          "total_employees": 264,
+          "attrition_count": 26,
+          "retained_count": 238,
+          "attrition_rate_pct": 9.85
+        },
+        {
+          "JobLevel": 2,
+          "IncomeBand": "Q2 (Lower-Mid)",
+          "total_employees": 1508,
+          "attrition_count": 143,
+          "retained_count": 1365,
+          "attrition_rate_pct": 9.48
+        },
+        {
+          "JobLevel": 3,
+          "IncomeBand": "Q3 (Upper-Mid)",
+          "total_employees": 1406,
+          "attrition_count": 124,
+          "retained_count": 1282,
+          "attrition_rate_pct": 8.82
+        },
+        {
+          "JobLevel": 3,
+          "IncomeBand": "Q4 (Highest)",
+          "total_employees": 845,
+          "attrition_count": 73,
+          "retained_count": 772,
+          "attrition_rate_pct": 8.64
+        },
+        {
+          "JobLevel": 2,
+          "IncomeBand": "Q3 (Upper-Mid)",
+          "total_employees": 681,
+          "attrition_count": 55,
+          "retained_count": 626,
+          "attrition_rate_pct": 8.08
+        },
+        {
+          "JobLevel": 4,
+          "IncomeBand": "Q4 (Highest)",
+          "total_employees": 1076,
+          "attrition_count": 53,
+          "retained_count": 1023,
+          "attrition_rate_pct": 4.93
+        },
+        {
+          "JobLevel": 5,
+          "IncomeBand": "Q4 (Highest)",
+          "total_employees": 329,
+          "attrition_count": 16,
+          "retained_count": 313,
+          "attrition_rate_pct": 4.86
+        },
+        {
+          "JobLevel": 4,
+          "IncomeBand": "Q3 (Upper-Mid)",
+          "total_employees": 162,
+          "attrition_count": 6,
+          "retained_count": 156,
+          "attrition_rate_pct": 3.7
+        }
+      ],
+      "high_performers_by_pay_position": [
+        {
+          "PayPosition": "At or Above Level Median",
+          "total_employees": 2469,
+          "attrition_count": 193,
+          "retained_count": 2276,
+          "attrition_rate_pct": 7.82
+        },
+        {
+          "PayPosition": "Below Level Median",
+          "total_employees": 2491,
+          "attrition_count": 188,
+          "retained_count": 2303,
+          "attrition_rate_pct": 7.55
+        }
+      ]
+    },
+    "satisfaction": {
+      "by_job_satisfaction": [
+        {
+          "JobSatisfaction": 2,
+          "total_employees": 1295,
+          "attrition_count": 217,
+          "retained_count": 1078,
+          "attrition_rate_pct": 16.76
+        },
+        {
+          "JobSatisfaction": 1,
+          "total_employees": 461,
+          "attrition_count": 57,
+          "retained_count": 404,
+          "attrition_rate_pct": 12.36
+        },
+        {
+          "JobSatisfaction": 3,
+          "total_employees": 3118,
+          "attrition_count": 226,
+          "retained_count": 2892,
+          "attrition_rate_pct": 7.25
+        },
+        {
+          "JobSatisfaction": 4,
+          "total_employees": 2754,
+          "attrition_count": 198,
+          "retained_count": 2556,
+          "attrition_rate_pct": 7.19
+        },
+        {
+          "JobSatisfaction": 5,
+          "total_employees": 1370,
+          "attrition_count": 96,
+          "retained_count": 1274,
+          "attrition_rate_pct": 7.01
+        }
+      ],
+      "by_work_life_balance": [
+        {
+          "WorkLifeBalance": 2,
+          "total_employees": 2275,
+          "attrition_count": 271,
+          "retained_count": 2004,
+          "attrition_rate_pct": 11.91
+        },
+        {
+          "WorkLifeBalance": 1,
+          "total_employees": 881,
+          "attrition_count": 103,
+          "retained_count": 778,
+          "attrition_rate_pct": 11.69
+        },
+        {
+          "WorkLifeBalance": 3,
+          "total_employees": 3962,
+          "attrition_count": 291,
+          "retained_count": 3671,
+          "attrition_rate_pct": 7.34
+        },
+        {
+          "WorkLifeBalance": 4,
+          "total_employees": 1880,
+          "attrition_count": 129,
+          "retained_count": 1751,
+          "attrition_rate_pct": 6.86
+        }
+      ],
+      "department_job_level_satisfaction": [
+        {
+          "Department": "Engineering",
+          "JobLevel": 1,
+          "headcount": 520,
+          "avg_job_satisfaction": 3.31,
+          "avg_work_life_balance": 2.77
+        },
+        {
+          "Department": "Engineering",
+          "JobLevel": 2,
+          "headcount": 478,
+          "avg_job_satisfaction": 3.26,
+          "avg_work_life_balance": 2.79
+        },
+        {
+          "Department": "Engineering",
+          "JobLevel": 3,
+          "headcount": 503,
+          "avg_job_satisfaction": 3.32,
+          "avg_work_life_balance": 2.74
+        },
+        {
+          "Department": "Engineering",
+          "JobLevel": 4,
+          "headcount": 256,
+          "avg_job_satisfaction": 3.43,
+          "avg_work_life_balance": 2.79
+        },
+        {
+          "Department": "Engineering",
+          "JobLevel": 5,
+          "headcount": 77,
+          "avg_job_satisfaction": 3.3,
+          "avg_work_life_balance": 2.65
+        },
+        {
+          "Department": "Finance",
+          "JobLevel": 1,
+          "headcount": 272,
+          "avg_job_satisfaction": 3.32,
+          "avg_work_life_balance": 2.64
+        },
+        {
+          "Department": "Finance",
+          "JobLevel": 2,
+          "headcount": 227,
+          "avg_job_satisfaction": 3.43,
+          "avg_work_life_balance": 2.8
+        },
+        {
+          "Department": "Finance",
+          "JobLevel": 3,
+          "headcount": 277,
+          "avg_job_satisfaction": 3.34,
+          "avg_work_life_balance": 2.72
+        },
+        {
+          "Department": "Finance",
+          "JobLevel": 4,
+          "headcount": 130,
+          "avg_job_satisfaction": 3.42,
+          "avg_work_life_balance": 2.62
+        },
+        {
+          "Department": "Finance",
+          "JobLevel": 5,
+          "headcount": 30,
+          "avg_job_satisfaction": 3.37,
+          "avg_work_life_balance": 2.53
+        },
+        {
+          "Department": "HR",
+          "JobLevel": 1,
+          "headcount": 220,
+          "avg_job_satisfaction": 3.45,
+          "avg_work_life_balance": 2.68
+        },
+        {
+          "Department": "HR",
+          "JobLevel": 2,
+          "headcount": 178,
+          "avg_job_satisfaction": 3.43,
+          "avg_work_life_balance": 2.7
+        },
+        {
+          "Department": "HR",
+          "JobLevel": 3,
+          "headcount": 165,
+          "avg_job_satisfaction": 3.41,
+          "avg_work_life_balance": 2.82
+        },
+        {
+          "Department": "HR",
+          "JobLevel": 4,
+          "headcount": 83,
+          "avg_job_satisfaction": 3.57,
+          "avg_work_life_balance": 2.7
+        },
+        {
+          "Department": "HR",
+          "JobLevel": 5,
+          "headcount": 20,
+          "avg_job_satisfaction": 3.0,
+          "avg_work_life_balance": 2.95
+        },
+        {
+          "Department": "IT",
+          "JobLevel": 1,
+          "headcount": 276,
+          "avg_job_satisfaction": 3.4,
+          "avg_work_life_balance": 2.72
+        },
+        {
+          "Department": "IT",
+          "JobLevel": 2,
+          "headcount": 236,
+          "avg_job_satisfaction": 3.35,
+          "avg_work_life_balance": 2.7
+        },
+        {
+          "Department": "IT",
+          "JobLevel": 3,
+          "headcount": 254,
+          "avg_job_satisfaction": 3.39,
+          "avg_work_life_balance": 2.78
+        },
+        {
+          "Department": "IT",
+          "JobLevel": 4,
+          "headcount": 133,
+          "avg_job_satisfaction": 3.34,
+          "avg_work_life_balance": 2.67
+        },
+        {
+          "Department": "IT",
+          "JobLevel": 5,
+          "headcount": 38,
+          "avg_job_satisfaction": 3.47,
+          "avg_work_life_balance": 2.76
+        },
+        {
+          "Department": "Marketing",
+          "JobLevel": 1,
+          "headcount": 304,
+          "avg_job_satisfaction": 3.36,
+          "avg_work_life_balance": 2.8
+        },
+        {
+          "Department": "Marketing",
+          "JobLevel": 2,
+          "headcount": 286,
+          "avg_job_satisfaction": 3.5,
+          "avg_work_life_balance": 2.77
+        },
+        {
+          "Department": "Marketing",
+          "JobLevel": 3,
+          "headcount": 296,
+          "avg_job_satisfaction": 3.33,
+          "avg_work_life_balance": 2.74
+        },
+        {
+          "Department": "Marketing",
+          "JobLevel": 4,
+          "headcount": 141,
+          "avg_job_satisfaction": 3.45,
+          "avg_work_life_balance": 2.66
+        },
+        {
+          "Department": "Marketing",
+          "JobLevel": 5,
+          "headcount": 32,
+          "avg_job_satisfaction": 3.5,
+          "avg_work_life_balance": 2.91
+        },
+        {
+          "Department": "Operations",
+          "JobLevel": 1,
+          "headcount": 376,
+          "avg_job_satisfaction": 3.35,
+          "avg_work_life_balance": 2.76
+        },
+        {
+          "Department": "Operations",
+          "JobLevel": 2,
+          "headcount": 369,
+          "avg_job_satisfaction": 3.35,
+          "avg_work_life_balance": 2.76
+        },
+        {
+          "Department": "Operations",
+          "JobLevel": 3,
+          "headcount": 390,
+          "avg_job_satisfaction": 3.32,
+          "avg_work_life_balance": 2.79
+        },
+        {
+          "Department": "Operations",
+          "JobLevel": 4,
+          "headcount": 181,
+          "avg_job_satisfaction": 3.31,
+          "avg_work_life_balance": 2.87
+        },
+        {
+          "Department": "Operations",
+          "JobLevel": 5,
+          "headcount": 41,
+          "avg_job_satisfaction": 3.22,
+          "avg_work_life_balance": 2.41
+        },
+        {
+          "Department": "Sales",
+          "JobLevel": 1,
+          "headcount": 612,
+          "avg_job_satisfaction": 3.45,
+          "avg_work_life_balance": 2.81
+        },
+        {
+          "Department": "Sales",
+          "JobLevel": 2,
+          "headcount": 562,
+          "avg_job_satisfaction": 3.38,
+          "avg_work_life_balance": 2.84
+        },
+        {
+          "Department": "Sales",
+          "JobLevel": 3,
+          "headcount": 630,
+          "avg_job_satisfaction": 3.31,
+          "avg_work_life_balance": 2.71
+        },
+        {
+          "Department": "Sales",
+          "JobLevel": 4,
+          "headcount": 314,
+          "avg_job_satisfaction": 3.39,
+          "avg_work_life_balance": 2.88
+        },
+        {
+          "Department": "Sales",
+          "JobLevel": 5,
+          "headcount": 91,
+          "avg_job_satisfaction": 3.26,
+          "avg_work_life_balance": 2.76
+        }
+      ],
+      "satisfaction_driver_profiles": [
+        {
+          "JobSatisfaction": 1,
+          "headcount": 461,
+          "avg_monthly_income": 9045.79,
+          "avg_work_life_balance": 2.78,
+          "overtime_rate_pct": 26.03,
+          "promotion_rate_pct": 9.76
+        },
+        {
+          "JobSatisfaction": 2,
+          "headcount": 1295,
+          "avg_monthly_income": 8907.72,
+          "avg_work_life_balance": 2.76,
+          "overtime_rate_pct": 26.95,
+          "promotion_rate_pct": 9.5
+        },
+        {
+          "JobSatisfaction": 3,
+          "headcount": 3118,
+          "avg_monthly_income": 9039.71,
+          "avg_work_life_balance": 2.78,
+          "overtime_rate_pct": 27.97,
+          "promotion_rate_pct": 8.69
+        },
+        {
+          "JobSatisfaction": 4,
+          "headcount": 2754,
+          "avg_monthly_income": 8931.6,
+          "avg_work_life_balance": 2.74,
+          "overtime_rate_pct": 29.23,
+          "promotion_rate_pct": 8.71
+        },
+        {
+          "JobSatisfaction": 5,
+          "headcount": 1370,
+          "avg_monthly_income": 8862.9,
+          "avg_work_life_balance": 2.75,
+          "overtime_rate_pct": 28.69,
+          "promotion_rate_pct": 9.64
+        }
+      ]
+    },
+    "overtime": {
+      "by_overtime": [
+        {
+          "OverTime": "Yes",
+          "total_employees": 2539,
+          "attrition_count": 304,
+          "retained_count": 2235,
+          "attrition_rate_pct": 11.97
+        },
+        {
+          "OverTime": "No",
+          "total_employees": 6459,
+          "attrition_count": 490,
+          "retained_count": 5969,
+          "attrition_rate_pct": 7.59
+        }
+      ],
+      "overtime_by_department": [
+        {
+          "Department": "Operations",
+          "OverTime": "Yes",
+          "total_employees": 272,
+          "attrition_count": 43,
+          "retained_count": 229,
+          "attrition_rate_pct": 15.81
+        },
+        {
+          "Department": "Sales",
+          "OverTime": "Yes",
+          "total_employees": 764,
+          "attrition_count": 100,
+          "retained_count": 664,
+          "attrition_rate_pct": 13.09
+        },
+        {
+          "Department": "Engineering",
+          "OverTime": "Yes",
+          "total_employees": 680,
+          "attrition_count": 78,
+          "retained_count": 602,
+          "attrition_rate_pct": 11.47
+        },
+        {
+          "Department": "Marketing",
+          "OverTime": "Yes",
+          "total_employees": 204,
+          "attrition_count": 22,
+          "retained_count": 182,
+          "attrition_rate_pct": 10.78
+        },
+        {
+          "Department": "Finance",
+          "OverTime": "Yes",
+          "total_employees": 170,
+          "attrition_count": 18,
+          "retained_count": 152,
+          "attrition_rate_pct": 10.59
+        },
+        {
+          "Department": "IT",
+          "OverTime": "Yes",
+          "total_employees": 303,
+          "attrition_count": 31,
+          "retained_count": 272,
+          "attrition_rate_pct": 10.23
+        },
+        {
+          "Department": "HR",
+          "OverTime": "Yes",
+          "total_employees": 146,
+          "attrition_count": 12,
+          "retained_count": 134,
+          "attrition_rate_pct": 8.22
+        },
+        {
+          "Department": "Marketing",
+          "OverTime": "No",
+          "total_employees": 855,
+          "attrition_count": 69,
+          "retained_count": 786,
+          "attrition_rate_pct": 8.07
+        },
+        {
+          "Department": "Engineering",
+          "OverTime": "No",
+          "total_employees": 1154,
+          "attrition_count": 93,
+          "retained_count": 1061,
+          "attrition_rate_pct": 8.06
+        },
+        {
+          "Department": "IT",
+          "OverTime": "No",
+          "total_employees": 634,
+          "attrition_count": 51,
+          "retained_count": 583,
+          "attrition_rate_pct": 8.04
+        },
+        {
+          "Department": "Finance",
+          "OverTime": "No",
+          "total_employees": 766,
+          "attrition_count": 59,
+          "retained_count": 707,
+          "attrition_rate_pct": 7.7
+        },
+        {
+          "Department": "Sales",
+          "OverTime": "No",
+          "total_employees": 1445,
+          "attrition_count": 110,
+          "retained_count": 1335,
+          "attrition_rate_pct": 7.61
+        },
+        {
+          "Department": "Operations",
+          "OverTime": "No",
+          "total_employees": 1085,
+          "attrition_count": 75,
+          "retained_count": 1010,
+          "attrition_rate_pct": 6.91
+        },
+        {
+          "Department": "HR",
+          "OverTime": "No",
+          "total_employees": 520,
+          "attrition_count": 33,
+          "retained_count": 487,
+          "attrition_rate_pct": 6.35
+        }
+      ],
+      "overtime_by_work_life_balance": [
+        {
+          "OverTime": "Yes",
+          "WorkLifeBalance": 1,
+          "total_employees": 242,
+          "attrition_count": 37,
+          "retained_count": 205,
+          "attrition_rate_pct": 15.29
+        },
+        {
+          "OverTime": "Yes",
+          "WorkLifeBalance": 2,
+          "total_employees": 657,
+          "attrition_count": 99,
+          "retained_count": 558,
+          "attrition_rate_pct": 15.07
+        },
+        {
+          "OverTime": "Yes",
+          "WorkLifeBalance": 3,
+          "total_employees": 1099,
+          "attrition_count": 120,
+          "retained_count": 979,
+          "attrition_rate_pct": 10.92
+        },
+        {
+          "OverTime": "No",
+          "WorkLifeBalance": 2,
+          "total_employees": 1618,
+          "attrition_count": 172,
+          "retained_count": 1446,
+          "attrition_rate_pct": 10.63
+        },
+        {
+          "OverTime": "No",
+          "WorkLifeBalance": 1,
+          "total_employees": 639,
+          "attrition_count": 66,
+          "retained_count": 573,
+          "attrition_rate_pct": 10.33
+        },
+        {
+          "OverTime": "Yes",
+          "WorkLifeBalance": 4,
+          "total_employees": 541,
+          "attrition_count": 48,
+          "retained_count": 493,
+          "attrition_rate_pct": 8.87
+        },
+        {
+          "OverTime": "No",
+          "WorkLifeBalance": 4,
+          "total_employees": 1339,
+          "attrition_count": 81,
+          "retained_count": 1258,
+          "attrition_rate_pct": 6.05
+        },
+        {
+          "OverTime": "No",
+          "WorkLifeBalance": 3,
+          "total_employees": 2863,
+          "attrition_count": 171,
+          "retained_count": 2692,
+          "attrition_rate_pct": 5.97
+        }
+      ],
+      "overtime_by_commute_band": [
+        {
+          "OverTime": "Yes",
+          "CommuteBand": "Far (26+)",
+          "total_employees": 92,
+          "attrition_count": 14,
+          "retained_count": 78,
+          "attrition_rate_pct": 15.22
+        },
+        {
+          "OverTime": "Yes",
+          "CommuteBand": "Near (<=10)",
+          "total_employees": 1551,
+          "attrition_count": 196,
+          "retained_count": 1355,
+          "attrition_rate_pct": 12.64
+        },
+        {
+          "OverTime": "Yes",
+          "CommuteBand": "Moderate (11-25)",
+          "total_employees": 896,
+          "attrition_count": 94,
+          "retained_count": 802,
+          "attrition_rate_pct": 10.49
+        },
+        {
+          "OverTime": "No",
+          "CommuteBand": "Far (26+)",
+          "total_employees": 246,
+          "attrition_count": 22,
+          "retained_count": 224,
+          "attrition_rate_pct": 8.94
+        },
+        {
+          "OverTime": "No",
+          "CommuteBand": "Near (<=10)",
+          "total_employees": 3889,
+          "attrition_count": 294,
+          "retained_count": 3595,
+          "attrition_rate_pct": 7.56
+        },
+        {
+          "OverTime": "No",
+          "CommuteBand": "Moderate (11-25)",
+          "total_employees": 2324,
+          "attrition_count": 174,
+          "retained_count": 2150,
+          "attrition_rate_pct": 7.49
+        }
+      ],
+      "overtime_wellbeing_summary": [
+        {
+          "OverTime": "No",
+          "headcount": 6459,
+          "avg_work_life_balance": 2.76,
+          "avg_job_satisfaction": 3.35,
+          "avg_distance_from_home": 9.92
+        },
+        {
+          "OverTime": "Yes",
+          "headcount": 2539,
+          "avg_work_life_balance": 2.76,
+          "avg_job_satisfaction": 3.39,
+          "avg_distance_from_home": 9.79
+        }
+      ]
+    },
+    "promotion": {
+      "by_promotion_last_5_years": [
+        {
+          "PromotionLast5Years": "No",
+          "total_employees": 8187,
+          "attrition_count": 737,
+          "retained_count": 7450,
+          "attrition_rate_pct": 9.0
+        },
+        {
+          "PromotionLast5Years": "Yes",
+          "total_employees": 811,
+          "attrition_count": 57,
+          "retained_count": 754,
+          "attrition_rate_pct": 7.03
+        }
+      ],
+      "tenured_by_promotion": [
+        {
+          "PromotionLast5Years": "No",
+          "total_employees": 4640,
+          "attrition_count": 366,
+          "retained_count": 4274,
+          "attrition_rate_pct": 7.89
+        },
+        {
+          "PromotionLast5Years": "Yes",
+          "total_employees": 621,
+          "attrition_count": 37,
+          "retained_count": 584,
+          "attrition_rate_pct": 5.96
+        }
+      ],
+      "tenured_high_performer_promotion_gaps": [
+        {
+          "Department": "Engineering",
+          "eligible_tenured_high_performers": 601,
+          "not_promoted_count": 520,
+          "not_promoted_attrition_count": 37,
+          "not_promoted_pct": 86.52
+        },
+        {
+          "Department": "Finance",
+          "eligible_tenured_high_performers": 307,
+          "not_promoted_count": 265,
+          "not_promoted_attrition_count": 25,
+          "not_promoted_pct": 86.32
+        },
+        {
+          "Department": "HR",
+          "eligible_tenured_high_performers": 189,
+          "not_promoted_count": 170,
+          "not_promoted_attrition_count": 4,
+          "not_promoted_pct": 89.95
+        },
+        {
+          "Department": "IT",
+          "eligible_tenured_high_performers": 306,
+          "not_promoted_count": 275,
+          "not_promoted_attrition_count": 15,
+          "not_promoted_pct": 89.87
+        },
+        {
+          "Department": "Marketing",
+          "eligible_tenured_high_performers": 341,
+          "not_promoted_count": 303,
+          "not_promoted_attrition_count": 14,
+          "not_promoted_pct": 88.86
+        },
+        {
+          "Department": "Operations",
+          "eligible_tenured_high_performers": 449,
+          "not_promoted_count": 388,
+          "not_promoted_attrition_count": 39,
+          "not_promoted_pct": 86.41
+        },
+        {
+          "Department": "Sales",
+          "eligible_tenured_high_performers": 738,
+          "not_promoted_count": 645,
+          "not_promoted_attrition_count": 44,
+          "not_promoted_pct": 87.4
+        }
+      ],
+      "by_training_tier": [
+        {
+          "TrainingTier": "Moderate (20-40h)",
+          "total_employees": 1135,
+          "attrition_count": 104,
+          "retained_count": 1031,
+          "attrition_rate_pct": 9.16
+        },
+        {
+          "TrainingTier": "Low (<20h)",
+          "total_employees": 7863,
+          "attrition_count": 690,
+          "retained_count": 7173,
+          "attrition_rate_pct": 8.78
+        }
+      ],
+      "training_by_department_and_level": [
+        {
+          "Department": "Engineering",
+          "JobLevel": 1,
+          "count": 520,
+          "mean": 14.83,
+          "median": 15.0
+        },
+        {
+          "Department": "Engineering",
+          "JobLevel": 2,
+          "count": 478,
+          "mean": 15.14,
+          "median": 15.0
+        },
+        {
+          "Department": "Engineering",
+          "JobLevel": 3,
+          "count": 503,
+          "mean": 14.73,
+          "median": 15.0
+        },
+        {
+          "Department": "Engineering",
+          "JobLevel": 4,
+          "count": 256,
+          "mean": 14.98,
+          "median": 15.0
+        },
+        {
+          "Department": "Engineering",
+          "JobLevel": 5,
+          "count": 77,
+          "mean": 15.52,
+          "median": 16.0
+        },
+        {
+          "Department": "Finance",
+          "JobLevel": 1,
+          "count": 272,
+          "mean": 14.62,
+          "median": 15.0
+        },
+        {
+          "Department": "Finance",
+          "JobLevel": 2,
+          "count": 227,
+          "mean": 14.71,
+          "median": 15.0
+        },
+        {
+          "Department": "Finance",
+          "JobLevel": 3,
+          "count": 277,
+          "mean": 14.79,
+          "median": 15.0
+        },
+        {
+          "Department": "Finance",
+          "JobLevel": 4,
+          "count": 130,
+          "mean": 15.72,
+          "median": 15.0
+        },
+        {
+          "Department": "Finance",
+          "JobLevel": 5,
+          "count": 30,
+          "mean": 15.47,
+          "median": 13.0
+        },
+        {
+          "Department": "HR",
+          "JobLevel": 1,
+          "count": 220,
+          "mean": 14.98,
+          "median": 15.0
+        },
+        {
+          "Department": "HR",
+          "JobLevel": 2,
+          "count": 178,
+          "mean": 14.88,
+          "median": 15.0
+        },
+        {
+          "Department": "HR",
+          "JobLevel": 3,
+          "count": 165,
+          "mean": 15.22,
+          "median": 15.0
+        },
+        {
+          "Department": "HR",
+          "JobLevel": 4,
+          "count": 83,
+          "mean": 15.05,
+          "median": 15.0
+        },
+        {
+          "Department": "HR",
+          "JobLevel": 5,
+          "count": 20,
+          "mean": 14.95,
+          "median": 15.0
+        },
+        {
+          "Department": "IT",
+          "JobLevel": 1,
+          "count": 276,
+          "mean": 14.91,
+          "median": 15.0
+        },
+        {
+          "Department": "IT",
+          "JobLevel": 2,
+          "count": 236,
+          "mean": 15.0,
+          "median": 15.0
+        },
+        {
+          "Department": "IT",
+          "JobLevel": 3,
+          "count": 254,
+          "mean": 15.04,
+          "median": 15.0
+        },
+        {
+          "Department": "IT",
+          "JobLevel": 4,
+          "count": 133,
+          "mean": 15.18,
+          "median": 15.0
+        },
+        {
+          "Department": "IT",
+          "JobLevel": 5,
+          "count": 38,
+          "mean": 14.71,
+          "median": 14.0
+        },
+        {
+          "Department": "Marketing",
+          "JobLevel": 1,
+          "count": 304,
+          "mean": 14.91,
+          "median": 15.0
+        },
+        {
+          "Department": "Marketing",
+          "JobLevel": 2,
+          "count": 286,
+          "mean": 14.91,
+          "median": 15.0
+        },
+        {
+          "Department": "Marketing",
+          "JobLevel": 3,
+          "count": 296,
+          "mean": 14.73,
+          "median": 15.0
+        },
+        {
+          "Department": "Marketing",
+          "JobLevel": 4,
+          "count": 141,
+          "mean": 15.26,
+          "median": 15.0
+        },
+        {
+          "Department": "Marketing",
+          "JobLevel": 5,
+          "count": 32,
+          "mean": 14.06,
+          "median": 15.0
+        },
+        {
+          "Department": "Operations",
+          "JobLevel": 1,
+          "count": 376,
+          "mean": 15.17,
+          "median": 15.0
+        },
+        {
+          "Department": "Operations",
+          "JobLevel": 2,
+          "count": 369,
+          "mean": 15.09,
+          "median": 15.0
+        },
+        {
+          "Department": "Operations",
+          "JobLevel": 3,
+          "count": 390,
+          "mean": 14.81,
+          "median": 15.0
+        },
+        {
+          "Department": "Operations",
+          "JobLevel": 4,
+          "count": 181,
+          "mean": 15.33,
+          "median": 15.0
+        },
+        {
+          "Department": "Operations",
+          "JobLevel": 5,
+          "count": 41,
+          "mean": 14.73,
+          "median": 15.0
+        },
+        {
+          "Department": "Sales",
+          "JobLevel": 1,
+          "count": 612,
+          "mean": 15.15,
+          "median": 15.0
+        },
+        {
+          "Department": "Sales",
+          "JobLevel": 2,
+          "count": 562,
+          "mean": 15.08,
+          "median": 15.0
+        },
+        {
+          "Department": "Sales",
+          "JobLevel": 3,
+          "count": 630,
+          "mean": 14.95,
+          "median": 15.0
+        },
+        {
+          "Department": "Sales",
+          "JobLevel": 4,
+          "count": 314,
+          "mean": 14.75,
+          "median": 15.0
+        },
+        {
+          "Department": "Sales",
+          "JobLevel": 5,
+          "count": 91,
+          "mean": 15.54,
+          "median": 16.0
+        }
+      ]
+    },
+    "workforce": {
+      "total_headcount": 8998,
+      "department_composition": [
+        {
+          "Department": "Engineering",
+          "headcount": 1834,
+          "avg_age": 37.75,
+          "avg_years_at_company": 7.9,
+          "avg_job_level": 2.4,
+          "avg_distance_from_home": 9.82,
+          "share_pct": 20.38
+        },
+        {
+          "Department": "Finance",
+          "headcount": 936,
+          "avg_age": 37.56,
+          "avg_years_at_company": 7.99,
+          "avg_job_level": 2.38,
+          "avg_distance_from_home": 9.54,
+          "share_pct": 10.4
+        },
+        {
+          "Department": "HR",
+          "headcount": 666,
+          "avg_age": 36.65,
+          "avg_years_at_company": 7.09,
+          "avg_job_level": 2.26,
+          "avg_distance_from_home": 9.78,
+          "share_pct": 7.4
+        },
+        {
+          "Department": "IT",
+          "headcount": 937,
+          "avg_age": 37.82,
+          "avg_years_at_company": 7.51,
+          "avg_job_level": 2.38,
+          "avg_distance_from_home": 9.92,
+          "share_pct": 10.41
+        },
+        {
+          "Department": "Marketing",
+          "headcount": 1059,
+          "avg_age": 37.7,
+          "avg_years_at_company": 7.57,
+          "avg_job_level": 2.35,
+          "avg_distance_from_home": 9.96,
+          "share_pct": 11.77
+        },
+        {
+          "Department": "Operations",
+          "headcount": 1357,
+          "avg_age": 38.08,
+          "avg_years_at_company": 7.69,
+          "avg_job_level": 2.37,
+          "avg_distance_from_home": 9.8,
+          "share_pct": 15.08
+        },
+        {
+          "Department": "Sales",
+          "headcount": 2209,
+          "avg_age": 37.77,
+          "avg_years_at_company": 8.09,
+          "avg_job_level": 2.42,
+          "avg_distance_from_home": 10.11,
+          "share_pct": 24.55
+        }
+      ],
+      "by_age_group": [
+        {
+          "AgeGroup": "18-29",
+          "total_employees": 1929,
+          "attrition_count": 198,
+          "retained_count": 1731,
+          "attrition_rate_pct": 10.26
+        },
+        {
+          "AgeGroup": "30-39",
+          "total_employees": 3297,
+          "attrition_count": 316,
+          "retained_count": 2981,
+          "attrition_rate_pct": 9.58
+        },
+        {
+          "AgeGroup": "50+",
+          "total_employees": 1035,
+          "attrition_count": 77,
+          "retained_count": 958,
+          "attrition_rate_pct": 7.44
+        },
+        {
+          "AgeGroup": "40-49",
+          "total_employees": 2737,
+          "attrition_count": 203,
+          "retained_count": 2534,
+          "attrition_rate_pct": 7.42
+        }
+      ],
+      "by_tenure_group": [
+        {
+          "TenureGroup": "0-1 yrs",
+          "total_employees": 2051,
+          "attrition_count": 230,
+          "retained_count": 1821,
+          "attrition_rate_pct": 11.21
+        },
+        {
+          "TenureGroup": "6-10 yrs",
+          "total_employees": 2039,
+          "attrition_count": 208,
+          "retained_count": 1831,
+          "attrition_rate_pct": 10.2
+        },
+        {
+          "TenureGroup": "2-5 yrs",
+          "total_employees": 2210,
+          "attrition_count": 202,
+          "retained_count": 2008,
+          "attrition_rate_pct": 9.14
+        },
+        {
+          "TenureGroup": "21+ yrs",
+          "total_employees": 611,
+          "attrition_count": 45,
+          "retained_count": 566,
+          "attrition_rate_pct": 7.36
+        },
+        {
+          "TenureGroup": "11-20 yrs",
+          "total_employees": 2087,
+          "attrition_count": 109,
+          "retained_count": 1978,
+          "attrition_rate_pct": 5.22
+        }
+      ],
+      "by_job_level": [
+        {
+          "JobLevel": 1,
+          "total_employees": 2580,
+          "attrition_count": 282,
+          "retained_count": 2298,
+          "attrition_rate_pct": 10.93
+        },
+        {
+          "JobLevel": 2,
+          "total_employees": 2336,
+          "attrition_count": 214,
+          "retained_count": 2122,
+          "attrition_rate_pct": 9.16
+        },
+        {
+          "JobLevel": 3,
+          "total_employees": 2515,
+          "attrition_count": 223,
+          "retained_count": 2292,
+          "attrition_rate_pct": 8.87
+        },
+        {
+          "JobLevel": 5,
+          "total_employees": 329,
+          "attrition_count": 16,
+          "retained_count": 313,
+          "attrition_rate_pct": 4.86
+        },
+        {
+          "JobLevel": 4,
+          "total_employees": 1238,
+          "attrition_count": 59,
+          "retained_count": 1179,
+          "attrition_rate_pct": 4.77
+        }
+      ],
+      "by_commute_band": [
+        {
+          "CommuteBand": "Far (26+)",
+          "total_employees": 338,
+          "attrition_count": 36,
+          "retained_count": 302,
+          "attrition_rate_pct": 10.65
+        },
+        {
+          "CommuteBand": "Near (<=10)",
+          "total_employees": 5440,
+          "attrition_count": 490,
+          "retained_count": 4950,
+          "attrition_rate_pct": 9.01
+        },
+        {
+          "CommuteBand": "Moderate (11-25)",
+          "total_employees": 3220,
+          "attrition_count": 268,
+          "retained_count": 2952,
+          "attrition_rate_pct": 8.32
+        }
+      ]
+    }
+  }
+}

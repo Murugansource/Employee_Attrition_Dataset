@@ -1,0 +1,15 @@
+column,raw_dtype,cleaned_dtype,raw_row_count,cleaned_row_count,raw_missing_count,cleaned_missing_count,unique_values,iqr_outlier_count,zscore_outlier_count,raw_exact_duplicates,cleaned_exact_duplicates
+EmployeeID,str,str,8998,8998,0,0,8998,0,0,0,0
+Age,int64,int64,8998,8998,0,0,39,0,0,0,0
+Department,str,str,8998,8998,0,0,7,0,0,0,0
+JobLevel,int64,int64,8998,8998,0,0,5,0,0,0,0
+YearsAtCompany,int64,int64,8998,8998,0,0,36,131,78,0,0
+MonthlyIncome,int64,int64,8998,8998,0,0,6342,12,16,0,0
+JobSatisfaction,int64,int64,8998,8998,0,0,5,0,0,0,0
+WorkLifeBalance,int64,int64,8998,8998,0,0,4,0,0,0,0
+OverTime,str,str,8998,8998,0,0,2,0,0,0,0
+DistanceFromHome,float64,float64,8998,8998,0,0,374,270,124,0,0
+PromotionLast5Years,str,str,8998,8998,0,0,2,0,0,0,0
+PerformanceRating,int64,int64,8998,8998,0,0,4,0,0,0,0
+TrainingHoursLastYear,int64,int64,8998,8998,0,0,30,110,30,0,0
+Attrition,str,str,8998,8998,0,0,2,0,0,0,0

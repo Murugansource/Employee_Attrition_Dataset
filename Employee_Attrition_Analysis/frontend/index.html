@@ -1,0 +1,583 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Workforce Retention Intelligence — People Analytics Dashboard</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/dashboard.css" />
+  <link rel="stylesheet" href="css/charts.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js" defer></script>
+  <script src="js/api.js" defer></script>
+  <script src="js/filters.js" defer></script>
+  <script src="js/charts.js" defer></script>
+  <script src="js/reports.js" defer></script>
+  <script src="js/dashboard.js" defer></script>
+</head>
+<body data-page="all">
+  <div class="app-shell">
+    <!-- Sidebar Navigation -->
+    <aside class="sidebar" id="sidebarNav" aria-label="Dashboard Navigation">
+      <div class="sidebar-brand">
+        <div class="brand-mark">WR</div>
+        <div>
+          <div class="brand-title">Workforce Retention</div>
+          <div class="brand-subtitle">People Analytics Portal</div>
+        </div>
+      </div>
+
+      <nav class="sidebar-nav">
+        <div class="nav-section-label">Dashboards</div>
+        <button class="nav-link active" data-nav-target="overview">
+          <span class="nav-badge">1</span>
+          <span>Executive Overview</span>
+        </button>
+        <button class="nav-link" data-nav-target="attrition">
+          <span class="nav-badge">2</span>
+          <span>Employee Attrition</span>
+        </button>
+        <button class="nav-link" data-nav-target="salary">
+          <span class="nav-badge">3</span>
+          <span>Salary &amp; Compensation</span>
+        </button>
+        <button class="nav-link" data-nav-target="satisfaction">
+          <span class="nav-badge">4</span>
+          <span>Employee Satisfaction</span>
+        </button>
+        <button class="nav-link" data-nav-target="performance">
+          <span class="nav-badge">5</span>
+          <span>Promotion &amp; Performance</span>
+        </button>
+        <button class="nav-link" data-nav-target="workforce">
+          <span class="nav-badge">6</span>
+          <span>Workforce Analysis</span>
+        </button>
+
+        <div class="nav-section-label">Standalone Views</div>
+        <a class="nav-link" href="pages/department.html">
+          <span class="nav-badge">D</span>
+          <span>Department Deep-Dive</span>
+        </a>
+      </nav>
+
+      <div class="sidebar-footer">
+        <span class="status-dot" id="datasetStatusDot"></span>
+        <span id="datasetStatusText">Checking dataset...</span>
+      </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle Navigation">&#9776;</button>
+          <div>
+            <h1 class="page-title" id="pageTitle">Dashboard 1: Executive Overview</h1>
+            <p class="page-subtitle" id="pageSubtitle">
+              Enterprise headcount, retention balance, and department-wise workforce footprint
+            </p>
+          </div>
+        </div>
+
+        <div class="topbar-actions">
+          <label class="btn btn-primary upload-label" for="csvUploadInput">
+            Upload CSV Dataset
+          </label>
+          <input class="hidden" type="file" id="csvUploadInput" accept=".csv" />
+        </div>
+      </header>
+
+      <!-- Global Filters -->
+      <section class="filter-bar" aria-label="Dashboard Filters">
+        <div class="filter-group">
+          <label for="filterDepartment">Department</label>
+          <select id="filterDepartment" class="filter-select">
+            <option value="All">All Departments</option>
+            <option value="Engineering">Engineering</option>
+            <option value="Finance">Finance</option>
+            <option value="HR">HR</option>
+            <option value="IT">IT</option>
+            <option value="Marketing">Marketing</option>
+            <option value="Operations">Operations</option>
+            <option value="Sales">Sales</option>
+          </select>
+        </div>
+
+        <div class="filter-group">
+          <label for="filterAgeGroup">Age Group</label>
+          <select id="filterAgeGroup" class="filter-select">
+            <option value="All">All Ages</option>
+            <option value="18-29">18–29</option>
+            <option value="30-39">30–39</option>
+            <option value="40-49">40–49</option>
+            <option value="50+">50+</option>
+          </select>
+        </div>
+
+        <div class="filter-group">
+          <label for="filterJobLevel">Job Level</label>
+          <select id="filterJobLevel" class="filter-select">
+            <option value="All">All Levels</option>
+            <option value="1">Level 1</option>
+            <option value="2">Level 2</option>
+            <option value="3">Level 3</option>
+            <option value="4">Level 4</option>
+            <option value="5">Level 5</option>
+          </select>
+        </div>
+
+        <div class="filter-group">
+          <label for="filterAttrition">Attrition</label>
+          <select id="filterAttrition" class="filter-select">
+            <option value="All">All Statuses</option>
+            <option value="Yes">Yes (Left)</option>
+            <option value="No">No (Retained)</option>
+          </select>
+        </div>
+
+        <div class="filter-actions">
+          <span class="active-filter-pill" id="activeFilterBadge">No Filters</span>
+          <button type="button" class="btn btn-secondary" id="resetFiltersBtn">Reset</button>
+        </div>
+      </section>
+
+      <div class="dashboard-body">
+        <!-- Empty / Missing Dataset Notice -->
+        <div class="notice-banner hidden" id="datasetNoticeBanner">
+          <div>
+            <strong>Dataset Not Loaded Yet</strong>
+            Place <code>Employee_Attrition_DataSet.csv</code> inside <code>backend/data/raw/</code> and restart the server, or click <strong>Upload CSV Dataset</strong> above to load it dynamically.
+          </div>
+        </div>
+
+        <!-- Live Executive Insights Strip -->
+        <div class="insight-strip" id="executiveInsightStrip">
+          Waiting for dataset metrics...
+        </div>
+
+        <!-- DASHBOARD 1: EXECUTIVE OVERVIEW -->
+        <section data-section-panel="overview">
+          <div class="kpi-grid">
+            <article class="kpi-card">
+              <div class="kpi-label">Total Employees</div>
+              <div class="kpi-value" id="kpiTotalEmployees">—</div>
+              <div class="kpi-meta">Filtered active workforce scope</div>
+            </article>
+            <article class="kpi-card accent-rose">
+              <div class="kpi-label">Employees Left</div>
+              <div class="kpi-value" id="kpiEmployeesLeft">—</div>
+              <div class="kpi-meta">Attrition = Yes</div>
+            </article>
+            <article class="kpi-card accent-emerald">
+              <div class="kpi-label">Employees Retained</div>
+              <div class="kpi-value" id="kpiEmployeesRetained">—</div>
+              <div class="kpi-meta" id="kpiRetentionShare">Attrition = No</div>
+            </article>
+            <article class="kpi-card accent-amber">
+              <div class="kpi-label">Overall Attrition Rate</div>
+              <div class="kpi-value" id="kpiAttritionRate">—</div>
+              <div class="kpi-meta">Share of workforce exiting</div>
+            </article>
+          </div>
+
+          <div class="charts-grid" style="margin-top: 20px;">
+            <article class="chart-card">
+              <div class="chart-card-header">
+                <div>
+                  <h2 class="chart-title">Department-wise Employee Distribution</h2>
+                  <p class="chart-subtitle">Retained vs. Left headcount across departments</p>
+                </div>
+                <span class="chart-tag">Stacked Bar</span>
+              </div>
+              <div class="chart-canvas-wrap">
+                <canvas id="chartOverviewDeptHeadcount"></canvas>
+              </div>
+            </article>
+
+            <article class="chart-card">
+              <div class="chart-card-header">
+                <div>
+                  <h2 class="chart-title">Workforce Share by Department</h2>
+                  <p class="chart-subtitle">Proportional headcount across functional units</p>
+                </div>
+                <span class="chart-tag">Donut</span>
+              </div>
+              <div class="chart-canvas-wrap">
+                <canvas id="chartOverviewDeptShare"></canvas>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <!-- DASHBOARD 2: EMPLOYEE ATTRITION ANALYSIS -->
+        <section data-section-panel="attrition" class="hidden">
+          <div class="charts-grid">
+            <article class="chart-card">
+              <div class="chart-card-header">
+                <div>
+                  <h2 class="chart-title">Overall Attrition Analysis</h2>
+                  <p class="chart-subtitle">Retained vs. Left employee split</p>
+                </div>
+                <span class="chart-tag">Donut</span>
+              </div>
+              <div class="chart-canvas-wrap">
+                <canvas id="chartAttritionOverall"></canvas>
+              </div>
+            </article>
+
+            <article class="chart-card">
+              <div class="chart-card-header">
+                <div>
+                  <h2 class="chart-title">Department-wise Attrition</h2>
+                  <p class="chart-subtitle">Attrition headcount and rate (%) by department</p>
+                </div>
+                <span class="chart-tag">Bar + Rate</span>
+              </div>
+              <div class="chart-canvas-wrap">
+                <canvas id="chartAttritionByDept"></canvas>
+              </div>
+            </article>
+
+            <article class="chart-card">
+              <div class="chart-card-header">
+                <div>
+                  <h2 class="chart-title">Age-wise Attrition</h2>
+                  <p class="chart-subtitle">Exits and attrition rate across age brackets</p>
+                </div>
+                <span class="chart-tag">Age Cohort</span>
+              </div>
+              <div class="chart-canvas-wrap">
+                <canvas id="chartAttritionByAge"></canvas>
+              </div>
+            </article>
+
+            <article class="chart-card">
+              <div class="chart-card-header">
+                <div>
+                  <h2 class="chart-title">Job Level-wise Attrition</h2>
+                  <p class="chart-subtitle">Attrition rate (%) from entry-level (1) to executive (5)</p>
+                </div>
+                <span class="chart-tag">Bar</span>
+              </div>
+              <div class="chart-canvas-wrap">
+                <canvas id="chartAttritionByLevel"></canvas>
+              </div>
+            </article>
+
+            <article class="chart-card full-span">
+              <div class="chart-card-header">
+                <div>
+                  <h2 class="chart-title">Years at Company vs. Attrition</h2>
+                  <p class="chart-subtitle">Headcount and attrition rate (%) across company tenure cohorts</p>
+                </div>
+                <span class="chart-tag">Tenure Trend</span>
+              </div>
+              <div class="chart-canvas-wrap tall">
+                <canvas id="chartAttritionByTenure"></canvas>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <!-- DASHBOARD 3: SALARY AND COMPENSATION ANALYSIS -->
+        <section data-section-panel="salary" class="hidden">
+          <div class="kpi-grid">
+            <article class="kpi-card">
+              <div class="kpi-label">Average Monthly Income</div>
+              <div class="kpi-value" id="kpiAvgIncome">—</div>
+              <div class="kpi-meta">Mean monthly compensation</div>
+            </article>
+            <article class="kpi-card accent-teal">
+              <div class="kpi-label">Median Monthly Income</div>
+              <div class="kpi-value" id="kpiMedianIncome">—</div>
+              <div class="kpi-meta">50th percentile benchmark</div>
+            </article>
+            <article class="kpi-card accent-emerald">
+              <div class="kpi-label">Avg Income (Retained)</div>
+              <div class="kpi-value" id="kpiIncomeRetained">—</div>
+              <div class="kpi-meta">Employees with Attrition = No</div>
+            </article>
+            <article class="kpi-card accent-rose">
+              <div class="kpi-label">Avg Income (Left)</div>
+              <div class="kpi-value" id="kpiIncomeLeft">—</div>
+              <div class="kpi-meta">Employees with Attrition = Yes</div>
+            </article>
+          </div>
+
+          <div class="charts-grid" style="margin-top: 20px;">
+            <article class="chart-card">
+              <div class="chart-card-header">
+                <div>
+                  <h2 class="chart-title">Department-wise Salary Comparison</h2>
+                  <p class="chart-subtitle">Average vs. median monthly income across departments</p>
+                </div>
+                <span class="chart-tag">Grouped Bar</span>
+              </div>
+              <div class="chart-canvas-wrap">
+                <canvas id="chartSalaryByDept"></canvas>
+              </div>
+            </article>
+
+            <article class="chart-card">
+              <div class="chart-card-header">
+                <div>
+                  <h2 class="chart-title">Job Level vs. Monthly Income</h2>
+                  <p class="chart-subtitle">Pay progression across job levels 1 to 5</p>
+                </div>
+                <span class="chart-tag">Trend Line</span>
+              </div>
+              <div class="chart-canvas-wrap">
+                <canvas id="chartSalaryByLevel"></canvas>
+              </div>
+            </article>
+
+            <article class="chart-card full-span">
+              <div class="chart-card-header">
+                <div>
+                  <h2 class="chart-title">Salary Distribution</h2>
+                  <p class="chart-subtitle">Employee headcount across monthly income brackets</p>
+                </div>
+                <span class="chart-tag">Histogram</span>
+              </div>
+              <div class="chart-canvas-wrap">
+                <canvas id="chartSalaryDistribution"></canvas>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <!-- DASHBOARD 4: EMPLOYEE SATISFACTION ANALYSIS -->
+        <section data-section-panel="satisfaction" class="hidden">
+          <div class="kpi-grid cols-3">
+            <article class="kpi-card accent-teal">
+              <div class="kpi-label">Avg Job Satisfaction</div>
+              <div class="kpi-value" id="kpiAvgSatisfaction">—</div>
+              <div class="kpi-meta">Scale: 1 (Low) to 5 (High)</div>
+            </article>
+            <article class="kpi-card accent-sky">
+              <div class="kpi-label">Avg Work-Life Balance</div>
+              <div class="kpi-value" id="kpiAvgWLB">—</div>
+              <div class="kpi-meta">Scale: 1 (Poor) to 4 (Best)</div>
+            </article>
+            <article class="kpi-card accent-amber">
+              <div class="kpi-label">OverTime Prevalence</div>
+              <div class="kpi-value" id="kpiOvertimeRate">—</div>
+              <div class="kpi-meta">Share working OverTime = Yes</div>
+            </article>
+          </div>
+
+          <div class="charts-grid" style="margin-top: 20px;">
+            <article class="chart-card">
+              <div class="chart-card-header">
+                <div>
+                  <h2 class="chart-title">Job Satisfaction Analysis</h2>
+                  <p class="chart-subtitle">Retained vs. Left counts by satisfaction rating (1–5)</p>
+                </div>
+                <span class="chart-tag">Stacked Bar</span>
+              </div>
+              <div class="chart-canvas-wrap">
+                <canvas id="chartJobSatisfactionDist"></canvas>
+              </div>
+            </article>
+
+            <article class="chart-card">
+              <div class="chart-card-header">
+                <div>
+                  <h2 class="chart-title">Work-Life Balance Analysis</h2>
+                  <p class="chart-subtitle">Headcount and attrition rate across balance scores (1–4)</p>
+                </div>
+                <span class="chart-tag">Bar + Rate</span>
+              </div>
+              <div class="chart-canvas-wrap">
+                <canvas id="chartWorkLifeBalance"></canvas>
+              </div>
+            </article>
+
+            <article class="chart-card">
+              <div class="chart-card-header">
+                <div>
+                  <h2 class="chart-title">Overtime vs. Attrition</h2>
+                  <p class="chart-subtitle">Attrition count and rate (%) for OverTime Yes vs. No</p>
+                </div>
+                <span class="chart-tag">Burnout Risk</span>
+              </div>
+              <div class="chart-canvas-wrap">
+                <canvas id="chartOvertimeVsAttrition"></canvas>
+              </div>
+            </article>
+
+            <article class="chart-card">
+              <div class="chart-card-header">
+                <div>
+                  <h2 class="chart-title">Satisfaction vs. Attrition</h2>
+                  <p class="chart-subtitle">Attrition rate (%) across Job Satisfaction levels 1–5</p>
+                </div>
+                <span class="chart-tag">Rate Bar</span>
+              </div>
+              <div class="chart-canvas-wrap">
+                <canvas id="chartSatisfactionVsAttrition"></canvas>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <!-- DASHBOARD 5: PROMOTION AND PERFORMANCE ANALYSIS -->
+        <section data-section-panel="performance" class="hidden">
+          <div class="kpi-grid cols-3">
+            <article class="kpi-card">
+              <div class="kpi-label">Promotion Rate (5 Yrs)</div>
+              <div class="kpi-value" id="kpiPromotionRate">—</div>
+              <div class="kpi-meta">Share with PromotionLast5Years = Yes</div>
+            </article>
+            <article class="kpi-card accent-teal">
+              <div class="kpi-label">Avg Performance Rating</div>
+              <div class="kpi-value" id="kpiAvgPerformance">—</div>
+              <div class="kpi-meta">Scale: 1 to 4</div>
+            </article>
+            <article class="kpi-card accent-sky">
+              <div class="kpi-label">Avg Training Hours</div>
+              <div class="kpi-value" id="kpiAvgTraining">—</div>
+              <div class="kpi-meta">Annual training hours per employee</div>
+            </article>
+          </div>
+
+          <div class="charts-grid" style="margin-top: 20px;">
+            <article class="chart-card">
+              <div class="chart-card-header">
+                <div>
+                  <h2 class="chart-title">Promotion History</h2>
+                  <p class="chart-subtitle">Promoted vs. Not Promoted headcount and attrition rate (%)</p>
+                </div>
+                <span class="chart-tag">Bar + Rate</span>
+              </div>
+              <div class="chart-canvas-wrap">
+                <canvas id="chartPromotionHistory"></canvas>
+              </div>
+            </article>
+
+            <article class="chart-card">
+              <div class="chart-card-header">
+                <div>
+                  <h2 class="chart-title">Performance Rating Analysis</h2>
+                  <p class="chart-subtitle">Headcount and attrition rate (%) across ratings 1–4</p>
+                </div>
+                <span class="chart-tag">Bar + Rate</span>
+              </div>
+              <div class="chart-canvas-wrap">
+                <canvas id="chartPerformanceRating"></canvas>
+              </div>
+            </article>
+
+            <article class="chart-card">
+              <div class="chart-card-header">
+                <div>
+                  <h2 class="chart-title">Training Hours Analysis</h2>
+                  <p class="chart-subtitle">Distribution of annual TrainingHoursLastYear</p>
+                </div>
+                <span class="chart-tag">Histogram</span>
+              </div>
+              <div class="chart-canvas-wrap">
+                <canvas id="chartTrainingHours"></canvas>
+              </div>
+            </article>
+
+            <article class="chart-card">
+              <div class="chart-card-header">
+                <div>
+                  <h2 class="chart-title">Training vs. Performance</h2>
+                  <p class="chart-subtitle">Average training hours and attrition rate by rating</p>
+                </div>
+                <span class="chart-tag">Dual Axis</span>
+              </div>
+              <div class="chart-canvas-wrap">
+                <canvas id="chartTrainingVsPerformance"></canvas>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <!-- DASHBOARD 6: WORKFORCE ANALYSIS -->
+        <section data-section-panel="workforce" class="hidden">
+          <div class="kpi-grid">
+            <article class="kpi-card">
+              <div class="kpi-label">Active Headcount</div>
+              <div class="kpi-value" id="kpiWorkforceHeadcount">—</div>
+              <div class="kpi-meta">Employees matching filters</div>
+            </article>
+            <article class="kpi-card accent-teal">
+              <div class="kpi-label">Average Age</div>
+              <div class="kpi-value" id="kpiWorkforceAvgAge">—</div>
+              <div class="kpi-meta">Workforce demographic mean</div>
+            </article>
+            <article class="kpi-card accent-amber">
+              <div class="kpi-label">Avg Commute Distance</div>
+              <div class="kpi-value" id="kpiWorkforceAvgDist">—</div>
+              <div class="kpi-meta">Mean DistanceFromHome</div>
+            </article>
+            <article class="kpi-card accent-sky">
+              <div class="kpi-label">Departments</div>
+              <div class="kpi-value" id="kpiWorkforceDepts">—</div>
+              <div class="kpi-meta">Functional units represented</div>
+            </article>
+          </div>
+
+          <div class="charts-grid" style="margin-top: 20px;">
+            <article class="chart-card">
+              <div class="chart-card-header">
+                <div>
+                  <h2 class="chart-title">Employee Age Distribution</h2>
+                  <p class="chart-subtitle">Headcount across age intervals</p>
+                </div>
+                <span class="chart-tag">Histogram</span>
+              </div>
+              <div class="chart-canvas-wrap">
+                <canvas id="chartWorkforceAge"></canvas>
+              </div>
+            </article>
+
+            <article class="chart-card">
+              <div class="chart-card-header">
+                <div>
+                  <h2 class="chart-title">Department Distribution</h2>
+                  <p class="chart-subtitle">Share of employees across all 7 departments</p>
+                </div>
+                <span class="chart-tag">Donut</span>
+              </div>
+              <div class="chart-canvas-wrap">
+                <canvas id="chartWorkforceDept"></canvas>
+              </div>
+            </article>
+
+            <article class="chart-card">
+              <div class="chart-card-header">
+                <div>
+                  <h2 class="chart-title">Job Level Distribution</h2>
+                  <p class="chart-subtitle">Career-tier pyramid across JobLevel 1 to 5</p>
+                </div>
+                <span class="chart-tag">Bar</span>
+              </div>
+              <div class="chart-canvas-wrap">
+                <canvas id="chartWorkforceJobLevel"></canvas>
+              </div>
+            </article>
+
+            <article class="chart-card">
+              <div class="chart-card-header">
+                <div>
+                  <h2 class="chart-title">Distance From Home Analysis</h2>
+                  <p class="chart-subtitle">Commute distance distribution across the workforce</p>
+                </div>
+                <span class="chart-tag">Histogram</span>
+              </div>
+              <div class="chart-canvas-wrap">
+                <canvas id="chartWorkforceDistance"></canvas>
+              </div>
+            </article>
+          </div>
+        </section>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,1 @@
+-r Employee_Attrition_Analysis/requirements.txt

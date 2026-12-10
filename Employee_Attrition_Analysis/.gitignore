@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+venv/
+.venv/
+env/
+
+# Environment & Secrets
+.env
+.env.local
+
+# Logs
+logs/*.log
+!logs/.gitkeep
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Large / Generated Data Artifacts (uncomment if tracking raw data via DVC/Git LFS)
+# backend/data/raw/*.csv
+# backend/data/processed/*.csv
+# backend/data/output/*

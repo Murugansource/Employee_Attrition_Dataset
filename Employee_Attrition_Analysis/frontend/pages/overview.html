@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Executive Overview — Workforce Retention Intelligence</title>
+  <link rel="stylesheet" href="../css/style.css" />
+  <link rel="stylesheet" href="../css/dashboard.css" />
+  <link rel="stylesheet" href="../css/charts.css" />
+  <link rel="stylesheet" href="../css/responsive.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js" defer></script>
+  <script src="../js/api.js" defer></script>
+  <script src="../js/filters.js" defer></script>
+  <script src="../js/charts.js" defer></script>
+  <script src="../js/reports.js" defer></script>
+  <script src="../js/dashboard.js" defer></script>
+</head>
+<body data-page="overview">
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebarNav" aria-label="Dashboard Navigation">
+      <div class="sidebar-brand">
+        <div class="brand-mark">WR</div>
+        <div>
+          <div class="brand-title">Workforce Retention</div>
+          <div class="brand-subtitle">People Analytics Portal</div>
+        </div>
+      </div>
+      <nav class="sidebar-nav">
+        <div class="nav-section-label">Dashboards</div>
+        <a class="nav-link active" href="overview.html"><span class="nav-badge">1</span><span>Executive Overview</span></a>
+        <a class="nav-link" href="attrition.html"><span class="nav-badge">2</span><span>Employee Attrition</span></a>
+        <a class="nav-link" href="salary.html"><span class="nav-badge">3</span><span>Salary &amp; Compensation</span></a>
+        <a class="nav-link" href="satisfaction.html"><span class="nav-badge">4</span><span>Employee Satisfaction</span></a>
+        <a class="nav-link" href="performance.html"><span class="nav-badge">5</span><span>Promotion &amp; Performance</span></a>
+        <a class="nav-link" href="workforce.html"><span class="nav-badge">6</span><span>Workforce Analysis</span></a>
+        <a class="nav-link" href="department.html"><span class="nav-badge">D</span><span>Department Deep-Dive</span></a>
+        <div class="nav-section-label">Unified View</div>
+        <a class="nav-link" href="../index.html"><span class="nav-badge">&#8962;</span><span>All Dashboards</span></a>
+      </nav>
+      <div class="sidebar-footer">
+        <span class="status-dot" id="datasetStatusDot"></span>
+        <span id="datasetStatusText">Checking dataset...</span>
+      </div>
+    </aside>
+
+    <main class="main-content">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle Navigation">&#9776;</button>
+          <div>
+            <h1 class="page-title" id="pageTitle">Dashboard 1: Executive Overview</h1>
+            <p class="page-subtitle" id="pageSubtitle">Enterprise headcount, retention balance, and department-wise workforce footprint</p>
+          </div>
+        </div>
+        <div class="topbar-actions">
+          <label class="btn btn-primary upload-label" for="csvUploadInput">Upload CSV Dataset</label>
+          <input class="hidden" type="file" id="csvUploadInput" accept=".csv" />
+        </div>
+      </header>
+
+      <section class="filter-bar" aria-label="Dashboard Filters">
+        <div class="filter-group">
+          <label for="filterDepartment">Department</label>
+          <select id="filterDepartment" class="filter-select"><option value="All">All Departments</option></select>
+        </div>
+        <div class="filter-group">
+          <label for="filterAgeGroup">Age Group</label>
+          <select id="filterAgeGroup" class="filter-select">
+            <option value="All">All Ages</option>
+            <option value="18-29">18–29</option>
+            <option value="30-39">30–39</option>
+            <option value="40-49">40–49</option>
+            <option value="50+">50+</option>
+          </select>
+        </div>
+        <div class="filter-group">
+          <label for="filterJobLevel">Job Level</label>
+          <select id="filterJobLevel" class="filter-select">
+            <option value="All">All Levels</option>
+            <option value="1">Level 1</option>
+            <option value="2">Level 2</option>
+            <option value="3">Level 3</option>
+            <option value="4">Level 4</option>
+            <option value="5">Level 5</option>
+          </select>
+        </div>
+        <div class="filter-group">
+          <label for="filterAttrition">Attrition</label>
+          <select id="filterAttrition" class="filter-select">
+            <option value="All">All Statuses</option>
+            <option value="Yes">Yes (Left)</option>
+            <option value="No">No (Retained)</option>
+          </select>
+        </div>
+        <div class="filter-actions">
+          <span class="active-filter-pill" id="activeFilterBadge">No Filters</span>
+          <button type="button" class="btn btn-secondary" id="resetFiltersBtn">Reset</button>
+        </div>
+      </section>
+
+      <div class="dashboard-body">
+        <div class="notice-banner hidden" id="datasetNoticeBanner">
+          <div>
+            <strong>Dataset Not Loaded Yet</strong>
+            Place <code>Employee_Attrition_DataSet.csv</code> in <code>backend/data/raw/</code> or click <strong>Upload CSV Dataset</strong>.
+          </div>
+        </div>
+        <div class="insight-strip" id="executiveInsightStrip">Waiting for dataset metrics...</div>
+
+        <section data-section-panel="overview">
+          <div class="kpi-grid">
+            <article class="kpi-card"><div class="kpi-label">Total Employees</div><div class="kpi-value" id="kpiTotalEmployees">—</div><div class="kpi-meta">Filtered active workforce scope</div></article>
+            <article class="kpi-card accent-rose"><div class="kpi-label">Employees Left</div><div class="kpi-value" id="kpiEmployeesLeft">—</div><div class="kpi-meta">Attrition = Yes</div></article>
+            <article class="kpi-card accent-emerald"><div class="kpi-label">Employees Retained</div><div class="kpi-value" id="kpiEmployeesRetained">—</div><div class="kpi-meta" id="kpiRetentionShare">Attrition = No</div></article>
+            <article class="kpi-card accent-amber"><div class="kpi-label">Overall Attrition Rate</div><div class="kpi-value" id="kpiAttritionRate">—</div><div class="kpi-meta">Share of workforce exiting</div></article>
+          </div>
+          <div class="charts-grid" style="margin-top: 20px;">
+            <article class="chart-card">
+              <div class="chart-card-header"><div><h2 class="chart-title">Department-wise Employee Distribution</h2><p class="chart-subtitle">Retained vs. Left headcount across departments</p></div><span class="chart-tag">Stacked Bar</span></div>
+              <div class="chart-canvas-wrap"><canvas id="chartOverviewDeptHeadcount"></canvas></div>
+            </article>
+            <article class="chart-card">
+              <div class="chart-card-header"><div><h2 class="chart-title">Workforce Share by Department</h2><p class="chart-subtitle">Proportional headcount across functional units</p></div><span class="chart-tag">Donut</span></div>
+              <div class="chart-canvas-wrap"><canvas id="chartOverviewDeptShare"></canvas></div>
+            </article>
+          </div>
+        </section>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
